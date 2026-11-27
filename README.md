@@ -4,6 +4,16 @@
 
 由平面圖（中原地產原裝圖則＋方案 1.8B 示意圖）建立的 Blender 5.3 參數化模型，EEVEE 渲染。
 
+## 互動 3D 檢視器（瀏覽器）
+
+- **https://sailingkay.github.io/hangsun-9d-3d/3d/** — 拖曳旋轉、滾輪縮放、右鍵平移
+- 兩個模式：**剖視**（牆高 1.35 m，睇間隔）／**完整外殼**（睇樓底同外觀）
+- 三個視角：立體、俯視、入口（入口會自動轉完整外殼，因為要室內眼高）
+- 直接開某個視角：`?view=top`、`?view=entry`、`?mode=full`
+
+模型由 Blender 出 GLB（`3d/flat_cut.glb`、`3d/flat_full.glb`），程序化材質已轉為
+flat color，因為 glTF 唔支援 Blender 嘅 procedural brick texture。
+
 ## 內容
 
 | 檔案 | 說明 |
