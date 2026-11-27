@@ -106,7 +106,7 @@ import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 const CX = 3.475, CZ = 4.675;          // 平面中心（glTF: x, z）
-const MODELS = { cut: 'flat_cut.glb', full: 'flat_full.glb' };
+const MODELS = { cut: 'flat_cut.glb?v=3', full: 'flat_full.glb?v=3' };
 
 // 房間標籤：plan x, plan y（= glTF z）, 名稱, 尺寸
 const ROOMS = [
@@ -211,7 +211,7 @@ function load(m) {
           o.castShadow = true;
           o.receiveShadow = true;
           const mats = Array.isArray(o.material) ? o.material : [o.material];
-          mats.forEach((mt) => { if (mt) mt.side = THREE.FrontSide; });
+          mats.forEach((mt) => { if (mt) mt.side = THREE.DoubleSide; });
         }
       });
       res(root);
