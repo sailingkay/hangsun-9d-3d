@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420.0mm" height="297.0mm" viewBox="0 0 420.0 297.0">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Microsoft JhengHei, sans-serif">
+<rect x="10" y="10" width="400.0" height="277.0" fill="none" stroke="#000" stroke-width="0.5"/>
+<rect x="13" y="13" width="394.0" height="271.0" fill="none" stroke="#000" stroke-width="0.25"/>
+<text x="26" y="24" font-size="5.0" font-weight="bold">門扇詳圖（門套、門檻石、五金）</text>
+<text x="26" y="30" font-size="2.6" fill="#666">T-01　剖面 1:5　平開門／趟門／大門三種</text>
+<rect x="302.0" y="253.0" width="100" height="34" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<line x1="302.0" y1="264.0" x2="402.0" y2="264.0" stroke="#000" stroke-width="0.3"/>
+<line x1="302.0" y1="275.0" x2="402.0" y2="275.0" stroke="#000" stroke-width="0.3"/>
+<line x1="344.0" y1="264.0" x2="344.0" y2="287.0" stroke="#000" stroke-width="0.3"/>
+<text x="305.0" y="260.0" font-size="3.5" font-weight="bold">恒順園 9座 9D</text>
+<text x="347.0" y="260.0" font-size="2.5">方案 1.8D</text>
+<text x="305.0" y="271.0" font-size="3.1" font-weight="bold">T-01</text>
+<text x="347.0" y="271.0" font-size="2.5">門扇詳圖 1:5</text>
+<text x="305.0" y="282.0" font-size="2.3">2026-11-28</text>
+<text x="347.0" y="282.0" font-size="2.3">1:5</text>
+<text x="34.00" y="54.00" font-size="2.8" text-anchor="start" fill="#000" font-weight="bold">① 平開房門（橫剖面）</text>
+<rect x="34.00" y="80.00" width="21.00" height="84.00" fill="#E8E8E8" stroke="#000" stroke-width="0.4"/>
+<rect x="125.00" y="80.00" width="21.00" height="84.00" fill="#E8E8E8" stroke="#000" stroke-width="0.4"/>
+<rect x="55.00" y="80.00" width="10.50" height="84.00" fill="#D9C4A0" stroke="#000" stroke-width="0.4"/>
+<rect x="114.50" y="80.00" width="10.50" height="84.00" fill="#D9C4A0" stroke="#000" stroke-width="0.4"/>
+<rect x="69.00" y="90.50" width="43.75" height="66.50" fill="#EADFCB" stroke="#000" stroke-width="0.4"/>
+<line x1="65.50" y1="167.50" x2="69.00" y2="167.50" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="65.50" y1="166.10" x2="65.50" y2="168.90" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="69.00" y1="166.10" x2="69.00" y2="168.90" stroke="#B03A2E" stroke-width="0.25"/>
+<text x="67.25" y="166.30" font-size="1.9" text-anchor="middle" fill="#B03A2E">3</text>
+<line x1="112.75" y1="167.50" x2="114.50" y2="167.50" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="112.75" y1="166.10" x2="112.75" y2="168.90" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="114.50" y1="166.10" x2="114.50" y2="168.90" stroke="#B03A2E" stroke-width="0.25"/>
+<text x="113.62" y="166.30" font-size="1.9" text-anchor="middle" fill="#B03A2E">3</text>
+<line x1="139.00" y1="157.00" x2="139.00" y2="160.50" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="137.60" y1="157.00" x2="140.40" y2="157.00" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="137.60" y1="160.50" x2="140.40" y2="160.50" stroke="#B03A2E" stroke-width="0.25"/>
+<text x="137.80" y="158.75" font-size="1.9" text-anchor="middle" fill="#B03A2E" transform="rotate(-90 137.80 158.75)">10</text>
+<line x1="55.00" y1="72.00" x2="65.50" y2="72.00" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="55.00" y1="70.60" x2="55.00" y2="73.40" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="65.50" y1="70.60" x2="65.50" y2="73.40" stroke="#B03A2E" stroke-width="0.25"/>
+<text x="60.25" y="70.80" font-size="1.9" text-anchor="middle" fill="#B03A2E">30</text>
+<line x1="114.50" y1="72.00" x2="125.00" y2="72.00" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="114.50" y1="70.60" x2="114.50" y2="73.40" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="125.00" y1="70.60" x2="125.00" y2="73.40" stroke="#B03A2E" stroke-width="0.25"/>
+<text x="119.75" y="70.80" font-size="1.9" text-anchor="middle" fill="#B03A2E">30</text>
+<text x="90.00" y="125.50" font-size="2.0" text-anchor="middle" fill="#000">門扇 40mm</text>
+<text x="60.25" y="122.00" font-size="2.0" text-anchor="middle" fill="#000">門套</text>
+<text x="34.00" y="169.25" font-size="1.9" text-anchor="start" fill="#000">牆 100</text>
+<text x="136.20" y="169.25" font-size="1.9" text-anchor="start" fill="#000">牆 100</text>
+<text x="142.50" y="158.75" font-size="1.9" text-anchor="start" fill="#000">門底縫 8–10mm</text>
+<text x="69.00" y="68.00" font-size="1.9" text-anchor="start" fill="#000">門套線 60×100</text>
+<text x="210.00" y="54.00" font-size="2.8" text-anchor="start" fill="#000" font-weight="bold">② 門檻石（縱剖面）</text>
+<rect x="210.00" y="111.50" width="42.00" height="31.50" fill="#E8E8E8" stroke="#000" stroke-width="0.4"/>
+<rect x="276.50" y="111.50" width="42.00" height="31.50" fill="#E8E8E8" stroke="#000" stroke-width="0.4"/>
+<rect x="252.00" y="104.50" width="24.50" height="7.00" fill="#CFC6B8" stroke="#000" stroke-width="0.4"/>
+<line x1="280.00" y1="104.50" x2="280.00" y2="111.50" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="278.60" y1="104.50" x2="281.40" y2="104.50" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="278.60" y1="111.50" x2="281.40" y2="111.50" stroke="#B03A2E" stroke-width="0.25"/>
+<text x="278.80" y="108.00" font-size="1.9" text-anchor="middle" fill="#B03A2E" transform="rotate(-90 278.80 108.00)">20</text>
+<line x1="252.00" y1="118.50" x2="276.50" y2="118.50" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="252.00" y1="117.10" x2="252.00" y2="119.90" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="276.50" y1="117.10" x2="276.50" y2="119.90" stroke="#B03A2E" stroke-width="0.25"/>
+<text x="264.25" y="117.30" font-size="1.9" text-anchor="middle" fill="#B03A2E">門洞淨闊</text>
+<text x="264.25" y="102.40" font-size="1.9" text-anchor="middle" fill="#000">門檻石 20mm（黑金沙／米白）</text>
+<text x="231.00" y="115.00" font-size="1.9" text-anchor="middle" fill="#000">廳地台完成面</text>
+<text x="297.50" y="115.00" font-size="1.9" text-anchor="middle" fill="#000">房內地台</text>
+<text x="210.00" y="123.75" font-size="2.0" text-anchor="start" fill="#000">兩邊同高，誤差 ≤2mm；石面與地磚齊平</text>
+<text x="330.00" y="54.00" font-size="2.8" text-anchor="start" fill="#000" font-weight="bold">③ 趟門（橫剖面）</text>
+<rect x="330.00" y="80.00" width="17.50" height="84.00" fill="#E8E8E8" stroke="#000" stroke-width="0.4"/>
+<rect x="347.50" y="80.00" width="10.50" height="84.00" fill="#D9C4A0" stroke="#000" stroke-width="0.4"/>
+<rect x="337.00" y="77.90" width="70.00" height="4.20" fill="#BBBBBB" stroke="#000" stroke-width="0.4"/>
+<rect x="358.00" y="83.50" width="5.25" height="80.50" fill="#DDE8F0" stroke="#000" stroke-width="0.4"/>
+<rect x="363.25" y="87.00" width="5.25" height="77.00" fill="#DDE8F0" stroke="#000" stroke-width="0.4"/>
+<line x1="358.00" y1="167.50" x2="368.50" y2="167.50" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="358.00" y1="166.10" x2="358.00" y2="168.90" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="368.50" y1="166.10" x2="368.50" y2="168.90" stroke="#B03A2E" stroke-width="0.25"/>
+<text x="363.25" y="166.30" font-size="1.9" text-anchor="middle" fill="#B03A2E">重疊 30</text>
+<line x1="375.50" y1="80.00" x2="375.50" y2="83.50" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="374.10" y1="80.00" x2="376.90" y2="80.00" stroke="#B03A2E" stroke-width="0.25"/>
+<line x1="374.10" y1="83.50" x2="376.90" y2="83.50" stroke="#B03A2E" stroke-width="0.25"/>
+<text x="374.30" y="81.75" font-size="1.9" text-anchor="middle" fill="#B03A2E" transform="rotate(-90 374.30 81.75)">離地 10</text>
+<text x="351.00" y="76.50" font-size="1.9" text-anchor="start" fill="#000">上懸式鋁路軌（無地軌）</text>
+<text x="372.00" y="125.50" font-size="2.0" text-anchor="start" fill="#000">玻璃門 35mm</text>
+<text x="26.00" y="165.00" font-size="3.2" text-anchor="start" fill="#000" font-weight="bold">五金配置</text>
+<text x="26.00" y="170.00" font-size="2.2" text-anchor="start" fill="#000" font-weight="bold">部位</text>
+<text x="72.00" y="170.00" font-size="2.2" text-anchor="start" fill="#000" font-weight="bold">平開房門 ×3</text>
+<text x="134.00" y="170.00" font-size="2.2" text-anchor="start" fill="#000" font-weight="bold">趟門 ×4</text>
+<text x="196.00" y="170.00" font-size="2.2" text-anchor="start" fill="#000" font-weight="bold">大門 ×1</text>
+<text x="26.00" y="175.00" font-size="2.0" text-anchor="start" fill="#000">鉸鏈</text>
+<text x="72.00" y="175.00" font-size="2.0" text-anchor="start" fill="#000">3 隻／門（不銹鋼 4 吋）</text>
+<text x="134.00" y="175.00" font-size="2.0" text-anchor="start" fill="#000">上懸路軌 ×2 輪</text>
+<text x="196.00" y="175.00" font-size="2.0" text-anchor="start" fill="#000">4 吋加重 ×3</text>
+<text x="26.00" y="179.80" font-size="2.0" text-anchor="start" fill="#000">鎖具</text>
+<text x="72.00" y="179.80" font-size="2.0" text-anchor="start" fill="#000">磁吸鎖（無聲）</text>
+<text x="134.00" y="179.80" font-size="2.0" text-anchor="start" fill="#000">磁吸（趟門用）</text>
+<text x="196.00" y="179.80" font-size="2.0" text-anchor="start" fill="#000">防盜鎖 ＋ 防煙條</text>
+<text x="26.00" y="184.60" font-size="2.0" text-anchor="start" fill="#000">把手</text>
+<text x="72.00" y="184.60" font-size="2.0" text-anchor="start" fill="#000">啞黑直把手 120mm</text>
+<text x="134.00" y="184.60" font-size="2.0" text-anchor="start" fill="#000">暗槽拉手</text>
+<text x="196.00" y="184.60" font-size="2.0" text-anchor="start" fill="#000">不銹鋼長把手 300mm</text>
+<text x="26.00" y="189.40" font-size="2.0" text-anchor="start" fill="#000">門吸</text>
+<text x="72.00" y="189.40" font-size="2.0" text-anchor="start" fill="#000">地吸或牆吸</text>
+<text x="134.00" y="189.40" font-size="2.0" text-anchor="start" fill="#000">—</text>
+<text x="196.00" y="189.40" font-size="2.0" text-anchor="start" fill="#000">—</text>
+<text x="26.00" y="194.20" font-size="2.0" text-anchor="start" fill="#000">收口</text>
+<text x="72.00" y="194.20" font-size="2.0" text-anchor="start" fill="#000">門套線 60×100</text>
+<text x="134.00" y="194.20" font-size="2.0" text-anchor="start" fill="#000">門套線 60×100</text>
+<text x="196.00" y="194.20" font-size="2.0" text-anchor="start" fill="#000">門套線 80×120</text>
+<text x="26.00" y="199.00" font-size="2.0" text-anchor="start" fill="#000">門檻</text>
+<text x="72.00" y="199.00" font-size="2.0" text-anchor="start" fill="#000">黑金沙 20mm</text>
+<text x="134.00" y="199.00" font-size="2.0" text-anchor="start" fill="#000">同地台磚</text>
+<text x="196.00" y="199.00" font-size="2.0" text-anchor="start" fill="#000">花崗石 20mm</text>
+<text x="26.00" y="210.00" font-size="3.2" text-anchor="start" fill="#000" font-weight="bold">施工要求</text>
+<text x="26.00" y="217.00" font-size="2.2" text-anchor="start" fill="#000">1. 門套線與牆身齊平收口，背面用發泡膠填充後批盪，不留空鼓。</text>
+<text x="26.00" y="221.80" font-size="2.2" text-anchor="start" fill="#000">2. 門縫一律 3mm（左右及頂），門底留 8–10mm（冷氣回風）。</text>
+<text x="26.00" y="226.60" font-size="2.2" text-anchor="start" fill="#000">3. 浴室趟門底加擋水條 15mm，並於門檻石下做防水上翻。</text>
+<text x="26.00" y="231.40" font-size="2.2" text-anchor="start" fill="#000">4. 門檻石與地磚接縫用同色填縫劑，石面與地台完成面齊平。</text>
+<text x="26.00" y="236.20" font-size="2.2" text-anchor="start" fill="#000">5. 大門須為 FD60 防火門，附防煙條及自動關門器。</text>
+<text x="26.00" y="241.00" font-size="2.2" text-anchor="start" fill="#000">6. 所有門安裝後須測試開合順暢、無刮地、鎖具對位、門吸位置正確。</text>
+<text x="26.00" y="245.80" font-size="2.2" text-anchor="start" fill="#000">7. 門扇與門套顏色須與櫃身一致（淺橡木皮）。</text>
+</g></svg>
