@@ -1,196 +1,315 @@
-﻿<!DOCTYPE html>
-<html lang="zh-Hant-HK">
-<head>
-<meta charset="utf-8">
+<!DOCTYPE html>
+<html lang="zh-Hant-HK"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>檔案庫｜恒順園 9 座 9D</title>
+<title>3D 渲染圖庫｜恒順園 9 座 9D</title>
 <style>
   :root{--cream:#F6F0E7;--ink:#2B2B2B;--muted:#7A736B;--line:#E4D9C8;--accent:#8A6E4B;--card:#FFFDF9}
   *{box-sizing:border-box}
   body{margin:0;background:var(--cream);color:var(--ink);
        font-family:"Microsoft JhengHei","PingFang TC",system-ui,sans-serif;line-height:1.55}
-  header{max-width:1200px;margin:0 auto;padding:38px 22px 10px}
-  h1{font-size:clamp(22px,3.4vw,32px);margin:0 0 6px}
+  header{max-width:1280px;margin:0 auto;padding:36px 22px 8px}
+  h1{font-size:clamp(22px,3.2vw,32px);margin:0 0 6px}
   .sub{color:var(--muted);font-size:14px}
-  .nav{margin-top:14px;font-size:14px}
+  .nav{margin-top:12px;font-size:14px}
   .nav a{color:var(--accent);text-decoration:none;margin-right:16px}
-  main{max-width:1200px;margin:0 auto;padding:0 22px 60px}
-  h2.sec{font-size:15px;letter-spacing:.5px;color:var(--accent);margin:34px 0 12px}
-  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
-        text-decoration:none;color:inherit;transition:transform .18s,box-shadow .18s}
-  .card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(120,95,60,.16)}
-  .thumb{aspect-ratio:4/3;background:#EDE6DA;overflow:hidden}
+  main{max-width:1280px;margin:0 auto;padding:0 22px 60px}
+  h2.sec{font-size:16px;color:var(--accent);margin:30px 0 10px;letter-spacing:.5px}
+  .grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+        text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+  .card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(120,95,60,.15)}
+  .thumb{aspect-ratio:3/2;background:#EDE6DA;overflow:hidden}
   .thumb img{width:100%;height:100%;object-fit:cover;display:block}
-  .body{padding:10px 13px 13px}
-  .t{font-size:14px;font-weight:600}
-  .m{font-size:12px;color:var(--muted);margin-top:2px}
+  .body{padding:8px 10px 10px}
+  .t{font-size:12.5px;color:#444}
   table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);
-        border-radius:12px;overflow:hidden;font-size:14px;margin-top:8px}
-  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line)}
-  th{background:#F1E9DC;font-size:13px;color:var(--accent)}
+        border-radius:12px;overflow:hidden;font-size:13.5px;margin-top:8px}
+  th,td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--line)}
+  th{background:#F1E9DC;font-size:12.5px;color:var(--accent)}
   tr:last-child td{border-bottom:none}
-  td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-  td.muted,.muted{color:var(--muted);font-size:13px}
-  a.dl{display:inline-block;padding:4px 12px;border:1px solid var(--line);border-radius:999px;
-       background:#fff;color:var(--accent);text-decoration:none;font-size:13px;white-space:nowrap}
+  td.num{text-align:right;white-space:nowrap}
+  .muted{color:var(--muted);font-size:12.5px}
+  a.dl{display:inline-block;padding:3px 11px;border:1px solid var(--line);border-radius:999px;
+       background:#fff;color:var(--accent);text-decoration:none;font-size:12.5px;white-space:nowrap}
   a.dl:hover{background:var(--accent);color:#fff}
   td a{color:var(--accent)}
-  footer{max-width:1200px;margin:0 auto;padding:0 22px 50px;color:var(--muted);font-size:12.5px}
-</style>
-</head>
+  footer{max-width:1280px;margin:0 auto;padding:0 22px 40px;color:var(--muted);font-size:12px}
+</style></head>
 <body>
 <header>
-  <h1>檔案庫｜恒順園 9 座 9D</h1>
-  <div class="sub">全部渲染圖、3D 模型（GLB）、Blender 原檔，一頁睇齊</div>
-  <div class="nav"><a href="index.html">← 返回設計總覽</a><a href="3d.html">互動 3D</a><a href="report.html">完整報告</a></div>
+  <h1>3D 渲染圖庫｜恒順園 9 座 9D</h1>
+  <div class="sub">12 個空間 × 5 個角度（3 個人眼高度 ＋ 2 個高空 3/4）　共 60 張</div>
+  <div class="nav"><a href="index.html">← 設計總覽</a><a href="3d.html">互動 3D</a><a href="report.html">完整報告</a></div>
 </header>
 <main>
-  <h2 class="sec">3D 視圖</h2><div class="grid">
-      <a class="card" href="img-axo.png" target="_blank">
-        <div class="thumb"><img src="img-axo.png" alt="45° 軸測（全屋）" loading="lazy"></div>
-        <div class="body"><div class="t">45° 軸測（全屋）</div><div class="m">1800×1800</div></div>
+
+  <h2 class="sec">玄關</h2>
+  <div class="grid">
+      <a class="card" href="rooms/01_玄關_01.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/01_玄關_01.jpg" alt="玄關 1" loading="lazy"></div>
+        <div class="body"><div class="t">01　人眼 1.45m</div></div>
       </a>
-      <a class="card" href="img-top.png" target="_blank">
-        <div class="thumb"><img src="img-top.png" alt="俯視圖" loading="lazy"></div>
-        <div class="body"><div class="t">俯視圖</div><div class="m">1600×2700</div></div>
+      <a class="card" href="rooms/01_玄關_02.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/01_玄關_02.jpg" alt="玄關 2" loading="lazy"></div>
+        <div class="body"><div class="t">02　人眼 1.45m</div></div>
       </a>
-      <a class="card" href="img-living.png" target="_blank">
-        <div class="thumb"><img src="img-living.png" alt="客廳" loading="lazy"></div>
-        <div class="body"><div class="t">客廳</div><div class="m">1600×1200</div></div>
+      <a class="card" href="rooms/01_玄關_03.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/01_玄關_03.jpg" alt="玄關 3" loading="lazy"></div>
+        <div class="body"><div class="t">03　人眼 1.45m</div></div>
       </a>
-      <a class="card" href="img-master.png" target="_blank">
-        <div class="thumb"><img src="img-master.png" alt="主人房" loading="lazy"></div>
-        <div class="body"><div class="t">主人房</div><div class="m">1600×1200</div></div>
+      <a class="card" href="rooms/01_玄關_04.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/01_玄關_04.jpg" alt="玄關 4" loading="lazy"></div>
+        <div class="body"><div class="t">04　高空 3/4</div></div>
       </a>
-      <a class="card" href="img-dining.png" target="_blank">
-        <div class="thumb"><img src="img-dining.png" alt="飯廳" loading="lazy"></div>
-        <div class="body"><div class="t">飯廳</div><div class="m">1600×1200</div></div>
-      </a>
-      <a class="card" href="img-helper.png" target="_blank">
-        <div class="thumb"><img src="img-helper.png" alt="工人房" loading="lazy"></div>
-        <div class="body"><div class="t">工人房</div><div class="m">1600×1200</div></div>
-      </a>
-      <a class="card" href="render-axo.png" target="_blank">
-        <div class="thumb"><img src="render-axo.png" alt="軸測（舊版）" loading="lazy"></div>
-        <div class="body"><div class="t">軸測（舊版）</div><div class="m">1700×1400</div></div>
-      </a>
-      <a class="card" href="render-kitchen.png" target="_blank">
-        <div class="thumb"><img src="render-kitchen.png" alt="廚房特寫" loading="lazy"></div>
-        <div class="body"><div class="t">廚房特寫</div><div class="m">1400×1100</div></div>
-      </a></div><h2 class="sec">燈光場景</h2><div class="grid">
-      <a class="card" href="img-day.png" target="_blank">
-        <div class="thumb"><img src="img-day.png" alt="客廳｜日景燈光" loading="lazy"></div>
-        <div class="body"><div class="t">客廳｜日景燈光</div><div class="m">1600×1100</div></div>
-      </a>
-      <a class="card" href="img-night.png" target="_blank">
-        <div class="thumb"><img src="img-night.png" alt="夜景｜全屋燈光" loading="lazy"></div>
-        <div class="body"><div class="t">夜景｜全屋燈光</div><div class="m">1700×1400</div></div>
-      </a>
-      <a class="card" href="img-night-living.png" target="_blank">
-        <div class="thumb"><img src="img-night-living.png" alt="客廳｜夜景燈光" loading="lazy"></div>
-        <div class="body"><div class="t">客廳｜夜景燈光</div><div class="m">1600×1100</div></div>
-      </a>
-      <a class="card" href="img-task-kitchen.png" target="_blank">
-        <div class="thumb"><img src="img-task-kitchen.png" alt="廚房｜工作模式 4000K" loading="lazy"></div>
-        <div class="body"><div class="t">廚房｜工作模式 4000K</div><div class="m">1500×1100</div></div>
-      </a>
-      <a class="card" href="render-day.png" target="_blank">
-        <div class="thumb"><img src="render-day.png" alt="客廳日景（舊版）" loading="lazy"></div>
-        <div class="body"><div class="t">客廳日景（舊版）</div><div class="m">1600×1100</div></div>
-      </a>
-      <a class="card" href="render-night.png" target="_blank">
-        <div class="thumb"><img src="render-night.png" alt="夜景軸測（舊版）" loading="lazy"></div>
-        <div class="body"><div class="t">夜景軸測（舊版）</div><div class="m">1700×1400</div></div>
-      </a>
-      <a class="card" href="render-task.png" target="_blank">
-        <div class="thumb"><img src="render-task.png" alt="廚房工作模式（舊版）" loading="lazy"></div>
-        <div class="body"><div class="t">廚房工作模式（舊版）</div><div class="m">1500×1100</div></div>
-      </a></div><h2 class="sec">圖則</h2><div class="grid">
-      <a class="card" href="img-ref.png" target="_blank">
-        <div class="thumb"><img src="img-ref.png" alt="原裝圖則對照" loading="lazy"></div>
-        <div class="body"><div class="t">原裝圖則對照</div><div class="m">3200×2100</div></div>
-      </a>
-      <a class="card" href="img-concept.png" target="_blank">
-        <div class="thumb"><img src="img-concept.png" alt="空間想像圖" loading="lazy"></div>
-        <div class="body"><div class="t">空間想像圖</div><div class="m">2200×3260</div></div>
-      </a>
-      <a class="card" href="render-dimensions.png" target="_blank">
-        <div class="thumb"><img src="render-dimensions.png" alt="尺寸圖" loading="lazy"></div>
-        <div class="body"><div class="t">尺寸圖</div><div class="m">1600×2000</div></div>
+      <a class="card" href="rooms/01_玄關_05.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/01_玄關_05.jpg" alt="玄關 5" loading="lazy"></div>
+        <div class="body"><div class="t">05　高空 3/4</div></div>
       </a></div>
-  <h2 class="sec">平面圖（A3 · 1:50）</h2>
-  <div class="grid">    <a class="card" href="elevations/A-01_%E6%A8%99%E5%B0%BA%E5%AF%B8%E5%B9%B3%E9%9D%A2%E5%9C%96.svg" target="_blank">
-      <div class="thumb" style="background:#fff;display:flex;align-items:center;justify-content:center">
-        <img src="elevations/A-01_%E6%A8%99%E5%B0%BA%E5%AF%B8%E5%B9%B3%E9%9D%A2%E5%9C%96.svg" alt="A-01 標尺寸平面圖" style="object-fit:contain">
-      </div>
-      <div class="body"><div class="t">A-01 標尺寸平面圖</div><div class="m">1:50 @ A3 · 每間房標長闊及呎²</div></div>
-    </a>  </div>
-    <h2 class="sec">立面圖（A3 · 1:15）</h2>
+  <h2 class="sec">工人房</h2>
   <div class="grid">
-    <a class="card" href="elevations/E-01.svg" target="_blank">
-      <div class="thumb" style="background:#fff;display:flex;align-items:center;justify-content:center">
-        <img src="elevations/E-01.svg" alt="E-01 廚房立面" style="object-fit:contain">
-      </div>
-      <div class="body"><div class="t">E-01 廚房 北牆立面</div><div class="m">1:15 @ A3 · 9100mm 闊</div></div>
-    </a>
-    <a class="card" href="elevations/E-02.svg" target="_blank">
-      <div class="thumb" style="background:#fff;display:flex;align-items:center;justify-content:center">
-        <img src="elevations/E-02.svg" alt="E-02 客廁立面" style="object-fit:contain">
-      </div>
-      <div class="body"><div class="t">E-02 客廁 北牆立面</div><div class="m">1:15 @ A3 · 4490mm 闊</div></div>
-    </a>
-    <a class="card" href="elevations/E-03.svg" target="_blank">
-      <div class="thumb" style="background:#fff;display:flex;align-items:center;justify-content:center">
-        <img src="elevations/E-03.svg" alt="E-03 套廁立面" style="object-fit:contain">
-      </div>
-      <div class="body"><div class="t">E-03 套廁 北牆立面</div><div class="m">1:15 @ A3 · 4490mm 闊</div></div>
-    </a>
-    <a class="card" href="elevations/E-04.svg" target="_blank">
-      <div class="thumb" style="background:#fff;display:flex;align-items:center;justify-content:center">
-        <img src="elevations/E-04.svg" alt="E-04 衣櫃立面" style="object-fit:contain">
-      </div>
-      <div class="body"><div class="t">E-04 主人房衣櫃 立面</div><div class="m">1:15 @ A3 · 7050mm 闊</div></div>
-    </a>
-    <a class="card" href="elevations/立面圖_E01-E04.pdf" target="_blank">
-      <div class="thumb" style="background:#F1E9DC;display:flex;align-items:center;justify-content:center;font-size:34px">PDF</div>
-      <div class="body"><div class="t">立面圖合集 PDF</div><div class="m">A3 × 4 頁 · 可直接印</div></div>
-    </a>
-  </div>  <h2 class="sec">大樣圖（A3 · 1:5 / 1:20）</h2>
+      <a class="card" href="rooms/02_工人房_01.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/02_工人房_01.jpg" alt="工人房 1" loading="lazy"></div>
+        <div class="body"><div class="t">01　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/02_工人房_02.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/02_工人房_02.jpg" alt="工人房 2" loading="lazy"></div>
+        <div class="body"><div class="t">02　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/02_工人房_03.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/02_工人房_03.jpg" alt="工人房 3" loading="lazy"></div>
+        <div class="body"><div class="t">03　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/02_工人房_04.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/02_工人房_04.jpg" alt="工人房 4" loading="lazy"></div>
+        <div class="body"><div class="t">04　高空 3/4</div></div>
+      </a>
+      <a class="card" href="rooms/02_工人房_05.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/02_工人房_05.jpg" alt="工人房 5" loading="lazy"></div>
+        <div class="body"><div class="t">05　高空 3/4</div></div>
+      </a></div>
+  <h2 class="sec">睡房 3（細女房）</h2>
   <div class="grid">
-    <a class="card" href="elevations/D-01_%E8%A1%A3%E6%AB%83%E5%85%A7%E9%9A%94.svg" target="_blank">
-      <div class="thumb" style="background:#fff;display:flex;align-items:center;justify-content:center"><img src="elevations/D-01_%E8%A1%A3%E6%AB%83%E5%85%A7%E9%9A%94.svg" style="object-fit:contain" alt="D-01"></div>
-      <div class="body"><div class="t">D-01 衣櫃內隔</div><div class="m">立面 1:20 ＋ 剖面 1:10</div></div>
-    </a>
-    <a class="card" href="elevations/D-02_%E5%BB%9A%E6%88%BF%E6%AA%AF%E9%9D%A2%E6%94%B6%E5%8F%A3.svg" target="_blank">
-      <div class="thumb" style="background:#fff;display:flex;align-items:center;justify-content:center"><img src="elevations/D-02_%E5%BB%9A%E6%88%BF%E6%AA%AF%E9%9D%A2%E6%94%B6%E5%8F%A3.svg" style="object-fit:contain" alt="D-02"></div>
-      <div class="body"><div class="t">D-02 廚房檯面收口</div><div class="m">剖面 1:5</div></div>
-    </a>
-    <a class="card" href="elevations/D-03_%E5%A4%A9%E8%8A%B1%E7%87%88%E6%A7%BD.svg" target="_blank">
-      <div class="thumb" style="background:#fff;display:flex;align-items:center;justify-content:center"><img src="elevations/D-03_%E5%A4%A9%E8%8A%B1%E7%87%88%E6%A7%BD.svg" style="object-fit:contain" alt="D-03"></div>
-      <div class="body"><div class="t">D-03 天花燈槽</div><div class="m">剖面 1:5</div></div>
-    </a>
-    <a class="card" href="elevations/D-04_%E6%AB%83%E9%96%80%E5%88%86%E6%A0%BC%E8%A1%A8.svg" target="_blank">
-      <div class="thumb" style="background:#fff;display:flex;align-items:center;justify-content:center"><img src="elevations/D-04_%E6%AB%83%E9%96%80%E5%88%86%E6%A0%BC%E8%A1%A8.svg" style="object-fit:contain" alt="D-04"></div>
-      <div class="body"><div class="t">D-04 櫃門分格表</div><div class="m">9 組櫃 · 門數／門闊</div></div>
-    </a>
-    <a class="card" href="elevations/%E5%A4%A7%E6%A8%A3%E5%9C%96_D01-D04.pdf" target="_blank">
-      <div class="thumb" style="background:#F1E9DC;display:flex;align-items:center;justify-content:center;font-size:34px">PDF</div>
-      <div class="body"><div class="t">大樣圖合集 PDF</div><div class="m">A3 × 4 頁</div></div>
-    </a>
-  </div>  <h2 class="sec">3D 模型及原檔下載</h2>
-  <table>
-    <thead><tr><th>檔案</th><th>說明</th><th class="num">大小</th><th></th></tr></thead>
-    <tbody><tr><td><a href="hangsun-9d-3d.glb">3D 模型（GLB / glTF 2.0）</a></td><td class="muted">可在任何 3D viewer 開啟，423 個網格</td><td class="num">4.89 MB</td><td><a class="dl" href="hangsun-9d-3d.glb" download>下載</a></td></tr><tr><td><a href="hangsun-9d-3d-v7-lighting.blend">Blender 原檔（v30 燈光）</a></td><td class="muted">423 物件、含尺寸標註及三套燈光</td><td class="num">3.26 MB</td><td><a class="dl" href="hangsun-9d-3d-v7-lighting.blend" download>下載</a></td></tr><tr><td><a href="hangsun-9d-3d-v6-daughters.blend">Blender 原檔（v29 女兒房）</a></td><td class="muted">上一版</td><td class="num">3.26 MB</td><td><a class="dl" href="hangsun-9d-3d-v6-daughters.blend" download>下載</a></td></tr><tr><td><a href="hangsun-9d-3d-v5-kitchen.blend">Blender 原檔（v28 廚房）</a></td><td class="muted">上一版</td><td class="num">3.15 MB</td><td><a class="dl" href="hangsun-9d-3d-v5-kitchen.blend" download>下載</a></td></tr><tr><td><a href="hangsun-9d-3d-v4-storage.blend">Blender 原檔（v27 儲物）</a></td><td class="muted">上一版</td><td class="num">3.11 MB</td><td><a class="dl" href="hangsun-9d-3d-v4-storage.blend" download>下載</a></td></tr><tr><td><a href="3d.html">互動 3D 檢視器（HTML 單檔）</a></td><td class="muted">three.js 內嵌，可離線旋轉</td><td class="num">7.15 MB</td><td><a class="dl" href="3d.html" download>下載</a></td></tr></tbody>
-  </table>
-  <p class="muted" style="margin-top:14px">
-    GLB 為 glTF 2.0 二進位格式，可直接拖入 Blender / Windows 3D 檢視器 / three.js / Sketchfab。
-    不含燈光及相機，只有幾何及材質。
-  </p>
+      <a class="card" href="rooms/03_睡房3_01.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/03_睡房3_01.jpg" alt="睡房 3（細女房） 1" loading="lazy"></div>
+        <div class="body"><div class="t">01　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/03_睡房3_02.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/03_睡房3_02.jpg" alt="睡房 3（細女房） 2" loading="lazy"></div>
+        <div class="body"><div class="t">02　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/03_睡房3_03.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/03_睡房3_03.jpg" alt="睡房 3（細女房） 3" loading="lazy"></div>
+        <div class="body"><div class="t">03　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/03_睡房3_04.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/03_睡房3_04.jpg" alt="睡房 3（細女房） 4" loading="lazy"></div>
+        <div class="body"><div class="t">04　高空 3/4</div></div>
+      </a>
+      <a class="card" href="rooms/03_睡房3_05.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/03_睡房3_05.jpg" alt="睡房 3（細女房） 5" loading="lazy"></div>
+        <div class="body"><div class="t">05　高空 3/4</div></div>
+      </a></div>
+  <h2 class="sec">客廳</h2>
+  <div class="grid">
+      <a class="card" href="rooms/04_客廳_01.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/04_客廳_01.jpg" alt="客廳 1" loading="lazy"></div>
+        <div class="body"><div class="t">01　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/04_客廳_02.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/04_客廳_02.jpg" alt="客廳 2" loading="lazy"></div>
+        <div class="body"><div class="t">02　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/04_客廳_03.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/04_客廳_03.jpg" alt="客廳 3" loading="lazy"></div>
+        <div class="body"><div class="t">03　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/04_客廳_04.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/04_客廳_04.jpg" alt="客廳 4" loading="lazy"></div>
+        <div class="body"><div class="t">04　高空 3/4</div></div>
+      </a>
+      <a class="card" href="rooms/04_客廳_05.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/04_客廳_05.jpg" alt="客廳 5" loading="lazy"></div>
+        <div class="body"><div class="t">05　高空 3/4</div></div>
+      </a></div>
+  <h2 class="sec">飯廳</h2>
+  <div class="grid">
+      <a class="card" href="rooms/05_飯廳_01.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/05_飯廳_01.jpg" alt="飯廳 1" loading="lazy"></div>
+        <div class="body"><div class="t">01　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/05_飯廳_02.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/05_飯廳_02.jpg" alt="飯廳 2" loading="lazy"></div>
+        <div class="body"><div class="t">02　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/05_飯廳_03.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/05_飯廳_03.jpg" alt="飯廳 3" loading="lazy"></div>
+        <div class="body"><div class="t">03　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/05_飯廳_04.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/05_飯廳_04.jpg" alt="飯廳 4" loading="lazy"></div>
+        <div class="body"><div class="t">04　高空 3/4</div></div>
+      </a>
+      <a class="card" href="rooms/05_飯廳_05.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/05_飯廳_05.jpg" alt="飯廳 5" loading="lazy"></div>
+        <div class="body"><div class="t">05　高空 3/4</div></div>
+      </a></div>
+  <h2 class="sec">廚房</h2>
+  <div class="grid">
+      <a class="card" href="rooms/06_廚房_01.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/06_廚房_01.jpg" alt="廚房 1" loading="lazy"></div>
+        <div class="body"><div class="t">01　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/06_廚房_02.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/06_廚房_02.jpg" alt="廚房 2" loading="lazy"></div>
+        <div class="body"><div class="t">02　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/06_廚房_03.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/06_廚房_03.jpg" alt="廚房 3" loading="lazy"></div>
+        <div class="body"><div class="t">03　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/06_廚房_04.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/06_廚房_04.jpg" alt="廚房 4" loading="lazy"></div>
+        <div class="body"><div class="t">04　高空 3/4</div></div>
+      </a>
+      <a class="card" href="rooms/06_廚房_05.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/06_廚房_05.jpg" alt="廚房 5" loading="lazy"></div>
+        <div class="body"><div class="t">05　高空 3/4</div></div>
+      </a></div>
+  <h2 class="sec">客廁</h2>
+  <div class="grid">
+      <a class="card" href="rooms/07_客廁_01.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/07_客廁_01.jpg" alt="客廁 1" loading="lazy"></div>
+        <div class="body"><div class="t">01　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/07_客廁_02.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/07_客廁_02.jpg" alt="客廁 2" loading="lazy"></div>
+        <div class="body"><div class="t">02　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/07_客廁_03.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/07_客廁_03.jpg" alt="客廁 3" loading="lazy"></div>
+        <div class="body"><div class="t">03　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/07_客廁_04.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/07_客廁_04.jpg" alt="客廁 4" loading="lazy"></div>
+        <div class="body"><div class="t">04　高空 3/4</div></div>
+      </a>
+      <a class="card" href="rooms/07_客廁_05.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/07_客廁_05.jpg" alt="客廁 5" loading="lazy"></div>
+        <div class="body"><div class="t">05　高空 3/4</div></div>
+      </a></div>
+  <h2 class="sec">睡房 2（大女房）</h2>
+  <div class="grid">
+      <a class="card" href="rooms/08_睡房2_01.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/08_睡房2_01.jpg" alt="睡房 2（大女房） 1" loading="lazy"></div>
+        <div class="body"><div class="t">01　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/08_睡房2_02.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/08_睡房2_02.jpg" alt="睡房 2（大女房） 2" loading="lazy"></div>
+        <div class="body"><div class="t">02　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/08_睡房2_03.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/08_睡房2_03.jpg" alt="睡房 2（大女房） 3" loading="lazy"></div>
+        <div class="body"><div class="t">03　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/08_睡房2_04.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/08_睡房2_04.jpg" alt="睡房 2（大女房） 4" loading="lazy"></div>
+        <div class="body"><div class="t">04　高空 3/4</div></div>
+      </a>
+      <a class="card" href="rooms/08_睡房2_05.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/08_睡房2_05.jpg" alt="睡房 2（大女房） 5" loading="lazy"></div>
+        <div class="body"><div class="t">05　高空 3/4</div></div>
+      </a></div>
+  <h2 class="sec">走廊</h2>
+  <div class="grid">
+      <a class="card" href="rooms/09_走廊_01.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/09_走廊_01.jpg" alt="走廊 1" loading="lazy"></div>
+        <div class="body"><div class="t">01　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/09_走廊_02.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/09_走廊_02.jpg" alt="走廊 2" loading="lazy"></div>
+        <div class="body"><div class="t">02　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/09_走廊_03.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/09_走廊_03.jpg" alt="走廊 3" loading="lazy"></div>
+        <div class="body"><div class="t">03　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/09_走廊_04.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/09_走廊_04.jpg" alt="走廊 4" loading="lazy"></div>
+        <div class="body"><div class="t">04　高空 3/4</div></div>
+      </a>
+      <a class="card" href="rooms/09_走廊_05.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/09_走廊_05.jpg" alt="走廊 5" loading="lazy"></div>
+        <div class="body"><div class="t">05　高空 3/4</div></div>
+      </a></div>
+  <h2 class="sec">套廁</h2>
+  <div class="grid">
+      <a class="card" href="rooms/10_套廁_01.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/10_套廁_01.jpg" alt="套廁 1" loading="lazy"></div>
+        <div class="body"><div class="t">01　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/10_套廁_02.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/10_套廁_02.jpg" alt="套廁 2" loading="lazy"></div>
+        <div class="body"><div class="t">02　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/10_套廁_03.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/10_套廁_03.jpg" alt="套廁 3" loading="lazy"></div>
+        <div class="body"><div class="t">03　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/10_套廁_04.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/10_套廁_04.jpg" alt="套廁 4" loading="lazy"></div>
+        <div class="body"><div class="t">04　高空 3/4</div></div>
+      </a>
+      <a class="card" href="rooms/10_套廁_05.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/10_套廁_05.jpg" alt="套廁 5" loading="lazy"></div>
+        <div class="body"><div class="t">05　高空 3/4</div></div>
+      </a></div>
+  <h2 class="sec">主人房</h2>
+  <div class="grid">
+      <a class="card" href="rooms/11_主人房_01.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/11_主人房_01.jpg" alt="主人房 1" loading="lazy"></div>
+        <div class="body"><div class="t">01　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/11_主人房_02.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/11_主人房_02.jpg" alt="主人房 2" loading="lazy"></div>
+        <div class="body"><div class="t">02　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/11_主人房_03.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/11_主人房_03.jpg" alt="主人房 3" loading="lazy"></div>
+        <div class="body"><div class="t">03　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/11_主人房_04.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/11_主人房_04.jpg" alt="主人房 4" loading="lazy"></div>
+        <div class="body"><div class="t">04　高空 3/4</div></div>
+      </a>
+      <a class="card" href="rooms/11_主人房_05.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/11_主人房_05.jpg" alt="主人房 5" loading="lazy"></div>
+        <div class="body"><div class="t">05　高空 3/4</div></div>
+      </a></div>
+  <h2 class="sec">主人房凹位</h2>
+  <div class="grid">
+      <a class="card" href="rooms/12_主人房凹位_01.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/12_主人房凹位_01.jpg" alt="主人房凹位 1" loading="lazy"></div>
+        <div class="body"><div class="t">01　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/12_主人房凹位_02.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/12_主人房凹位_02.jpg" alt="主人房凹位 2" loading="lazy"></div>
+        <div class="body"><div class="t">02　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/12_主人房凹位_03.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/12_主人房凹位_03.jpg" alt="主人房凹位 3" loading="lazy"></div>
+        <div class="body"><div class="t">03　人眼 1.45m</div></div>
+      </a>
+      <a class="card" href="rooms/12_主人房凹位_04.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/12_主人房凹位_04.jpg" alt="主人房凹位 4" loading="lazy"></div>
+        <div class="body"><div class="t">04　高空 3/4</div></div>
+      </a>
+      <a class="card" href="rooms/12_主人房凹位_05.jpg" target="_blank">
+        <div class="thumb"><img src="rooms/12_主人房凹位_05.jpg" alt="主人房凹位 5" loading="lazy"></div>
+        <div class="body"><div class="t">05　高空 3/4</div></div>
+      </a></div>
+  <h2 class="sec">檔案下載</h2>
+  <table><thead><tr><th>檔案</th><th>說明</th><th class="num">大小</th><th></th></tr></thead>
+  <tbody><tr><td><a href="hangsun-9d-3d.glb">3D 模型（GLB / glTF 2.0）</a></td><td class="muted">423 個網格</td><td class="num">4.89 MB</td><td><a class="dl" href="hangsun-9d-3d.glb" download>下載</a></td></tr><tr><td><a href="hangsun-9d-3d-v7-lighting.blend">Blender 原檔（v30 燈光）</a></td><td class="muted">含尺寸標註及燈光</td><td class="num">3.26 MB</td><td><a class="dl" href="hangsun-9d-3d-v7-lighting.blend" download>下載</a></td></tr><tr><td><a href="hangsun-9d-3d-v6-daughters.blend">Blender 原檔（v29）</a></td><td class="muted">女兒房</td><td class="num">3.26 MB</td><td><a class="dl" href="hangsun-9d-3d-v6-daughters.blend" download>下載</a></td></tr><tr><td><a href="3d.html">互動 3D 檢視器</a></td><td class="muted">three.js 內嵌，可離線旋轉</td><td class="num">7.15 MB</td><td><a class="dl" href="3d.html" download>下載</a></td></tr><tr><td><a href="elevations/立面圖_E01-E04.pdf">立面圖 A3 × 4</a></td><td class="muted">廚房／客廁／套廁／衣櫃</td><td class="num">0.11 MB</td><td><a class="dl" href="elevations/立面圖_E01-E04.pdf" download>下載</a></td></tr><tr><td><a href="elevations/大樣圖_D01-D04.pdf">大樣圖 A3 × 4</a></td><td class="muted">衣櫃內隔／檯面／燈槽／門格</td><td class="num">0.20 MB</td><td><a class="dl" href="elevations/大樣圖_D01-D04.pdf" download>下載</a></td></tr><tr><td><a href="elevations/A-01_標尺寸平面圖.svg">標尺寸平面圖</a></td><td class="muted">1:50，每房長闊</td><td class="num">0.03 MB</td><td><a class="dl" href="elevations/A-01_標尺寸平面圖.svg" download>下載</a></td></tr></tbody></table>
 </main>
-<footer>2026-11-28｜Blender 4.5.9 LTS · Cycles GPU</footer>
-</body>
-</html>
-
-
-
+<footer>2026-11-28｜Blender 4.5.9 LTS · Cycles GPU · 1400×950（網頁版 900px）</footer>
+</body></html>
