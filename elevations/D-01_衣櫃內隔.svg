@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420.0mm" height="297.0mm" viewBox="0 0 420.0 297.0">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Microsoft JhengHei, sans-serif">
+<rect x="10" y="10" width="400.0" height="277.0" fill="none" stroke="#000" stroke-width="0.5"/>
+<rect x="13" y="13" width="394.0" height="271.0" fill="none" stroke="#000" stroke-width="0.25"/>
+<text x="26" y="24" font-size="5.0" font-weight="bold">D-01 主人房衣櫃｜內隔大樣</text>
+<text x="26" y="30" font-size="2.6" fill="#666">立面 1:20　剖面 1:10　櫃長 7.05 呎（2150mm）× 深 1.97 呎（600mm）× 高 2340mm</text>
+<rect x="40.0" y="60.0" width="215.0" height="234.0" fill="#FAF7F1" stroke="#000" stroke-width="0.5"/>
+<line x1="83.00" y1="60.0" x2="83.00" y2="294.0" stroke="#000" stroke-width="0.35"/>
+<line x1="126.00" y1="60.0" x2="126.00" y2="294.0" stroke="#000" stroke-width="0.35"/>
+<line x1="169.00" y1="60.0" x2="169.00" y2="294.0" stroke="#000" stroke-width="0.35"/>
+<line x1="212.00" y1="60.0" x2="212.00" y2="294.0" stroke="#000" stroke-width="0.35"/>
+<line x1="40.0" y1="60.00" x2="255.0" y2="60.00" stroke="#B03A2E" stroke-width="0.25" stroke-dasharray="3 1.5"/>
+<text x="258.00" y="61.00" font-size="2.2" fill="#B03A2E">櫃頂 2340</text>
+<line x1="40.0" y1="94.00" x2="255.0" y2="94.00" stroke="#B03A2E" stroke-width="0.25" stroke-dasharray="3 1.5"/>
+<text x="258.00" y="95.00" font-size="2.2" fill="#B03A2E">頂層板 2000</text>
+<line x1="40.0" y1="114.00" x2="255.0" y2="114.00" stroke="#B03A2E" stroke-width="0.25" stroke-dasharray="3 1.5"/>
+<text x="258.00" y="115.00" font-size="2.2" fill="#B03A2E">掛衣通（上）1800</text>
+<line x1="40.0" y1="194.00" x2="255.0" y2="194.00" stroke="#B03A2E" stroke-width="0.25" stroke-dasharray="3 1.5"/>
+<text x="258.00" y="195.00" font-size="2.2" fill="#B03A2E">掛衣通（下）1000 / 層板</text>
+<line x1="40.0" y1="224.00" x2="255.0" y2="224.00" stroke="#B03A2E" stroke-width="0.25" stroke-dasharray="3 1.5"/>
+<text x="258.00" y="225.00" font-size="2.2" fill="#B03A2E">抽屜面 700</text>
+<line x1="40.0" y1="274.00" x2="255.0" y2="274.00" stroke="#B03A2E" stroke-width="0.25" stroke-dasharray="3 1.5"/>
+<text x="258.00" y="275.00" font-size="2.2" fill="#B03A2E">抽屜底 200</text>
+<line x1="40.0" y1="294.00" x2="255.0" y2="294.00" stroke="#B03A2E" stroke-width="0.25" stroke-dasharray="3 1.5"/>
+<text x="258.00" y="295.00" font-size="2.2" fill="#B03A2E">櫃底 0（離地 60）</text>
+<line x1="40.00" y1="304.00" x2="255.00" y2="304.00" stroke="#000" stroke-width="0.25"/>
+<line x1="40.00" y1="302.40" x2="40.00" y2="305.60" stroke="#000" stroke-width="0.25"/>
+<line x1="255.00" y1="302.40" x2="255.00" y2="305.60" stroke="#000" stroke-width="0.25"/>
+<text x="147.50" y="302.80" font-size="2.4" text-anchor="middle">2150mm（5 門 × 430）</text>
+<line x1="30.00" y1="60.00" x2="30.00" y2="294.00" stroke="#000" stroke-width="0.25"/>
+<line x1="28.40" y1="60.00" x2="31.60" y2="60.00" stroke="#000" stroke-width="0.25"/>
+<line x1="28.40" y1="294.00" x2="31.60" y2="294.00" stroke="#000" stroke-width="0.25"/>
+<text x="28.80" y="177.00" font-size="2.4" text-anchor="middle" transform="rotate(-90 28.80 177.00)">2340mm</text>
+<text x="290.0" y="64.0" font-size="3.2" font-weight="bold">A-A 剖面</text>
+<rect x="290.0" y="70.0" width="60.0" height="234.0" fill="#FAF7F1" stroke="#000" stroke-width="0.5"/>
+<rect x="290.0" y="70.0" width="1.8" height="234.0" fill="#ddd" stroke="#000" stroke-width="0.3"/>
+<rect x="290.0" y="70.0" width="60.0" height="1.8" fill="#ddd" stroke="#000" stroke-width="0.3"/>
+<line x1="292.0" y1="124.00" x2="348.0" y2="124.00" stroke="#333" stroke-width="0.3"/>
+<text x="353.00" y="125.00" font-size="2.1">掛衣通 Ø25 不銹鋼</text>
+<line x1="292.0" y1="144.00" x2="348.0" y2="144.00" stroke="#333" stroke-width="0.3"/>
+<text x="353.00" y="145.00" font-size="2.1">層板 18mm 夾板</text>
+<line x1="292.0" y1="164.00" x2="348.0" y2="164.00" stroke="#333" stroke-width="0.3"/>
+<text x="353.00" y="165.00" font-size="2.1">層板</text>
+<line x1="292.0" y1="264.00" x2="348.0" y2="264.00" stroke="#333" stroke-width="0.3"/>
+<text x="353.00" y="265.00" font-size="2.1">抽屜 ×4（200 高）</text>
+<line x1="290.00" y1="312.00" x2="350.00" y2="312.00" stroke="#000" stroke-width="0.25"/>
+<line x1="290.00" y1="310.40" x2="290.00" y2="313.60" stroke="#000" stroke-width="0.25"/>
+<line x1="350.00" y1="310.40" x2="350.00" y2="313.60" stroke="#000" stroke-width="0.25"/>
+<text x="320.00" y="310.80" font-size="2.4" text-anchor="middle">600</text>
+<text x="26" y="200" font-size="3.2" font-weight="bold">櫃內配置（每門一格）</text>
+<text x="26" y="207" font-size="2.3">1. 櫃深 600，內淨 560；背板 9mm 防潮板。</text>
+<text x="26" y="212" font-size="2.3">2. 掛衣通 Ø25 不銹鋼，離背板 90；上通 1800、下通 1000。</text>
+<text x="26" y="217" font-size="2.3">3. 層板 18mm E0 夾板，可調高度（每 32mm 一孔）。</text>
+<text x="26" y="222" font-size="2.3">4. 抽屜 4 個，面板 200 高，隱藏路軌。</text>
+<text x="26" y="227" font-size="2.3">5. 櫃頂到 2340，離天花 360（可放行李箱）。</text>
+<text x="26" y="232" font-size="2.3">6. 門鉸：每門 4 隻，110° 緩衝。</text>
+<rect x="302.0" y="253.0" width="100" height="34" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<line x1="302.0" y1="264.0" x2="402.0" y2="264.0" stroke="#000" stroke-width="0.3"/>
+<line x1="302.0" y1="275.0" x2="402.0" y2="275.0" stroke="#000" stroke-width="0.3"/>
+<line x1="344.0" y1="264.0" x2="344.0" y2="287.0" stroke="#000" stroke-width="0.3"/>
+<text x="305.0" y="260.0" font-size="3.5" font-weight="bold">恒順園 9座 9D</text>
+<text x="347.0" y="260.0" font-size="2.5">方案 1.8D</text>
+<text x="305.0" y="271.0" font-size="3.1" font-weight="bold">D-01</text>
+<text x="347.0" y="271.0" font-size="2.5">衣櫃內隔 1:20</text>
+<text x="305.0" y="282.0" font-size="2.3">2026-11-28</text>
+<text x="347.0" y="282.0" font-size="2.3">Blender 4.5.9</text>
+</g></svg>
