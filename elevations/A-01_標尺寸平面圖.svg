@@ -52,7 +52,6 @@
 <rect x="95.95" y="196.28" width="4.02" height="1.95" fill="#111" stroke="none" opacity="0.85"/>
 <rect x="34.19" y="196.28" width="61.75" height="1.95" fill="#111" stroke="none" opacity="0.85"/>
 <rect x="113.32" y="196.28" width="9.39" height="1.95" fill="#111" stroke="none" opacity="0.85"/>
-<rect x="122.71" y="210.60" width="29.93" height="1.95" fill="#111" stroke="none" opacity="0.85"/>
 <rect x="134.66" y="82.59" width="42.61" height="1.95" fill="#111" stroke="none" opacity="0.85"/>
 <rect x="94.85" y="140.80" width="2.19" height="20.79" fill="#111" stroke="none" opacity="0.85"/>
 <rect x="94.85" y="173.78" width="2.19" height="19.69" fill="#111" stroke="none" opacity="0.85"/>
@@ -98,9 +97,6 @@
 <text x="74.64" y="226.31" font-size="2.7" font-weight="bold" text-anchor="middle" fill="#111">主人房</text>
 <text x="74.64" y="230.01" font-size="2.2" text-anchor="middle" fill="#1B4F9C">13.3 × 10.2 呎</text>
 <text x="74.64" y="233.21" font-size="2.0" text-anchor="middle" fill="#777">135 呎²</text>
-<text x="128.77" y="233.47" font-size="2.7" font-weight="bold" text-anchor="middle" fill="#111">凹位</text>
-<text x="128.77" y="237.17" font-size="2.2" text-anchor="middle" fill="#1B4F9C">4.5 × 7.8 呎</text>
-<text x="128.77" y="240.37" font-size="2.0" text-anchor="middle" fill="#777">35 呎²</text>
 <line x1="32.0" y1="270.3808" x2="179.46224" y2="270.3808" stroke="#000" stroke-width="0.3"/>
 <line x1="32.0" y1="268.3808" x2="32.0" y2="272.3808" stroke="#000" stroke-width="0.3"/>
 <line x1="179.46224" y1="268.3808" x2="179.46224" y2="272.3808" stroke="#000" stroke-width="0.3"/>
@@ -125,9 +121,10 @@
 <text x="268.0" y="122.2" font-size="2.2" fill="#333">1. 底圖已按 42.1 px = 1 呎 校準，</text>
 <text x="268.0" y="127.0" font-size="2.2" fill="#333">    與模型房間框重疊對照。</text>
 <text x="268.0" y="131.8" font-size="2.2" fill="#333">2. 面積來源：土地註冊處 實用 692 呎。</text>
-<text x="268.0" y="136.6" font-size="2.2" fill="#333">3. 樓底 2700 為同類 1990 年住宅常用值，</text>
-<text x="268.0" y="141.4" font-size="2.2" fill="#333">    須現場量度確認。</text>
-<text x="268.0" y="146.2" font-size="2.2" fill="#333">4. 圖則誤差約 ±2%，訂造前必須覆尺。</text>
+<text x="268.0" y="136.6" font-size="2.2" fill="#333">3. 依圖則，右下角（原標示 4.5×7.8 呎）不屬於本單位，已刪除。</text>
+<text x="268.0" y="141.4" font-size="2.2" fill="#333">4. 樓底 2700 為同類 1990 年住宅常用值，</text>
+<text x="268.0" y="146.2" font-size="2.2" fill="#333">    須現場量度確認。</text>
+<text x="268.0" y="151.0" font-size="2.2" fill="#333">4. 圖則誤差約 ±2%，訂造前必須覆尺。</text>
 <rect x="302.0" y="253.0" width="100" height="34" fill="#fff" stroke="#000" stroke-width="0.4"/>
 <line x1="302.0" y1="264.0" x2="402.0" y2="264.0" stroke="#000" stroke-width="0.3"/>
 <line x1="302.0" y1="275.0" x2="402.0" y2="275.0" stroke="#000" stroke-width="0.3"/>
