@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>恒順園 9D · 校正版 3D（A-01 平面）</title>
+<style>
+  :root{
+    --bg1:#f4efe8; --bg2:#e7ded2; --ink:#2b2622; --muted:#6f655b;
+    --card:rgba(255,253,249,.86); --line:rgba(120,105,90,.22);
+    --accent:#b0764a;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;overflow:hidden;background:
+    radial-gradient(120% 90% at 50% 0%, var(--bg1) 0%, var(--bg2) 100%);
+    color:var(--ink);font-family:-apple-system,"Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  #app{position:fixed;inset:0}
+  canvas{display:block}
+
+  header{position:fixed;top:0;left:0;right:0;padding:16px 20px 10px;pointer-events:none;z-index:10}
+  h1{font-size:16px;line-height:1.35;margin:0;font-weight:700;letter-spacing:.2px}
+  header p{margin:3px 0 0;font-size:11.5px;color:var(--muted)}
+  header a{color:var(--accent);text-decoration:none;pointer-events:auto}
+  header a:hover{text-decoration:underline}
+
+  #ui{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));
+      transform:translateX(-50%);display:flex;gap:8px;flex-wrap:wrap;justify-content:center;
+      z-index:10;padding:0 12px;max-width:min(760px,94vw)}
+  .grp{display:flex;background:var(--card);border:1px solid var(--line);border-radius:12px;
+       padding:4px;gap:2px;backdrop-filter:blur(8px);box-shadow:0 6px 22px rgba(60,45,30,.10)}
+  button{appearance:none;border:0;background:transparent;color:var(--ink);
+         font:inherit;font-size:12.5px;padding:7px 12px;border-radius:9px;cursor:pointer;
+         white-space:nowrap;transition:.15s}
+  button:hover{background:rgba(176,118,74,.10)}
+  button[aria-pressed="true"]{background:var(--accent);color:#fff}
+
+  #hint{position:fixed;right:16px;bottom:calc(max(18px,env(safe-area-inset-bottom)) + 56px);
+        font-size:11px;color:var(--muted);z-index:10;text-align:right;line-height:1.6;
+        pointer-events:none;opacity:.85}
+
+  .lbl{font-size:11.5px;line-height:1.25;text-align:center;color:#332c26;
+       background:rgba(255,253,249,.92);border:1px solid rgba(120,105,90,.28);
+       border-radius:7px;padding:3px 7px;white-space:nowrap;
+       box-shadow:0 2px 8px rgba(60,45,30,.10);pointer-events:none}
+  .lbl b{font-weight:700}
+  .lbl span{display:block;font-size:10px;color:#7d7166;margin-top:1px}
+
+  #load{position:fixed;inset:0;display:grid;place-items:center;z-index:30;
+        background:linear-gradient(180deg,#f6f1ea,#e9e0d5);transition:opacity .45s}
+  #load.done{opacity:0;pointer-events:none}
+  .spin{width:34px;height:34px;border-radius:50%;border:3px solid rgba(176,118,74,.25);
+        border-top-color:var(--accent);animation:sp 900ms linear infinite;margin:0 auto 12px}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  #load p{font-size:12.5px;color:var(--muted);text-align:center;margin:0}
+  #err{max-width:420px;text-align:center;font-size:12.5px;color:#8a3a2a;line-height:1.7;padding:0 20px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+
+<header>
+  <h1>恒順園 9 座 9 樓 D 室 · 方案 1.8D（校正版）</h1>
+  <p>實用 692 呎｜外圍 7.37 × 11.37 m｜按 A-01 標尺寸平面圖重建｜<a href="../index.html">完整報告</a> · <a href="../report.html">PDF</a>　
+     <span style="color:#9a8d80">尺寸未經現場度尺</span></p>
+</header>
+
+<div id="hint">拖曳旋轉 · 滾輪／雙指縮放 · 右鍵平移</div>
+
+<div id="ui">
+  <div class="grp" id="gView">
+    <button data-view="iso" aria-pressed="true">立體</button>
+    <button data-view="top">俯視</button>
+    <button data-view="entry">入口</button>
+  </div>
+  <div class="grp" id="gMode">
+    <button data-mode="cut" aria-pressed="true">剖視</button>
+    <button data-mode="full">完整外殼</button>
+  </div>
+  <div class="grp">
+    <button id="bLabels" aria-pressed="true">標籤</button>
+  </div>
+</div>
+
+<div id="load">
+  <div style="text-align:center">
+    <div class="spin"></div>
+    <p id="loadTxt">載入模型…</p>
+    <div id="err"></div>
+  </div>
+</div>
+
+<script type="importmap">
+{ "imports": {
+    "three": "https://unpkg.com/three@0.187.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.187.0/examples/jsm/"
+} }
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const CX = 3.69, CZ = 5.68;          // 平面中心（glTF: x, z）
+const MODELS = { cut: 'v2_cut.glb?v=1', full: 'v2_full.glb?v=1' };
+
+// 房間標籤：plan x, plan y（= glTF z）, 名稱, 尺寸
+const ROOMS = [
+  ['玄關',   4.30, 0.75, '1.53 × 1.29 m'],
+  ['睡房3',  1.42, 2.39, '2.63 × 2.00 m'],
+  ['客廳',   3.99, 2.44, '2.28 × 2.09 m'],
+  ['工人房', 6.20, 1.91, '2.13 × 1.04 m'],
+  ['飯廳',   2.17, 4.38, '4.12 × 1.81 m'],
+  ['廚房',   5.77, 4.27, '2.98 × 1.48 m'],
+  ['客廁',   5.31, 5.92, '1.44 × 1.63 m'],
+  ['睡房2',  1.65, 6.68, '3.09 × 2.58 m'],
+  ['走廊',   3.90, 6.75, '1.29 × 2.72 m'],
+  ['套廁',   5.31, 7.83, '1.44 × 2.00 m'],
+  ['主人房', 2.32, 9.69, '4.43 × 2.96 m'],
+  ['凹位',   5.31, 10.05,'1.44 × 2.24 m'],
+];
+
+const app = document.getElementById('app');
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+app.appendChild(renderer.domElement);
+
+const labelRenderer = new CSS2DRenderer();
+labelRenderer.setSize(innerWidth, innerHeight);
+Object.assign(labelRenderer.domElement.style, {
+  position: 'fixed', top: '0', left: '0', pointerEvents: 'none', zIndex: '5'
+});
+app.appendChild(labelRenderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = null;
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.045).texture;
+
+const camera = new THREE.PerspectiveCamera(38, innerWidth / innerHeight, 0.1, 120);
+camera.position.set(11.5, 9.5, 13.5);
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(CX, 0.6, CZ);
+controls.enableDamping = true;
+controls.dampingFactor = 0.075;
+controls.minDistance = 3;
+controls.maxDistance = 34;
+controls.maxPolarAngle = Math.PI * 0.495;
+controls.update();
+
+// 燈光
+const hemi = new THREE.HemisphereLight(0xffffff, 0xcbb9a4, 1.15);
+scene.add(hemi);
+const key = new THREE.DirectionalLight(0xfff4e6, 2.6);
+key.position.set(9, 14, 6);
+key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048);
+key.shadow.camera.left = -9; key.shadow.camera.right = 9;
+key.shadow.camera.top = 9;   key.shadow.camera.bottom = -9;
+key.shadow.camera.near = 1;  key.shadow.camera.far = 40;
+key.shadow.bias = -0.0007;
+key.shadow.normalBias = 0.02;
+scene.add(key);
+const fill = new THREE.DirectionalLight(0xdfe8ff, 0.55);
+fill.position.set(-8, 6, -7);
+scene.add(fill);
+
+// 地面接影
+const ground = new THREE.Mesh(
+  new THREE.PlaneGeometry(60, 60),
+  new THREE.ShadowMaterial({ color: 0x6b5540, opacity: 0.16 })
+);
+ground.rotation.x = -Math.PI / 2;
+ground.position.y = -0.005;
+ground.receiveShadow = true;
+scene.add(ground);
+
+// 標籤
+const labelGroup = new THREE.Group();
+scene.add(labelGroup);
+function buildLabels(h) {
+  labelGroup.clear();
+  for (const [name, x, z, size] of ROOMS) {
+    const el = document.createElement('div');
+    el.className = 'lbl';
+    el.innerHTML = `<b>${name}</b><span>${size}</span>`;
+    const o = new CSS2DObject(el);
+    o.position.set(x, h, z);
+    labelGroup.add(o);
+  }
+}
+
+// 載入模型
+let current = null, mode = 'cut', labelsOn = true;
+const loader = new GLTFLoader();
+function load(m) {
+  return new Promise((res, rej) => {
+    loader.load(MODELS[m], (gltf) => {
+      const root = gltf.scene;
+      root.traverse((o) => {
+        if (o.isMesh) {
+          o.castShadow = true;
+          o.receiveShadow = true;
+          const mats = Array.isArray(o.material) ? o.material : [o.material];
+          mats.forEach((mt) => { if (mt) mt.side = THREE.DoubleSide; });
+        }
+      });
+      res(root);
+    }, undefined, rej);
+  });
+}
+
+function setMode(m) {
+  if (m === mode && current) return Promise.resolve();
+  mode = m;
+  return load(m).then((root) => {
+    if (current) { scene.remove(current); disposeTree(current); }
+    current = root;
+    scene.add(current);
+    buildLabels(m === 'cut' ? 1.55 : 2.95);
+    labelGroup.visible = labelsOn && m === 'cut';
+    document.querySelectorAll('#gMode button').forEach((b) =>
+      b.setAttribute('aria-pressed', b.dataset.mode === m));
+    document.getElementById('hint').textContent =
+      m === 'cut' ? '拖曳旋轉 · 滾輪／雙指縮放 · 右鍵平移'
+                  : '完整外殼：睇樓底同外觀 · 轉回「剖視」睇間隔';
+  }).catch(() => { fail('模型載入失敗，請重新整理。'); throw new Error('load'); });
+}
+
+function disposeTree(o) {
+  o.traverse((n) => {
+    if (n.isMesh) {
+      n.geometry?.dispose();
+      const mats = Array.isArray(n.material) ? n.material : [n.material];
+      mats.forEach((m) => m?.dispose());
+    }
+  });
+}
+
+const VIEWS = {
+  iso:   { p: [11.5, 9.5, 13.5], t: [CX, 0.6, CZ] },
+  top:   { p: [CX, 17.5, CZ + 0.01], t: [CX, 0, CZ] },
+  entry: { p: [3.02, 1.52, 0.55], t: [3.35, 1.25, 5.60] },
+};
+let anim = null;
+async function goView(v) {
+  // 入口係室內視角：剖切版牆高唔夠，要先轉完整外殼
+  if (v === 'entry' && mode !== 'full') await setMode('full');
+  const d = VIEWS[v];
+  anim = { t0: performance.now(), dur: 700,
+           p0: camera.position.clone(), p1: new THREE.Vector3(...d.p),
+           t0v: controls.target.clone(), t1: new THREE.Vector3(...d.t) };
+  document.querySelectorAll('#gView button').forEach((b) =>
+    b.setAttribute('aria-pressed', b.dataset.view === v));
+}
+controls.addEventListener('start', () => { anim = null; });
+
+document.getElementById('gView').addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (b) goView(b.dataset.view);
+});
+document.getElementById('gMode').addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (b) setMode(b.dataset.mode);
+});
+document.getElementById('bLabels').addEventListener('click', (e) => {
+  const b = e.currentTarget;
+  labelsOn = !labelsOn;
+  labelGroup.visible = labelsOn && mode === 'cut';
+  b.setAttribute('aria-pressed', String(labelsOn));
+});
+
+function fail(msg) {
+  document.getElementById('loadTxt').textContent = '';
+  document.getElementById('err').textContent = msg;
+}
+
+addEventListener('resize', () => {
+  camera.aspect = innerWidth / innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+  labelRenderer.setSize(innerWidth, innerHeight);
+});
+
+const clock = new THREE.Clock();
+renderer.setAnimationLoop(() => {
+  const t = performance.now();
+  if (anim) {
+    const k = Math.min(1, (t - anim.t0) / anim.dur);
+    const e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+    camera.position.lerpVectors(anim.p0, anim.p1, e);
+    controls.target.lerpVectors(anim.t0v, anim.t1, e);
+    if (k >= 1) anim = null;
+  }
+  controls.update(clock.getDelta());
+  renderer.render(scene, camera);
+  labelRenderer.render(scene, camera);
+});
+
+// 可用 ?view=top&mode=full 直接開某個視角（方便分享）
+const qs = new URLSearchParams(location.search);
+const qMode = qs.get('mode') === 'full' ? 'full' : 'cut';
+setMode(qMode).then(() => {
+  document.getElementById('load').classList.add('done');
+  const v = qs.get('view');
+  if (v && VIEWS[v]) {
+    camera.position.set(...VIEWS[v].p);
+    controls.target.set(...VIEWS[v].t);
+    controls.update();
+    document.querySelectorAll('#gView button').forEach((b) =>
+      b.setAttribute('aria-pressed', String(b.dataset.view === v)));
+    if (v === 'entry' && qMode !== 'full') setMode('full');
+  }
+}).catch(() => {});
+</script>
+</body>
+</html>
