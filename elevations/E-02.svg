@@ -6,24 +6,16 @@
 <text x="26.0" y="24" font-size="5.2" font-weight="bold">客廁 北牆立面</text>
 <text x="88.0" y="24" font-size="3.4" fill="#555">1:15 @ A3</text>
 <rect x="115.38159999999999" y="55.0" width="91.2368" height="180.0" fill="#F7F3EC" stroke="none"/>
-<rect x="203.37" y="85.00" width="3.25" height="100.00" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<rect x="119.24" y="201.67" width="46.74" height="29.33" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<text x="142.61" y="217.33" font-size="2.1" text-anchor="middle" fill="#333">浴缸1</text>
-<rect x="137.12" y="156.95" width="0.61" height="2.33" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<rect x="177.36" y="55.59" width="0.81" height="2.33" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<rect x="203.37" y="183.00" width="3.25" height="2.00" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<rect x="203.37" y="85.00" width="3.25" height="2.00" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<rect x="204.99" y="85.00" width="1.63" height="100.00" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<rect x="199.91" y="185.00" width="6.71" height="50.00" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<rect x="199.91" y="55.00" width="6.71" height="30.00" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<rect x="203.37" y="85.00" width="3.25" height="100.00" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<rect x="121.27" y="207.00" width="22.35" height="24.00" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<text x="132.45" y="220.00" font-size="2.1" text-anchor="middle" fill="#333">廁1</text>
-<rect x="172.07" y="180.33" width="30.48" height="4.67" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<text x="187.31" y="183.67" font-size="2.1" text-anchor="middle" fill="#333">盆1</text>
-<rect x="137.73" y="211.47" width="0.61" height="2.33" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<rect x="165.37" y="211.47" width="0.81" height="2.33" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<rect x="193.21" y="211.47" width="0.61" height="2.33" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
+<rect x="145.05" y="201.67" width="51.00" height="29.33" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
+<text x="170.55" y="217.33" font-size="2.1" text-anchor="middle" fill="#333">浴缸1</text>
+<rect x="164.56" y="156.95" width="0.81" height="2.33" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
+<rect x="115.38" y="75.00" width="23.98" height="156.00" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
+<text x="127.37" y="154.00" font-size="2.1" text-anchor="middle" fill="#333">走廊</text>
+<rect x="147.28" y="207.00" width="24.38" height="24.00" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
+<text x="159.48" y="220.00" font-size="2.1" text-anchor="middle" fill="#333">廁1</text>
+<rect x="202.76" y="180.33" width="3.86" height="4.67" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
+<rect x="165.17" y="211.47" width="0.81" height="2.33" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
+<rect x="195.44" y="211.47" width="0.81" height="2.33" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
 <line x1="101.38159999999999" y1="235.00" x2="212.6184" y2="235.00" stroke="#B03A2E" stroke-width="0.28" />
 <line x1="109.38159999999999" y1="235.00" x2="115.38159999999999" y2="235.00" stroke="#B03A2E" stroke-width="0.3"/>
 <text x="213.6184" y="236.00" font-size="2.6" fill="#B03A2E">0　完成面 FFL ±0</text>

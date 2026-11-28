@@ -6,15 +6,21 @@
 <text x="26.0" y="24" font-size="5.2" font-weight="bold">主人房衣櫃 立面</text>
 <text x="88.0" y="24" font-size="3.4" fill="#555">1:15 @ A3</text>
 <rect x="89.37199999999999" y="55.0" width="143.25600000000003" height="180.0" fill="#F7F3EC" stroke="none"/>
-<rect x="117.82" y="78.33" width="0.41" height="150.00" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<rect x="146.47" y="78.33" width="0.41" height="150.00" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<rect x="175.12" y="78.33" width="0.41" height="150.00" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
-<rect x="203.77" y="78.33" width="0.41" height="150.00" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
 <rect x="98.52" y="115.00" width="3.45" height="56.67" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
 <rect x="89.37" y="75.00" width="143.26" height="156.00" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
 <text x="161.00" y="154.00" font-size="2.1" text-anchor="middle" fill="#333">主人房衣</text>
+<rect x="92.83" y="211.47" width="0.61" height="2.33" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
 <rect x="89.37" y="65.67" width="5.08" height="6.67" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
 <rect x="93.84" y="64.00" width="0.61" height="1.33" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
+<rect x="147.28" y="177.67" width="20.32" height="13.33" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
+<text x="157.44" y="185.33" font-size="2.1" text-anchor="middle" fill="#333">床主_枕2</text>
+<rect x="143.22" y="205.67" width="89.41" height="22.67" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
+<text x="187.92" y="218.00" font-size="2.1" text-anchor="middle" fill="#333">床主_框</text>
+<rect x="145.25" y="191.00" width="87.38" height="14.67" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
+<text x="188.94" y="199.33" font-size="2.1" text-anchor="middle" fill="#333">床主_墊</text>
+<rect x="169.64" y="181.67" width="62.99" height="9.33" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
+<text x="201.13" y="187.33" font-size="2.1" text-anchor="middle" fill="#333">床主_被</text>
+<rect x="140.17" y="165.00" width="3.45" height="63.33" fill="none" stroke="#1a1a1a" stroke-width="0.35"/>
 <line x1="75.37199999999999" y1="235.00" x2="238.62800000000001" y2="235.00" stroke="#B03A2E" stroke-width="0.28" />
 <line x1="83.37199999999999" y1="235.00" x2="89.37199999999999" y2="235.00" stroke="#B03A2E" stroke-width="0.3"/>
 <text x="239.62800000000001" y="236.00" font-size="2.6" fill="#B03A2E">0　完成面 FFL ±0</text>
