@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297.0mm" height="420.0mm" viewBox="0 0 297.0 420.0">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Microsoft JhengHei, sans-serif">
+<rect x="8" y="8" width="281.0" height="404.0" fill="none" stroke="#000" stroke-width="0.5"/>
+<rect x="11" y="11" width="275.0" height="398.0" fill="none" stroke="#000" stroke-width="0.25"/>
+<text x="26" y="26" font-size="4.4" font-weight="bold">地坪及牆身飾面圖</text>
+<text x="26" y="32" font-size="2.3" fill="#666">飾面表及油漆面積計算</text>
+<text x="26" y="48" font-size="2.8" font-weight="bold">地坪飾面</text>
+<rect x="26" y="52.4" width="206" height="5.0" fill="#EFEFEF" stroke="#000" stroke-width="0.3"/>
+<text x="27" y="56" font-size="1.95" font-weight="bold">位置</text>
+<text x="71" y="56" font-size="1.95" font-weight="bold">飾面</text>
+<text x="113" y="56" font-size="1.95" font-weight="bold">規格</text>
+<text x="191" y="56" font-size="1.95" font-weight="bold">數量</text>
+<text x="27" y="61.0" font-size="1.95">客廳／飯廳／走廊</text>
+<text x="71" y="61.0" font-size="1.95">木紋地板</text>
+<text x="113" y="61.0" font-size="1.95">SPC 或複合木，厚 8 mm</text>
+<text x="191" y="61.0" font-size="1.95">約 16.5 m²</text>
+<line x1="26" y1="62.4" x2="232" y2="62.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="66.0" font-size="1.95">睡房 2</text>
+<text x="71" y="66.0" font-size="1.95">木紋地板</text>
+<text x="113" y="66.0" font-size="1.95">同上</text>
+<text x="191" y="66.0" font-size="1.95">約 8.7 m²</text>
+<line x1="26" y1="67.4" x2="232" y2="67.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="71.0" font-size="1.95">睡房 3</text>
+<text x="71" y="71.0" font-size="1.95">木紋地板</text>
+<text x="113" y="71.0" font-size="1.95">同上</text>
+<text x="191" y="71.0" font-size="1.95">約 3.7 m²</text>
+<line x1="26" y1="72.4" x2="232" y2="72.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="76.0" font-size="1.95">主人房</text>
+<text x="71" y="76.0" font-size="1.95">木紋地板</text>
+<text x="113" y="76.0" font-size="1.95">同上</text>
+<text x="191" y="76.0" font-size="1.95">約 15.2 m²</text>
+<line x1="26" y1="77.4" x2="232" y2="77.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="81.0" font-size="1.95">工人房</text>
+<text x="71" y="81.0" font-size="1.95">木紋地板</text>
+<text x="113" y="81.0" font-size="1.95">同上</text>
+<text x="191" y="81.0" font-size="1.95">約 5.5 m²</text>
+<line x1="26" y1="82.4" x2="232" y2="82.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="86.0" font-size="1.95">廚房</text>
+<text x="71" y="86.0" font-size="1.95">地磚</text>
+<text x="113" y="86.0" font-size="1.95">600×600 防滑</text>
+<text x="191" y="86.0" font-size="1.95">約 3.1 m²</text>
+<line x1="26" y1="87.4" x2="232" y2="87.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="91.0" font-size="1.95">客廁</text>
+<text x="71" y="91.0" font-size="1.95">地磚</text>
+<text x="113" y="91.0" font-size="1.95">300×300 防滑 R10</text>
+<text x="191" y="91.0" font-size="1.95">約 2.9 m²</text>
+<line x1="26" y1="92.4" x2="232" y2="92.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="96.0" font-size="1.95">套廁</text>
+<text x="71" y="96.0" font-size="1.95">地磚</text>
+<text x="113" y="96.0" font-size="1.95">300×300 防滑 R10</text>
+<text x="191" y="96.0" font-size="1.95">約 3.1 m²</text>
+<line x1="26" y1="97.4" x2="232" y2="97.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="101.0" font-size="1.95">玄關</text>
+<text x="71" y="101.0" font-size="1.95">地磚</text>
+<text x="113" y="101.0" font-size="1.95">600×600 耐磨</text>
+<text x="191" y="101.0" font-size="1.95">約 1.9 m²</text>
+<line x1="26" y1="102.4" x2="232" y2="102.4" stroke="#999" stroke-width="0.2"/>
+<line x1="26" y1="52.4" x2="26" y2="102.4" stroke="#000" stroke-width="0.3"/>
+<line x1="70" y1="52.4" x2="70" y2="102.4" stroke="#000" stroke-width="0.3"/>
+<line x1="112" y1="52.4" x2="112" y2="102.4" stroke="#000" stroke-width="0.3"/>
+<line x1="190" y1="52.4" x2="190" y2="102.4" stroke="#000" stroke-width="0.3"/>
+<line x1="232" y1="52.4" x2="232" y2="102.4" stroke="#000" stroke-width="0.3"/>
+<text x="26" y="112" font-size="2.8" font-weight="bold">牆身飾面</text>
+<rect x="26" y="116.4" width="206" height="5.0" fill="#EFEFEF" stroke="#000" stroke-width="0.3"/>
+<text x="27" y="120" font-size="1.95" font-weight="bold">位置</text>
+<text x="71" y="120" font-size="1.95" font-weight="bold">飾面</text>
+<text x="113" y="120" font-size="1.95" font-weight="bold">規格</text>
+<text x="191" y="120" font-size="1.95" font-weight="bold">高度</text>
+<text x="27" y="125.0" font-size="1.95">客廳／飯廳／睡房</text>
+<text x="71" y="125.0" font-size="1.95">油漆</text>
+<text x="113" y="125.0" font-size="1.95">啞光乳膠漆，淺米白</text>
+<text x="191" y="125.0" font-size="1.95">全高 2700</text>
+<line x1="26" y1="126.4" x2="232" y2="126.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="130.0" font-size="1.95">廚房</text>
+<text x="71" y="130.0" font-size="1.95">牆磚</text>
+<text x="113" y="130.0" font-size="1.95">300×600 亮面</text>
+<text x="191" y="130.0" font-size="1.95">檯面至 1800</text>
+<line x1="26" y1="131.4" x2="232" y2="131.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="135.0" font-size="1.95">客廁</text>
+<text x="71" y="135.0" font-size="1.95">牆磚</text>
+<text x="113" y="135.0" font-size="1.95">300×600 亮面</text>
+<text x="191" y="135.0" font-size="1.95">全高 2700</text>
+<line x1="26" y1="136.4" x2="232" y2="136.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="140.0" font-size="1.95">套廁</text>
+<text x="71" y="140.0" font-size="1.95">牆磚</text>
+<text x="113" y="140.0" font-size="1.95">300×600 亮面</text>
+<text x="191" y="140.0" font-size="1.95">全高 2700</text>
+<line x1="26" y1="141.4" x2="232" y2="141.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="145.0" font-size="1.95">廁所特色牆</text>
+<text x="71" y="145.0" font-size="1.95">馬賽克</text>
+<text x="113" y="145.0" font-size="1.95">300×300</text>
+<text x="191" y="145.0" font-size="1.95">洗手盆後 1200 闊</text>
+<line x1="26" y1="146.4" x2="232" y2="146.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="150.0" font-size="1.95">玄關</text>
+<text x="71" y="150.0" font-size="1.95">油漆</text>
+<text x="113" y="150.0" font-size="1.95">同客廳</text>
+<text x="191" y="150.0" font-size="1.95">全高</text>
+<line x1="26" y1="151.4" x2="232" y2="151.4" stroke="#999" stroke-width="0.2"/>
+<line x1="26" y1="116.4" x2="26" y2="151.4" stroke="#000" stroke-width="0.3"/>
+<line x1="70" y1="116.4" x2="70" y2="151.4" stroke="#000" stroke-width="0.3"/>
+<line x1="112" y1="116.4" x2="112" y2="151.4" stroke="#000" stroke-width="0.3"/>
+<line x1="190" y1="116.4" x2="190" y2="151.4" stroke="#000" stroke-width="0.3"/>
+<line x1="232" y1="116.4" x2="232" y2="151.4" stroke="#000" stroke-width="0.3"/>
+<text x="26" y="176" font-size="2.8" font-weight="bold">油漆面積計算</text>
+<rect x="26" y="180.4" width="206" height="5.0" fill="#EFEFEF" stroke="#000" stroke-width="0.3"/>
+<text x="27" y="184" font-size="1.95" font-weight="bold">項目</text>
+<text x="85" y="184" font-size="1.95" font-weight="bold">計算</text>
+<text x="181" y="184" font-size="1.95" font-weight="bold">面積（m²）</text>
+<text x="27" y="189.0" font-size="1.95">牆身（全屋）</text>
+<text x="85" y="189.0" font-size="1.95">周長 × 2.7 m − 門窗洞</text>
+<text x="181" y="189.0" font-size="1.95">約 118 m²</text>
+<line x1="26" y1="190.4" x2="232" y2="190.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="194.0" font-size="1.95">天花（全屋）</text>
+<text x="85" y="194.0" font-size="1.95">淨面積</text>
+<text x="181" y="194.0" font-size="1.95">約 59.7 m²</text>
+<line x1="26" y1="195.4" x2="232" y2="195.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="199.0" font-size="1.95">合計</text>
+<text x="85" y="199.0" font-size="1.95"></text>
+<text x="181" y="199.0" font-size="1.95">約 178 m²＝1,915 呎²</text>
+<line x1="26" y1="200.4" x2="232" y2="200.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="204.0" font-size="1.95">加損耗 5%</text>
+<text x="85" y="204.0" font-size="1.95"></text>
+<text x="181" y="204.0" font-size="1.95">約 187 m²＝2,012 呎²</text>
+<line x1="26" y1="205.4" x2="232" y2="205.4" stroke="#999" stroke-width="0.2"/>
+<line x1="26" y1="180.4" x2="26" y2="205.4" stroke="#000" stroke-width="0.3"/>
+<line x1="84" y1="180.4" x2="84" y2="205.4" stroke="#000" stroke-width="0.3"/>
+<line x1="180" y1="180.4" x2="180" y2="205.4" stroke="#000" stroke-width="0.3"/>
+<line x1="232" y1="180.4" x2="232" y2="205.4" stroke="#000" stroke-width="0.3"/>
+<text x="26" y="344.0" font-size="2.8" font-weight="bold">說明</text>
+<text x="26" y="350.0" font-size="1.95">1. 木紋地板用 SPC，厚 8 mm，含防潮墊層及踢腳線 60 mm。</text>
+<text x="26" y="354.3" font-size="1.95">2. 廚房、兩廁地磚須防滑 R10 或以上；廁所牆磚到頂。</text>
+<text x="26" y="358.6" font-size="1.95">3. 油漆：剷底、批灰兩遍、乳膠漆兩遍（淺米白 NCS S1002-Y）。</text>
+<text x="26" y="362.9" font-size="1.95">4. 油漆面積 1,915 呎²，加損耗後約 2,012 呎²。</text>
+<rect x="189.0" y="378.0" width="96" height="30" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<line x1="189.0" y1="388.0" x2="285.0" y2="388.0" stroke="#000" stroke-width="0.3"/>
+<line x1="189.0" y1="398.0" x2="285.0" y2="398.0" stroke="#000" stroke-width="0.3"/>
+<line x1="229.0" y1="388.0" x2="229.0" y2="408.0" stroke="#000" stroke-width="0.3"/>
+<text x="192.0" y="384.5" font-size="3.1" font-weight="bold">恒順園 9座 9D</text>
+<text x="232.0" y="384.5" font-size="2.1">方案 1.8B</text>
+<text x="192.0" y="394.0" font-size="2.8" font-weight="bold">S-02</text>
+<text x="232.0" y="394.0" font-size="2.1">地坪及牆身飾面圖</text>
+<text x="192.0" y="404.0" font-size="1.95">2026-12-02</text>
+<text x="232.0" y="404.0" font-size="1.95">—</text>
+</g></svg>

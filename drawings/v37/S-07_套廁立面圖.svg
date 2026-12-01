@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297.0mm" height="420.0mm" viewBox="0 0 297.0 420.0">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Microsoft JhengHei, sans-serif">
+<rect x="8" y="8" width="281.0" height="404.0" fill="none" stroke="#000" stroke-width="0.5"/>
+<rect x="11" y="11" width="275.0" height="398.0" fill="none" stroke="#000" stroke-width="0.25"/>
+<text x="26" y="26" font-size="4.4" font-weight="bold">套廁立面圖</text>
+<text x="26" y="32" font-size="2.3" fill="#666">1:20 @ A3　牆闊 2000 mm</text>
+<rect x="50.0" y="138.00" width="120.00" height="162.00" fill="#FAF7F1" stroke="#000" stroke-width="1.4"/>
+<line x1="44.0" y1="300.0" x2="176.0" y2="300.0" stroke="#000" stroke-width="1.0"/>
+<line x1="44.0" y1="138.00" x2="176.0" y2="138.00" stroke="#000" stroke-width="0.6" stroke-dasharray="3 2"/>
+<rect x="50.00" y="138.00" width="120.00" height="162.00" fill="url(#tiles)" stroke="#888" stroke-width="0.3"/>
+<rect x="50.00" y="267.00" width="99.00" height="33.00" fill="#FFFFFF" stroke="#555" stroke-width="0.35"/>
+<text x="99.50" y="283.50" font-size="1.8" text-anchor="middle">浴缸 550</text>
+<rect x="155.00" y="225.00" width="15.00" height="27.00" fill="#F0F0F0" stroke="#555" stroke-width="0.35"/>
+<text x="162.50" y="238.50" font-size="1.8" text-anchor="middle">座廁</text>
+<rect x="65.00" y="246.00" width="33.00" height="9.00" fill="#F0F0F0" stroke="#555" stroke-width="0.35"/>
+<text x="81.50" y="250.50" font-size="1.8" text-anchor="middle">洗手盆</text>
+<rect x="62.00" y="186.00" width="39.00" height="42.00" fill="#EAF2F8" stroke="#555" stroke-width="0.35"/>
+<text x="81.50" y="207.00" font-size="1.8" text-anchor="middle">鏡櫃</text>
+<rect x="143.00" y="156.00" width="18.00" height="18.00" fill="#DDD" stroke="#555" stroke-width="0.35"/>
+<text x="152.00" y="165.00" font-size="1.8" text-anchor="middle">抽氣扇</text>
+<line x1="46.0" y1="267.00" x2="50.0" y2="267.00" stroke="#B03A2E" stroke-width="0.3"/>
+<text x="44.0" y="268.00" font-size="1.8" text-anchor="end" fill="#B03A2E">550</text>
+<line x1="46.0" y1="138.00" x2="50.0" y2="138.00" stroke="#B03A2E" stroke-width="0.3"/>
+<text x="44.0" y="139.00" font-size="1.8" text-anchor="end" fill="#B03A2E">2700</text>
+<line x1="50.0" y1="308.0" x2="170.00" y2="308.0" stroke="#000" stroke-width="0.3"/>
+<text x="110.00" y="312.0" font-size="2.0" text-anchor="middle">2000</text>
+<line x1="178.00" y1="300.0" x2="178.00" y2="138.00" stroke="#000" stroke-width="0.3"/>
+<text x="181.00" y="219.00" font-size="2.0" text-anchor="middle" transform="rotate(-90 181.00 219.00)">2700</text>
+<text x="26" y="344.0" font-size="2.8" font-weight="bold">說明</text>
+<text x="26" y="350.0" font-size="1.95">1. 浴缸 1650×750，缸邊高 550（可浸浴）。</text>
+<text x="26" y="354.3" font-size="1.95">2. 牆磚到頂，地磚 300×300 R10。</text>
+<text x="26" y="358.6" font-size="1.95">3. 鏡櫃 650×700 防霧燈。</text>
+<text x="26" y="362.9" font-size="1.95">4. 主人房入口設趟門 750。</text>
+<rect x="189.0" y="378.0" width="96" height="30" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<line x1="189.0" y1="388.0" x2="285.0" y2="388.0" stroke="#000" stroke-width="0.3"/>
+<line x1="189.0" y1="398.0" x2="285.0" y2="398.0" stroke="#000" stroke-width="0.3"/>
+<line x1="229.0" y1="388.0" x2="229.0" y2="408.0" stroke="#000" stroke-width="0.3"/>
+<text x="192.0" y="384.5" font-size="3.1" font-weight="bold">恒順園 9座 9D</text>
+<text x="232.0" y="384.5" font-size="2.1">方案 1.8B</text>
+<text x="192.0" y="394.0" font-size="2.8" font-weight="bold">S-07</text>
+<text x="232.0" y="394.0" font-size="2.1">套廁立面圖</text>
+<text x="192.0" y="404.0" font-size="1.95">2026-12-02</text>
+<text x="232.0" y="404.0" font-size="1.95">1:20</text>
+</g></svg>

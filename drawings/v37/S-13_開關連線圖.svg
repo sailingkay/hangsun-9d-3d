@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297.0mm" height="420.0mm" viewBox="0 0 297.0 420.0">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Microsoft JhengHei, sans-serif">
+<rect x="8" y="8" width="281.0" height="404.0" fill="none" stroke="#000" stroke-width="0.5"/>
+<rect x="11" y="11" width="275.0" height="398.0" fill="none" stroke="#000" stroke-width="0.25"/>
+<text x="26" y="26" font-size="4.4" font-weight="bold">開關連線圖</text>
+<text x="26" y="32" font-size="2.3" fill="#666">14 個開關位及控制關係</text>
+<rect x="26" y="48.4" width="204" height="5.0" fill="#EFEFEF" stroke="#000" stroke-width="0.3"/>
+<text x="27" y="52" font-size="1.95" font-weight="bold">位置</text>
+<text x="53" y="52" font-size="1.95" font-weight="bold">開關</text>
+<text x="79" y="52" font-size="1.95" font-weight="bold">控制</text>
+<text x="165" y="52" font-size="1.95" font-weight="bold">連線</text>
+<text x="27" y="57.0" font-size="1.95">玄關</text>
+<text x="53" y="57.0" font-size="1.95">1 鍵</text>
+<text x="79" y="57.0" font-size="1.95">玄關燈</text>
+<text x="165" y="57.0" font-size="1.95">單控</text>
+<line x1="26" y1="58.4" x2="230" y2="58.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="62.0" font-size="1.95">客廳</text>
+<text x="53" y="62.0" font-size="1.95">3 鍵</text>
+<text x="79" y="62.0" font-size="1.95">客廳主燈／燈槽／射燈</text>
+<text x="165" y="62.0" font-size="1.95">三控（與飯廳）</text>
+<line x1="26" y1="63.4" x2="230" y2="63.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="67.0" font-size="1.95">飯廳</text>
+<text x="53" y="67.0" font-size="1.95">2 鍵</text>
+<text x="79" y="67.0" font-size="1.95">飯廳吊燈／燈槽</text>
+<text x="165" y="67.0" font-size="1.95">雙控</text>
+<line x1="26" y1="68.4" x2="230" y2="68.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="72.0" font-size="1.95">走廊</text>
+<text x="53" y="72.0" font-size="1.95">2 鍵</text>
+<text x="79" y="72.0" font-size="1.95">走廊燈／夜燈</text>
+<text x="165" y="72.0" font-size="1.95">雙控（兩端）</text>
+<line x1="26" y1="73.4" x2="230" y2="73.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="77.0" font-size="1.95">睡房 2</text>
+<text x="53" y="77.0" font-size="1.95">2 鍵</text>
+<text x="79" y="77.0" font-size="1.95">房燈／床頭燈</text>
+<text x="165" y="77.0" font-size="1.95">雙控</text>
+<line x1="26" y1="78.4" x2="230" y2="78.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="82.0" font-size="1.95">睡房 3</text>
+<text x="53" y="82.0" font-size="1.95">1 鍵</text>
+<text x="79" y="82.0" font-size="1.95">房燈</text>
+<text x="165" y="82.0" font-size="1.95">單控</text>
+<line x1="26" y1="83.4" x2="230" y2="83.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="87.0" font-size="1.95">主人房</text>
+<text x="53" y="87.0" font-size="1.95">2 鍵</text>
+<text x="79" y="87.0" font-size="1.95">房燈／燈槽</text>
+<text x="165" y="87.0" font-size="1.95">三控（門口／床頭 ×2）</text>
+<line x1="26" y1="88.4" x2="230" y2="88.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="92.0" font-size="1.95">工人房</text>
+<text x="53" y="92.0" font-size="1.95">1 鍵</text>
+<text x="79" y="92.0" font-size="1.95">房燈</text>
+<text x="165" y="92.0" font-size="1.95">單控</text>
+<line x1="26" y1="93.4" x2="230" y2="93.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="97.0" font-size="1.95">廚房</text>
+<text x="53" y="97.0" font-size="1.95">1 鍵</text>
+<text x="79" y="97.0" font-size="1.95">廚房燈</text>
+<text x="165" y="97.0" font-size="1.95">單控</text>
+<line x1="26" y1="98.4" x2="230" y2="98.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="102.0" font-size="1.95">客廁</text>
+<text x="53" y="102.0" font-size="1.95">1 鍵</text>
+<text x="79" y="102.0" font-size="1.95">廁燈／抽氣扇</text>
+<text x="165" y="102.0" font-size="1.95">雙控</text>
+<line x1="26" y1="103.4" x2="230" y2="103.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="107.0" font-size="1.95">套廁</text>
+<text x="53" y="107.0" font-size="1.95">1 鍵</text>
+<text x="79" y="107.0" font-size="1.95">廁燈／抽氣扇</text>
+<text x="165" y="107.0" font-size="1.95">雙控</text>
+<line x1="26" y1="108.4" x2="230" y2="108.4" stroke="#999" stroke-width="0.2"/>
+<line x1="26" y1="48.4" x2="26" y2="108.4" stroke="#000" stroke-width="0.3"/>
+<line x1="52" y1="48.4" x2="52" y2="108.4" stroke="#000" stroke-width="0.3"/>
+<line x1="78" y1="48.4" x2="78" y2="108.4" stroke="#000" stroke-width="0.3"/>
+<line x1="164" y1="48.4" x2="164" y2="108.4" stroke="#000" stroke-width="0.3"/>
+<line x1="230" y1="48.4" x2="230" y2="108.4" stroke="#000" stroke-width="0.3"/>
+<text x="26" y="125" font-size="2.6" font-weight="bold">智能開關（選配）</text>
+<rect x="26" y="129.4" width="230" height="5.0" fill="#EFEFEF" stroke="#000" stroke-width="0.3"/>
+<text x="27" y="133" font-size="1.95" font-weight="bold">項目</text>
+<text x="67" y="133" font-size="1.95" font-weight="bold">說明</text>
+<text x="27" y="138.0" font-size="1.95">零線</text>
+<text x="67" y="138.0" font-size="1.95">所有開關底盒必須有零線，否則智能開關不能用</text>
+<line x1="26" y1="139.4" x2="256" y2="139.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="143.0" font-size="1.95">底盒</text>
+<text x="67" y="143.0" font-size="1.95">86 型塑膠底盒，不用金屬（金屬屏蔽訊號）</text>
+<line x1="26" y1="144.4" x2="256" y2="144.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="148.0" font-size="1.95">開關型號</text>
+<text x="67" y="148.0" font-size="1.95">Aqara H1 系列（零線版）</text>
+<line x1="26" y1="149.4" x2="256" y2="149.4" stroke="#999" stroke-width="0.2"/>
+<text x="27" y="153.0" font-size="1.95">數量</text>
+<text x="67" y="153.0" font-size="1.95">14 個（與 S-03 電位圖一致）</text>
+<line x1="26" y1="154.4" x2="256" y2="154.4" stroke="#999" stroke-width="0.2"/>
+<line x1="26" y1="129.4" x2="26" y2="154.4" stroke="#000" stroke-width="0.3"/>
+<line x1="66" y1="129.4" x2="66" y2="154.4" stroke="#000" stroke-width="0.3"/>
+<line x1="256" y1="129.4" x2="256" y2="154.4" stroke="#000" stroke-width="0.3"/>
+<text x="26" y="344.0" font-size="2.8" font-weight="bold">說明</text>
+<text x="26" y="350.0" font-size="1.95">1. 雙控／三控須用 4 芯線（或 3 芯 + 中途掣）。</text>
+<text x="26" y="354.3" font-size="1.95">2. 所有開關底盒加零線，預留智能開關升級。</text>
+<text x="26" y="358.6" font-size="1.95">3. 廁所開關放門外，與抽氣扇共用。</text>
+<text x="26" y="362.9" font-size="1.95">4. 床頭開關離地 700，其餘 1100。</text>
+<rect x="189.0" y="378.0" width="96" height="30" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<line x1="189.0" y1="388.0" x2="285.0" y2="388.0" stroke="#000" stroke-width="0.3"/>
+<line x1="189.0" y1="398.0" x2="285.0" y2="398.0" stroke="#000" stroke-width="0.3"/>
+<line x1="229.0" y1="388.0" x2="229.0" y2="408.0" stroke="#000" stroke-width="0.3"/>
+<text x="192.0" y="384.5" font-size="3.1" font-weight="bold">恒順園 9座 9D</text>
+<text x="232.0" y="384.5" font-size="2.1">方案 1.8B</text>
+<text x="192.0" y="394.0" font-size="2.8" font-weight="bold">S-13</text>
+<text x="232.0" y="394.0" font-size="2.1">開關連線圖</text>
+<text x="192.0" y="404.0" font-size="1.95">2026-12-02</text>
+<text x="232.0" y="404.0" font-size="1.95">—</text>
+</g></svg>
