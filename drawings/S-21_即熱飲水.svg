@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420.0mm" height="297.0mm" viewBox="0 0 420.0 297.0">
+<defs><marker id="a1" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1E88E5"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Microsoft JhengHei, sans-serif">
+<rect x="10" y="10" width="400" height="277" fill="none" stroke="#000" stroke-width="0.5"/>
+<rect x="13" y="13" width="394" height="271" fill="none" stroke="#000" stroke-width="0.25"/>
+<text x="26" y="24" font-size="5.0" font-weight="bold">廚房即熱飲水系統（水喉頭直出）</text>
+<text x="26" y="30" font-size="2.6" fill="#666">S-21　平面 1:30　剖面 1:5　2.4 kW 獨立 16A 迴路｜石英石檯面必須工廠開孔</text>
+<text x="28.0" y="54.0" font-size="2.9" font-weight="bold">① 廚房平面（1:30）</text>
+<rect x="28.0" y="58.0" width="101.19" height="50.80" fill="#FAF7F1" stroke="#000" stroke-width="0.6"/>
+<rect x="30.34" y="58.00" width="98.86" height="20.32" fill="#EFE6D8" stroke="#000" stroke-width="0.3"/>
+<text x="80.32" y="68.67" font-size="2.0" text-anchor="middle">工作檯</text>
+<rect x="56.45" y="61.56" width="27.84" height="13.72" fill="#DDE7F3" stroke="#2659D9" stroke-width="0.4"/>
+<text x="70.16" y="69.18" font-size="2.0" text-anchor="middle">星盆</text>
+<rect x="56.96" y="76.29" width="18.29" height="10.16" fill="#E53935" opacity="0.85"/>
+<text x="66.10" y="88.99" font-size="1.9" text-anchor="middle" fill="#B71C1C">主機</text>
+<circle cx="74.23" cy="60.24" r="2.2" fill="#E53935"/>
+<text x="74.23" y="55.97" font-size="1.9" text-anchor="middle" fill="#B71C1C">即熱龍頭</text>
+<path d="M 34.60 82.38 L 56.45 82.38" fill="none" stroke="#1E88E5" stroke-width="1.0" marker-end="url(#a1)"/>
+<text x="44.76" y="86.45" font-size="1.8" fill="#0D47A1">冷水 tee ＋ 閘閥</text>
+<rect x="88.45" y="75.78" width="3.6" height="3.6" fill="#F2CC33" stroke="#000" stroke-width="0.3"/>
+<text x="90.99" y="84.92" font-size="1.8">16A</text>
+<text x="108.77" y="83.40" font-size="1.8" fill="#B8860B">獨立迴路</text>
+<path d="M 77.28 78.32 L 77.28 98.64" fill="none" stroke="#8B5A2B" stroke-width="0.9" stroke-dasharray="2 1.2"/>
+<text x="79.31" y="102.20" font-size="1.8" fill="#8B5A2B">洩壓排水</text>
+<text x="28.0" y="115.80" font-size="2.0" fill="#555">9.96 × 5.00 呎（3036 × 1524 mm）</text>
+<text x="160.0" y="58.0" font-size="2.9" font-weight="bold">② 星盆下剖面（1:5）</text>
+<rect x="160.0" y="62.00" width="120.00" height="140.00" fill="#FAF7F1" stroke="#000" stroke-width="0.45"/>
+<rect x="158.5" y="60.40" width="126.00" height="4.00" fill="#CFC6B8" stroke="#000" stroke-width="0.4"/>
+<rect x="168.00" y="62.00" width="44.00" height="30.00" fill="#DDE7F3" stroke="#2659D9" stroke-width="0.4"/>
+<text x="190.00" y="78.00" font-size="1.9" text-anchor="middle">星盆</text>
+<rect x="226.00" y="94.00" width="36.00" height="60.00" fill="#E53935" opacity="0.85" stroke="#000" stroke-width="0.35"/>
+<text x="244.00" y="126.00" font-size="2.0" text-anchor="middle" fill="#fff">主機</text>
+<text x="244.00" y="131.00" font-size="1.8" text-anchor="middle" fill="#fff">2.4kW</text>
+<rect x="188.00" y="148.00" width="14.00" height="36.00" fill="#BBDEFB" stroke="#000" stroke-width="0.35"/>
+<text x="195.00" y="190.00" font-size="1.8" text-anchor="middle">濾芯</text>
+<circle cx="214.00" cy="158.00" r="4.80" fill="#90CAF9" stroke="#000" stroke-width="0.35"/>
+<text x="214.00" y="158.80" font-size="1.7" text-anchor="middle">減壓</text>
+<path d="M 164.00 174.00 L 214.00 174.00 L 214.00 158.00 L 236.00 158.00 L 236.00 154.00" fill="none" stroke="#1E88E5" stroke-width="0.8"/>
+<path d="M 244.00 94.00 L 244.00 61.20 L 218.00 61.20" fill="none" stroke="#E53935" stroke-width="0.8"/>
+<line x1="160.0" y1="205.00" x2="280.00" y2="205.00" stroke="#B03A2E" stroke-width="0.25"/>
+<text x="220.00" y="208.00" font-size="1.9" text-anchor="middle" fill="#B03A2E">600（內淨 560）</text>
+<text x="160.0" y="213.00" font-size="1.9" fill="#B03A2E">需淨空間 ≥250×250×400</text>
+<text x="160.0" y="214.0" font-size="2.9" font-weight="bold">③ 檯面開孔（1:2）</text>
+<rect x="160.0" y="218.0" width="120.00" height="10.00" fill="#CFC6B8" stroke="#000" stroke-width="0.4"/>
+<rect x="220.00" y="218.0" width="19.00" height="10.00" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<line x1="220.00" y1="214.00" x2="239.00" y2="214.00" stroke="#B03A2E" stroke-width="0.3"/>
+<text x="229.50" y="212.40" font-size="2.0" text-anchor="middle" fill="#B03A2E">Ø38</text>
+<text x="160.0" y="234.00" font-size="2.0">石英石 20mm</text>
+<text x="160.0" y="240.00" font-size="2.0" fill="#B03A2E" font-weight="bold">※ 必須工廠開孔</text>
+<text x="160.0" y="245.00" font-size="1.9">現場開會崩邊或裂整塊</text>
+<text x="160.0" y="250.00" font-size="1.9">孔邊距檯面邊 ≥50、距星盆 ≥40</text>
+<text x="26.0" y="120.0" font-size="2.9" font-weight="bold">④ 系統流程</text>
+<rect x="26.0" y="127.0" width="26" height="13" fill="#1E88E5" opacity="0.9" stroke="#000" stroke-width="0.3"/>
+<text x="39.00" y="135.3" font-size="2.0" text-anchor="middle" fill="#fff">自來水</text>
+<line x1="52.0" y1="133.5" x2="59.0" y2="133.5" stroke="#333" stroke-width="0.5" marker-end="url(#a1)"/>
+<rect x="59.0" y="127.0" width="30" height="13" fill="#90CAF9" opacity="0.9" stroke="#000" stroke-width="0.3"/>
+<text x="74.00" y="135.3" font-size="2.0" text-anchor="middle" fill="#000">減壓＋濾芯</text>
+<line x1="89.0" y1="133.5" x2="96.0" y2="133.5" stroke="#333" stroke-width="0.5" marker-end="url(#a1)"/>
+<rect x="96.0" y="127.0" width="26" height="13" fill="#E53935" opacity="0.9" stroke="#000" stroke-width="0.3"/>
+<text x="109.00" y="135.3" font-size="2.0" text-anchor="middle" fill="#fff">即熱主機</text>
+<line x1="122.0" y1="133.5" x2="129.0" y2="133.5" stroke="#333" stroke-width="0.5" marker-end="url(#a1)"/>
+<rect x="129.0" y="127.0" width="26" height="13" fill="#E53935" opacity="0.9" stroke="#000" stroke-width="0.3"/>
+<text x="142.00" y="135.3" font-size="2.0" text-anchor="middle" fill="#fff">即熱龍頭</text>
+<text x="26.0" y="156.0" font-size="2.9" font-weight="bold">⑤ 規格</text>
+<text x="26.0" y="162.0" font-size="2.05" font-weight="bold">額定功率</text>
+<text x="48.0" y="162.0" font-size="2.0">2.4 kW（部分型號 3.0 kW）</text>
+<text x="26.0" y="166.8" font-size="2.05" font-weight="bold">電源</text>
+<text x="48.0" y="166.8" font-size="2.0">獨立 16A 迴路，2.5mm² 電線</text>
+<text x="26.0" y="171.60000000000002" font-size="2.05" font-weight="bold">流量</text>
+<text x="48.0" y="171.60000000000002" font-size="2.0">2–3 L/min（即熱，無儲水）</text>
+<text x="26.0" y="176.40000000000003" font-size="2.05" font-weight="bold">出水溫度</text>
+<text x="48.0" y="176.40000000000003" font-size="2.0">45 / 65 / 85 / 98°C 可選</text>
+<text x="26.0" y="181.20000000000005" font-size="2.05" font-weight="bold">進水壓力</text>
+<text x="48.0" y="181.20000000000005" font-size="2.0">0.1–0.35 MPa（超過需減壓閥）</text>
+<text x="26.0" y="186.00000000000006" font-size="2.05" font-weight="bold">過濾</text>
+<text x="48.0" y="186.00000000000006" font-size="2.0">PP ＋ 活性碳（可選 RO）</text>
+<text x="26.0" y="190.80000000000007" font-size="2.05" font-weight="bold">安全</text>
+<text x="48.0" y="190.80000000000007" font-size="2.0">過熱、乾燒、洩壓閥</text>
+<text x="26.0" y="195.60000000000008" font-size="2.05" font-weight="bold">檯面開孔</text>
+<text x="48.0" y="195.60000000000008" font-size="2.0">Ø38mm（工廠開孔）</text>
+<text x="26.0" y="210.0" font-size="2.9" font-weight="bold">⑥ 施工要求</text>
+<text x="26.0" y="217.0" font-size="2.05">1. 電源必須獨立 16A 迴路，由電箱專線拉到星盆下，預留 500mm 線尾。</text>
+<text x="26.0" y="221.6" font-size="2.05">2. 冷水在星盆進水管加 tee ＋ 閘閥，方便日後維修。</text>
+<text x="26.0" y="226.2" font-size="2.05">3. 入水加減壓閥（設 0.35 MPa），保護主機。</text>
+<text x="26.0" y="230.8" font-size="2.05">4. 洩壓閥排水管接去水，不可封死。</text>
+<text x="26.0" y="235.4" font-size="2.05">5. 石英石檯面開孔必須在工廠完成（Ø38），現場開會崩邊或裂整塊。</text>
+<text x="26.0" y="240.0" font-size="2.05">6. 星盆下淨空間 ≥250×250×400mm。</text>
+<text x="26.0" y="244.6" font-size="2.05">7. 安裝後測水壓、試漏水 30 分鐘、出水溫度達標。</text>
+<rect x="302.0" y="253.0" width="100" height="34" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<line x1="302.0" y1="264.0" x2="402.0" y2="264.0" stroke="#000" stroke-width="0.3"/>
+<line x1="302.0" y1="275.0" x2="402.0" y2="275.0" stroke="#000" stroke-width="0.3"/>
+<line x1="344.0" y1="264.0" x2="344.0" y2="287.0" stroke="#000" stroke-width="0.3"/>
+<text x="305.0" y="260.0" font-size="3.5" font-weight="bold">恒順園 9座 9D</text>
+<text x="347.0" y="260.0" font-size="2.5">方案 1.8D</text>
+<text x="305.0" y="271.0" font-size="3.1" font-weight="bold">S-21</text>
+<text x="347.0" y="271.0" font-size="2.5">即熱飲水 1:5</text>
+<text x="305.0" y="282.0" font-size="2.3">2026-12-01</text>
+<text x="347.0" y="282.0" font-size="2.3">2.4 kW</text>
+</g></svg>
