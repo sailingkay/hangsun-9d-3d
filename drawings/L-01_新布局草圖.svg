@@ -3,168 +3,137 @@
 <g font-family="Microsoft JhengHei, sans-serif">
 <rect x="10" y="10" width="400" height="277" fill="none" stroke="#000" stroke-width="0.5"/>
 <rect x="13" y="13" width="394" height="271" fill="none" stroke="#000" stroke-width="0.25"/>
-<text x="26" y="24" font-size="5.0" font-weight="bold">恒順園 9 座 9D｜新布局草圖（按 BD 批准圖則）</text>
-<text x="26" y="30" font-size="2.6" fill="#666">L-01　依屋宇署 U.F.S. 58.9141 m²（634 呎²）＋ 圖則 mm 尺寸重建｜比例約 1:37</text>
-<rect x="30.00" y="52.00" width="73.20" height="73.20" fill="#F3EDE2" stroke="none"/>
-<rect x="103.20" y="52.00" width="37.50" height="73.20" fill="#F7F7F7" stroke="none"/>
-<rect x="140.70" y="52.00" width="55.35" height="55.35" fill="#EDF3E8" stroke="none"/>
-<rect x="196.05" y="52.00" width="38.17" height="52.88" fill="#E3EEF7" stroke="none"/>
-<rect x="234.22" y="52.00" width="38.17" height="52.88" fill="#E3EEF7" stroke="none"/>
-<rect x="196.05" y="125.20" width="79.35" height="80.55" fill="#F3EDE2" stroke="none"/>
-<rect x="30.00" y="125.20" width="104.55" height="76.12" fill="#FAF7F1" stroke="none"/>
-<rect x="134.55" y="125.20" width="61.50" height="80.55" fill="#F3EDE2" stroke="none"/>
-<rect x="22.65" y="44.65" width="260.10" height="168.45" fill="none" stroke="#000" stroke-width="1.4"/>
-<rect x="30.00" y="52.00" width="73.20" height="73.20" fill="none" stroke="#333" stroke-width="0.35"/>
-<rect x="103.20" y="52.00" width="37.50" height="73.20" fill="none" stroke="#333" stroke-width="0.35"/>
-<rect x="140.70" y="52.00" width="55.35" height="55.35" fill="none" stroke="#333" stroke-width="0.35"/>
-<rect x="196.05" y="52.00" width="38.17" height="52.88" fill="none" stroke="#333" stroke-width="0.35"/>
-<rect x="234.22" y="52.00" width="38.17" height="52.88" fill="none" stroke="#333" stroke-width="0.35"/>
-<rect x="196.05" y="125.20" width="79.35" height="80.55" fill="none" stroke="#333" stroke-width="0.35"/>
-<rect x="30.00" y="125.20" width="104.55" height="76.12" fill="none" stroke="#333" stroke-width="0.35"/>
-<rect x="134.55" y="125.20" width="61.50" height="80.55" fill="none" stroke="#333" stroke-width="0.35"/>
-<text x="66.60" y="87.10" font-size="2.5" font-weight="bold" text-anchor="middle">飯廳 DINING</text>
-<text x="66.60" y="90.40" font-size="2.1" text-anchor="middle" fill="#333">9.76 × 9.76 呎</text>
-<text x="66.60" y="93.40" font-size="2.0" text-anchor="middle" fill="#777">95 呎²</text>
-<text x="121.95" y="87.10" font-size="2.5" font-weight="bold" text-anchor="middle">玄關+走廊</text>
-<text x="121.95" y="90.40" font-size="2.1" text-anchor="middle" fill="#333">5.00 × 9.76 呎</text>
-<text x="121.95" y="93.40" font-size="2.0" text-anchor="middle" fill="#777">49 呎²</text>
-<text x="168.38" y="78.17" font-size="2.5" font-weight="bold" text-anchor="middle">廚房 KITCHEN</text>
-<text x="168.38" y="81.47" font-size="2.1" text-anchor="middle" fill="#333">7.38 × 7.38 呎</text>
-<text x="168.38" y="84.47" font-size="2.0" text-anchor="middle" fill="#777">54 呎²</text>
-<text x="215.14" y="76.94" font-size="2.5" font-weight="bold" text-anchor="middle">套廁</text>
-<text x="215.14" y="80.24" font-size="2.1" text-anchor="middle" fill="#333">5.09 × 7.05 呎</text>
-<text x="215.14" y="83.24" font-size="2.0" text-anchor="middle" fill="#777">36 呎²</text>
-<text x="253.31" y="76.94" font-size="2.5" font-weight="bold" text-anchor="middle">客廁</text>
-<text x="253.31" y="80.24" font-size="2.1" text-anchor="middle" fill="#333">5.09 × 7.05 呎</text>
-<text x="253.31" y="83.24" font-size="2.0" text-anchor="middle" fill="#777">36 呎²</text>
-<text x="235.72" y="163.97" font-size="2.5" font-weight="bold" text-anchor="middle">主人房 MASTER</text>
-<text x="235.72" y="167.28" font-size="2.1" text-anchor="middle" fill="#333">10.58 × 10.74 呎</text>
-<text x="235.72" y="170.28" font-size="2.0" text-anchor="middle" fill="#777">114 呎²</text>
-<text x="82.28" y="161.76" font-size="2.5" font-weight="bold" text-anchor="middle">客廳 LIVING</text>
-<text x="82.28" y="165.06" font-size="2.1" text-anchor="middle" fill="#333">13.94 × 10.15 呎</text>
-<text x="82.28" y="168.06" font-size="2.0" text-anchor="middle" fill="#777">141 呎²</text>
-<text x="165.30" y="163.97" font-size="2.5" font-weight="bold" text-anchor="middle">睡房 BED RM</text>
-<text x="165.30" y="167.28" font-size="2.1" text-anchor="middle" fill="#333">8.20 × 10.74 呎</text>
-<text x="165.30" y="170.28" font-size="2.0" text-anchor="middle" fill="#777">88 呎²</text>
-<rect x="39.00" y="129.25" width="59.02" height="39.38" fill="#E8D9C6" stroke="#666" stroke-width="0.25"/>
-<text x="68.25" y="148.75" font-size="1.8" text-anchor="middle" fill="#444">梳化 2400</text>
-<rect x="99.00" y="128.50" width="25.80" height="15.75" fill="#333" stroke="#666" stroke-width="0.25"/>
-<text x="111.75" y="152.50" font-size="1.6" text-anchor="middle" fill="#fff">鋼琴</text>
-<rect x="39.00" y="186.25" width="49.20" height="8.62" fill="#C6A57A" stroke="#666" stroke-width="0.25"/>
-<text x="63.75" y="199.00" font-size="1.8" text-anchor="middle" fill="#444">電視櫃 2000</text>
-<rect x="54.00" y="149.50" width="19.50" height="19.50" fill="#E4D6C3" stroke="#666" stroke-width="0.25"/>
-<text x="63.75" y="160.00" font-size="1.8" text-anchor="middle" fill="#444">茶几</text>
-<rect x="49.50" y="77.50" width="34.42" height="19.65" fill="#D8BE9B" stroke="#666" stroke-width="0.25"/>
-<text x="66.75" y="88.75" font-size="1.8" text-anchor="middle" fill="#444">餐桌 1400</text>
-<rect x="51.00" y="67.75" width="7.50" height="7.50" fill="#EFE6D8" stroke="#666" stroke-width="0.25"/>
-<rect x="75.00" y="67.75" width="7.50" height="7.50" fill="#EFE6D8" stroke="#666" stroke-width="0.25"/>
-<rect x="51.00" y="97.75" width="7.50" height="7.50" fill="#EFE6D8" stroke="#666" stroke-width="0.25"/>
-<rect x="75.00" y="97.75" width="7.50" height="7.50" fill="#EFE6D8" stroke="#666" stroke-width="0.25"/>
-<rect x="31.50" y="68.50" width="7.50" height="33.00" fill="#C6A57A" stroke="#666" stroke-width="0.25"/>
-<text x="35.25" y="85.00" font-size="1.6" text-anchor="middle" fill="#444">餐邊</text>
-<rect x="202.50" y="134.50" width="46.73" height="36.90" fill="#E8D9C6" stroke="#666" stroke-width="0.25"/>
-<text x="225.75" y="154.00" font-size="1.8" text-anchor="middle" fill="#444">雙人床 1900</text>
-<rect x="258.75" y="126.25" width="15.00" height="72.00" fill="#D8BE9B" stroke="#666" stroke-width="0.25"/>
-<text x="266.25" y="162.25" font-size="1.6" text-anchor="middle" fill="#444">衣櫃</text>
-<rect x="136.50" y="127.75" width="46.73" height="29.55" fill="#E8D9C6" stroke="#666" stroke-width="0.25"/>
-<text x="159.75" y="143.50" font-size="1.8" text-anchor="middle" fill="#444">單人床 1200</text>
-<rect x="136.50" y="172.00" width="30.00" height="12.00" fill="#D8BE9B" stroke="#666" stroke-width="0.25"/>
-<text x="151.50" y="179.50" font-size="1.6" text-anchor="middle" fill="#444">書檯</text>
-<rect x="141.75" y="54.25" width="53.25" height="15.00" fill="#D8BE9B" stroke="#666" stroke-width="0.25"/>
-<rect x="180.00" y="54.25" width="15.00" height="51.75" fill="#D8BE9B" stroke="#666" stroke-width="0.25"/>
-<text x="161.25" y="61.75" font-size="1.7" text-anchor="middle" fill="#444">L 形檯面 14.8 呎</text>
-<text x="187.50" y="85.75" font-size="1.5" text-anchor="middle" fill="#444">雪櫃</text>
-<rect x="198.00" y="54.25" width="16.50" height="15.00" fill="#CFE3F5" stroke="#666" stroke-width="0.25"/>
-<text x="206.25" y="62.50" font-size="1.4" text-anchor="middle" fill="#444">浴缸</text>
-<rect x="198.00" y="86.50" width="12.00" height="13.50" fill="#CFE3F5" stroke="#666" stroke-width="0.25"/>
-<text x="204.00" y="94.00" font-size="1.4" text-anchor="middle" fill="#444">座廁</text>
-<rect x="236.25" y="54.25" width="16.50" height="15.00" fill="#CFE3F5" stroke="#666" stroke-width="0.25"/>
-<text x="244.50" y="62.50" font-size="1.4" text-anchor="middle" fill="#444">浴缸</text>
-<rect x="236.25" y="86.50" width="12.00" height="13.50" fill="#CFE3F5" stroke="#666" stroke-width="0.25"/>
-<text x="242.25" y="94.00" font-size="1.4" text-anchor="middle" fill="#444">座廁</text>
-<rect x="31.50" y="54.25" width="10.50" height="12.75" fill="#D8BE9B" stroke="#666" stroke-width="0.25"/>
-<text x="36.75" y="71.50" font-size="1.4" text-anchor="middle" fill="#444">鞋櫃</text>
-<rect x="-1.50" y="52.00" width="30.00" height="153.75" fill="#F0F0F0" stroke="#999" stroke-width="0.3" stroke-dasharray="2 1.5"/>
-<text x="13.50" y="67.00" font-size="1.9" text-anchor="middle" fill="#777">公共走廊</text>
-<line x1="28.00" y1="104.50" x2="28.00" y2="127.00" stroke="#B03A2E" stroke-width="1.8"/>
-<path d="M 28.00 127.00 A 22.50 22.50 0 0 0 33.00 104.50" fill="none" stroke="#B03A2E" stroke-width="0.5" stroke-dasharray="2 1.2"/>
-<text x="15.75" y="115.75" font-size="2.0" text-anchor="middle" fill="#B03A2E">大門</text>
-<text x="49.50" y="115.00" font-size="1.8" text-anchor="middle" fill="#B03A2E">玄關</text>
-<line x1="30.00" y1="213.75" x2="275.40" y2="213.75" stroke="#000" stroke-width="0.3"/>
-<line x1="30.00" y1="211.75" x2="30.00" y2="215.75" stroke="#000" stroke-width="0.3"/>
-<line x1="275.40" y1="211.75" x2="275.40" y2="215.75" stroke="#000" stroke-width="0.3"/>
-<text x="152.70" y="223.75" font-size="2.4" text-anchor="middle" fill="#444">32.72 呎（9,970 mm）</text>
-<line x1="20.0" y1="52.00" x2="20.0" y2="205.75" stroke="#000" stroke-width="0.3"/>
-<line x1="18.0" y1="52.00" x2="22.0" y2="52.00" stroke="#000" stroke-width="0.3"/>
-<line x1="18.0" y1="205.75" x2="22.0" y2="205.75" stroke="#000" stroke-width="0.3"/>
-<text x="18.0" y="128.88" font-size="2.4" text-anchor="middle" transform="rotate(-90 18.0 128.88)">20.50 呎（6,250 mm）</text>
-<text x="288.0" y="52" font-size="3.4" font-weight="bold">新舊對照</text>
-<text x="288.0" y="60" font-size="2.2" font-weight="bold">房間</text>
-<text x="308.0" y="60" font-size="2.2" font-weight="bold">舊模型</text>
-<text x="334.0" y="60" font-size="2.2" font-weight="bold">新（BD）</text>
-<text x="362.0" y="60" font-size="2.2" font-weight="bold">差</text>
-<text x="288.0" y="65" font-size="2.1" fill="#000" font-weight="normal">客廳</text>
-<text x="308.0" y="65" font-size="2.1" fill="#000" font-weight="normal">68 呎²</text>
-<text x="334.0" y="65" font-size="2.1" fill="#000" font-weight="normal">142 呎²</text>
-<text x="362.0" y="65" font-size="2.1" fill="#B03A2E" font-weight="normal">+109%</text>
-<text x="288.0" y="69.6" font-size="2.1" fill="#000" font-weight="normal">飯廳</text>
-<text x="308.0" y="69.6" font-size="2.1" fill="#000" font-weight="normal">86 呎²</text>
-<text x="334.0" y="69.6" font-size="2.1" fill="#000" font-weight="normal">99 呎²</text>
-<text x="362.0" y="69.6" font-size="2.1" fill="#B03A2E" font-weight="normal">+15%</text>
-<text x="288.0" y="74.19999999999999" font-size="2.1" fill="#000" font-weight="normal">主人房</text>
-<text x="308.0" y="74.19999999999999" font-size="2.1" fill="#000" font-weight="normal">148 呎²</text>
-<text x="334.0" y="74.19999999999999" font-size="2.1" fill="#000" font-weight="normal">114 呎²</text>
-<text x="362.0" y="74.19999999999999" font-size="2.1" fill="#B03A2E" font-weight="normal">−23%</text>
-<text x="288.0" y="78.79999999999998" font-size="2.1" fill="#000" font-weight="normal">睡房</text>
-<text x="308.0" y="78.79999999999998" font-size="2.1" fill="#000" font-weight="normal">88 呎²</text>
-<text x="334.0" y="78.79999999999998" font-size="2.1" fill="#000" font-weight="normal">88 呎²</text>
-<text x="362.0" y="78.79999999999998" font-size="2.1" fill="#000" font-weight="normal">0</text>
-<text x="288.0" y="83.39999999999998" font-size="2.1" fill="#000" font-weight="normal">廚房</text>
-<text x="308.0" y="83.39999999999998" font-size="2.1" fill="#000" font-weight="normal">50 呎²</text>
-<text x="334.0" y="83.39999999999998" font-size="2.1" fill="#000" font-weight="normal">54.5 呎²</text>
-<text x="362.0" y="83.39999999999998" font-size="2.1" fill="#B03A2E" font-weight="normal">+9%</text>
-<text x="288.0" y="87.99999999999997" font-size="2.1" fill="#000" font-weight="normal">套廁</text>
-<text x="308.0" y="87.99999999999997" font-size="2.1" fill="#000" font-weight="normal">34 呎²</text>
-<text x="334.0" y="87.99999999999997" font-size="2.1" fill="#000" font-weight="normal">36 呎²</text>
-<text x="362.0" y="87.99999999999997" font-size="2.1" fill="#B03A2E" font-weight="normal">+6%</text>
-<text x="288.0" y="92.59999999999997" font-size="2.1" fill="#000" font-weight="normal">客廁</text>
-<text x="308.0" y="92.59999999999997" font-size="2.1" fill="#000" font-weight="normal">28 呎²</text>
-<text x="334.0" y="92.59999999999997" font-size="2.1" fill="#000" font-weight="normal">36 呎²</text>
-<text x="362.0" y="92.59999999999997" font-size="2.1" fill="#B03A2E" font-weight="normal">+29%</text>
-<text x="288.0" y="97.19999999999996" font-size="2.1" fill="#000" font-weight="normal">走廊+玄關</text>
-<text x="308.0" y="97.19999999999996" font-size="2.1" fill="#000" font-weight="normal">59 呎²</text>
-<text x="334.0" y="97.19999999999996" font-size="2.1" fill="#000" font-weight="normal">68 呎²</text>
-<text x="362.0" y="97.19999999999996" font-size="2.1" fill="#B03A2E" font-weight="normal">+15%</text>
-<text x="288.0" y="101.79999999999995" font-size="2.1" fill="#000" font-weight="bold">合計</text>
-<text x="308.0" y="101.79999999999995" font-size="2.1" fill="#000" font-weight="bold">648 呎²</text>
-<text x="334.0" y="101.79999999999995" font-size="2.1" fill="#000" font-weight="bold">634 呎²</text>
-<text x="362.0" y="101.79999999999995" font-size="2.1" fill="#B03A2E" font-weight="bold">−2%</text>
-<text x="288.0" y="114.39999999999995" font-size="3.2" font-weight="bold">三個結論</text>
-<text x="288.0" y="122.4" font-size="2.4" font-weight="bold" fill="#1B5E20">① 客廳大一倍</text>
-<text x="288.0" y="127.4" font-size="2.05">68 → 142 呎²。梳化 2400、電視櫃、鋼琴全部放得落，</text>
-<text x="288.0" y="131.9" font-size="2.05">    之前所有空間妥協（縮梳化／刪電視櫃）可以取消。</text>
-<text x="288.0" y="146.4" font-size="2.4" font-weight="bold" fill="#1B5E20">② 主人房細 23%</text>
-<text x="288.0" y="151.4" font-size="2.05">148 → 114 呎²。雙人床仍放得落，但衣帽間／梳妝檯</text>
-<text x="288.0" y="155.9" font-size="2.05">    要重新考慮，建議改為通頂衣櫃 6 呎。</text>
-<text x="288.0" y="170.4" font-size="2.4" font-weight="bold" fill="#1B5E20">③ 廚房改 L 形</text>
-<text x="288.0" y="175.4" font-size="2.05">54.5 呎² 正方形（7.38 × 7.38）。L 形檯面 14.8 呎，</text>
-<text x="288.0" y="179.9" font-size="2.05">    比單行多 5.9 呎。雪櫃放東南角。</text>
-<text x="288.0" y="220" font-size="3.0" font-weight="bold">尺寸來源</text>
-<text x="288.0" y="227.0" font-size="2.0" fill="#333">• U.F.S. 58.9141 m²：屋宇署 BRAVO 批准圖則（圖號 A1/B/78）</text>
-<text x="288.0" y="231.6" font-size="2.0" fill="#333">• 客廳 4250、睡房 2500×3275、主人房 3225、廚房 2250×2250：</text>
-<text x="288.0" y="236.2" font-size="2.0" fill="#333">   圖則 mm 尺寸鏈（沿長軸 4250+125+2500+125+3225+300 = 10,525）</text>
-<text x="288.0" y="240.8" font-size="2.0" fill="#333">• 客廳／飯廳深 3095、浴室 1550×2150：圖則垂直尺寸鏈</text>
-<text x="288.0" y="245.4" font-size="2.0" fill="#333">• 面積合計 634 呎² 與 BD 官方 U.F.S. 吻合（誤差 &lt;1%）</text>
-<text x="288.0" y="250.0" font-size="2.0" fill="#333"></text>
-<text x="288.0" y="254.6" font-size="2.0" fill="#333">※ 本圖為重建草圖，未經現場度尺；施工前必須覆尺。</text>
-<rect x="292.0" y="253.0" width="100" height="34" fill="#fff" stroke="#000" stroke-width="0.4"/>
-<line x1="292.0" y1="264.0" x2="392.0" y2="264.0" stroke="#000" stroke-width="0.3"/>
-<line x1="292.0" y1="275.0" x2="392.0" y2="275.0" stroke="#000" stroke-width="0.3"/>
-<line x1="334.0" y1="264.0" x2="334.0" y2="287.0" stroke="#000" stroke-width="0.3"/>
-<text x="295.0" y="260.0" font-size="3.5" font-weight="bold">恒順園 9座 9D</text>
-<text x="337.0" y="260.0" font-size="2.5">方案 1.8D</text>
-<text x="295.0" y="271.0" font-size="3.1" font-weight="bold">L-01</text>
-<text x="337.0" y="271.0" font-size="2.5">新布局草圖</text>
-<text x="295.0" y="282.0" font-size="2.3">2026-12-01</text>
-<text x="337.0" y="282.0" font-size="2.3">634 呎²</text>
+<text x="30" y="25" font-size="4.8" font-weight="bold">恒順園 9 座 9D｜新布局草圖 v3（BD 精確尺寸）</text>
+<text x="30" y="31" font-size="2.5" fill="#666">L-01　U.F.S. 58.914 m²（634 呎²，未計窗台）｜室內 9,975 × 6,600 mm（32.72 × 21.65 呎）</text>
+<rect x="34.00" y="56.00" width="97.58" height="63.00" fill="#F6EFE3" stroke="#888" stroke-width="0.2"/>
+<rect x="34.00" y="119.00" width="97.58" height="88.55" fill="#FAF7F1" stroke="#888" stroke-width="0.2"/>
+<rect x="152.23" y="56.00" width="51.66" height="35.63" fill="#EDF3E8" stroke="#888" stroke-width="0.2"/>
+<rect x="203.89" y="56.00" width="35.63" height="22.40" fill="#E3EEF7" stroke="#888" stroke-width="0.2"/>
+<rect x="203.89" y="78.40" width="35.63" height="24.08" fill="#E3EEF7" stroke="#888" stroke-width="0.2"/>
+<rect x="131.58" y="82.11" width="20.65" height="63.14" fill="#F4F4F4" stroke="#888" stroke-width="0.2"/>
+<rect x="131.58" y="145.25" width="55.72" height="62.30" fill="#F6EFE3" stroke="#888" stroke-width="0.2"/>
+<rect x="188.98" y="126.63" width="73.22" height="80.92" fill="#F6EFE3" stroke="#888" stroke-width="0.2"/>
+<rect x="218.87" y="102.48" width="22.96" height="24.15" fill="#FBF3E6" stroke="#888" stroke-width="0.2"/>
+<rect x="32.56" y="54.56" width="231.07" height="2.87" fill="#444"/>
+<rect x="30.57" y="204.12" width="235.06" height="6.86" fill="#111"/>
+<rect x="32.56" y="54.56" width="2.87" height="154.42" fill="#444"/>
+<rect x="258.77" y="99.05" width="6.86" height="111.93" fill="#111"/>
+<rect x="130.14" y="54.56" width="2.87" height="28.98" fill="#444"/>
+<rect x="130.70" y="81.23" width="1.75" height="127.19" fill="#999"/>
+<rect x="186.42" y="144.38" width="1.75" height="64.05" fill="#999"/>
+<rect x="151.36" y="55.12" width="1.75" height="91.00" fill="#999"/>
+<rect x="203.01" y="55.12" width="1.75" height="48.23" fill="#999"/>
+<rect x="130.70" y="144.38" width="132.37" height="1.75" fill="#999"/>
+<rect x="203.01" y="77.53" width="37.38" height="1.75" fill="#999"/>
+<rect x="130.70" y="90.75" width="22.40" height="1.75" fill="#999"/>
+<rect x="22.52" y="116.20" width="11.48" height="48.30" fill="#DCE9F5" stroke="#2659D9" stroke-width="0.3"/>
+<rect x="140.40" y="207.55" width="39.90" height="11.48" fill="#DCE9F5" stroke="#2659D9" stroke-width="0.3"/>
+<rect x="200.60" y="207.55" width="33.60" height="11.48" fill="#DCE9F5" stroke="#2659D9" stroke-width="0.3"/>
+<line x1="105.40" y1="56.00" x2="127.10" y2="56.00" stroke="#fff" stroke-width="2.6"/>
+<text x="116.25" y="54.80" font-size="1.7" text-anchor="middle" fill="#B03A2E">大門 1000</text>
+<line x1="152.23" y1="100.80" x2="152.23" y2="121.10" stroke="#fff" stroke-width="2.6"/>
+<text x="152.23" y="109.75" font-size="1.7" text-anchor="middle" fill="#B03A2E">900</text>
+<line x1="187.30" y1="149.80" x2="187.30" y2="170.10" stroke="#fff" stroke-width="2.6"/>
+<text x="187.30" y="158.75" font-size="1.7" text-anchor="middle" fill="#B03A2E">900</text>
+<line x1="160.00" y1="145.25" x2="181.00" y2="145.25" stroke="#fff" stroke-width="2.6"/>
+<text x="170.50" y="144.05" font-size="1.7" text-anchor="middle" fill="#B03A2E">750</text>
+<line x1="203.89" y1="65.80" x2="203.89" y2="77.00" stroke="#fff" stroke-width="2.6"/>
+<text x="203.89" y="70.20" font-size="1.7" text-anchor="middle" fill="#B03A2E">750</text>
+<line x1="203.89" y1="88.20" x2="203.89" y2="98.00" stroke="#fff" stroke-width="2.6"/>
+<text x="203.89" y="91.90" font-size="1.7" text-anchor="middle" fill="#B03A2E">750</text>
+<line x1="152.23" y1="84.00" x2="152.23" y2="91.00" stroke="#fff" stroke-width="2.6"/>
+<text x="152.23" y="86.30" font-size="1.7" text-anchor="middle" fill="#B03A2E">650</text>
+<text x="82.30" y="71.40" font-size="2.3" font-weight="bold" text-anchor="middle">飯廳 DINING</text>
+<text x="82.30" y="74.30" font-size="1.9" text-anchor="middle" fill="#555">8.16 × 9.00 呎</text>
+<text x="116.60" y="81.20" font-size="2.3" font-weight="bold" text-anchor="middle">玄關</text>
+<text x="82.30" y="161.00" font-size="2.3" font-weight="bold" text-anchor="middle">客廳 LIVING</text>
+<text x="82.30" y="163.90" font-size="1.9" text-anchor="middle" fill="#555">13.94 × 12.65 呎</text>
+<text x="178.20" y="74.20" font-size="2.3" font-weight="bold" text-anchor="middle">廚房 KIT</text>
+<text x="178.20" y="77.10" font-size="1.9" text-anchor="middle" fill="#555">7.38 × 5.09</text>
+<text x="221.60" y="66.50" font-size="2.3" font-weight="bold" text-anchor="middle">客廁</text>
+<text x="221.60" y="69.40" font-size="1.9" text-anchor="middle" fill="#555">5.09 × 3.20</text>
+<text x="221.60" y="90.30" font-size="2.3" font-weight="bold" text-anchor="middle">套廁</text>
+<text x="221.60" y="93.20" font-size="1.9" text-anchor="middle" fill="#555">5.09 × 3.44</text>
+<text x="141.80" y="124.60" font-size="2.3" font-weight="bold" text-anchor="middle">走廊</text>
+<text x="141.80" y="127.50" font-size="1.9" text-anchor="middle" fill="#555">2.95 × 9.02</text>
+<text x="159.30" y="175.00" font-size="2.3" font-weight="bold" text-anchor="middle">睡房 BED RM</text>
+<text x="159.30" y="177.90" font-size="1.9" text-anchor="middle" fill="#555">7.96 × 8.90</text>
+<text x="225.10" y="164.50" font-size="2.3" font-weight="bold" text-anchor="middle">主人房 MASTER</text>
+<text x="225.10" y="167.40" font-size="1.9" text-anchor="middle" fill="#555">10.46 × 11.56</text>
+<text x="230.00" y="114.10" font-size="2.3" font-weight="bold" text-anchor="middle">凹位</text>
+<text x="230.00" y="117.00" font-size="1.9" text-anchor="middle" fill="#555">3.28 × 4.76</text>
+<line x1="34.00" y1="223.54999999999998" x2="262.20" y2="223.54999999999998" stroke="#000" stroke-width="0.3"/>
+<line x1="34.00" y1="221.54999999999998" x2="34.00" y2="225.54999999999998" stroke="#000" stroke-width="0.3"/>
+<line x1="262.20" y1="221.54999999999998" x2="262.20" y2="225.54999999999998" stroke="#000" stroke-width="0.3"/>
+<text x="148.10" y="228.55" font-size="2.2" text-anchor="middle">32.72 呎（9,975 mm 室內）</text>
+<line x1="22.0" y1="56.00" x2="22.0" y2="207.55" stroke="#000" stroke-width="0.3"/>
+<text x="20.0" y="131.60" font-size="2.2" text-anchor="middle" transform="rotate(-90 20.0 131.60)">21.65 呎（6,600 mm）</text>
+<text x="290.0" y="50" font-size="3.2" font-weight="bold">空間尺寸（BD 圖則）</text>
+<text x="290.0" y="57" font-size="2.05" font-weight="normal">客廳＋飯廳</text>
+<text x="332.0" y="57" font-size="2.0" text-anchor="end">4250 × 6600</text>
+<text x="362.0" y="57" font-size="2.0" text-anchor="end">302 呎²</text>
+<text x="290.0" y="61.7" font-size="2.05" font-weight="normal">睡房 BED RM</text>
+<text x="332.0" y="61.7" font-size="2.0" text-anchor="end">2425 × 2712</text>
+<text x="362.0" y="61.7" font-size="2.0" text-anchor="end">71 呎²</text>
+<text x="290.0" y="66.4" font-size="2.05" font-weight="normal">主人房</text>
+<text x="332.0" y="66.4" font-size="2.0" text-anchor="end">3187 × 3525</text>
+<text x="362.0" y="66.4" font-size="2.0" text-anchor="end">121 呎²</text>
+<text x="290.0" y="71.10000000000001" font-size="2.05" font-weight="normal">　凹位</text>
+<text x="332.0" y="71.10000000000001" font-size="2.0" text-anchor="end">1000 × 1450</text>
+<text x="362.0" y="71.10000000000001" font-size="2.0" text-anchor="end">16 呎²</text>
+<text x="290.0" y="75.80000000000001" font-size="2.05" font-weight="normal">廚房 KIT</text>
+<text x="332.0" y="75.80000000000001" font-size="2.0" text-anchor="end">2250 × 1550</text>
+<text x="362.0" y="75.80000000000001" font-size="2.0" text-anchor="end">38 呎²</text>
+<text x="290.0" y="80.50000000000001" font-size="2.05" font-weight="normal">客廁</text>
+<text x="332.0" y="80.50000000000001" font-size="2.0" text-anchor="end">1550 × 975</text>
+<text x="362.0" y="80.50000000000001" font-size="2.0" text-anchor="end">16 呎²</text>
+<text x="290.0" y="85.20000000000002" font-size="2.05" font-weight="normal">套廁</text>
+<text x="332.0" y="85.20000000000002" font-size="2.0" text-anchor="end">1550 × 1050</text>
+<text x="362.0" y="85.20000000000002" font-size="2.0" text-anchor="end">18 呎²</text>
+<text x="290.0" y="89.90000000000002" font-size="2.05" font-weight="normal">走廊</text>
+<text x="332.0" y="89.90000000000002" font-size="2.0" text-anchor="end">900 × 2750</text>
+<text x="362.0" y="89.90000000000002" font-size="2.0" text-anchor="end">27 呎²</text>
+<text x="290.0" y="94.60000000000002" font-size="2.05" font-weight="bold">淨面積合計</text>
+<text x="332.0" y="94.60000000000002" font-size="2.0" text-anchor="end"></text>
+<text x="362.0" y="94.60000000000002" font-size="2.0" text-anchor="end">607 呎²</text>
+<text x="290.0" y="99.30000000000003" font-size="2.05" font-weight="bold">＋牆身</text>
+<text x="332.0" y="99.30000000000003" font-size="2.0" text-anchor="end"></text>
+<text x="362.0" y="99.30000000000003" font-size="2.0" text-anchor="end">27 呎²</text>
+<text x="290.0" y="104.00000000000003" font-size="2.05" font-weight="bold">＝ U.F.S.</text>
+<text x="332.0" y="104.00000000000003" font-size="2.0" text-anchor="end"></text>
+<text x="362.0" y="104.00000000000003" font-size="2.0" text-anchor="end">634 呎²</text>
+<text x="290.0" y="114.70000000000003" font-size="3.2" font-weight="bold">牆身（拆改前必睇）</text>
+<rect x="290.0" y="118.10000000000004" width="5" height="3.4" fill="#111"/>
+<text x="297.0" y="120.70000000000003" font-size="2.05" font-weight="bold">300 / 250 mm</text>
+<text x="297.0" y="124.30000000000003" font-size="1.9" fill="#555">結構主力牆 ‧ 嚴禁拆改</text>
+<rect x="290.0" y="127.10000000000005" width="5" height="3.4" fill="#444"/>
+<text x="297.0" y="129.70000000000005" font-size="2.05" font-weight="bold">125 mm</text>
+<text x="297.0" y="133.30000000000004" font-size="1.9" fill="#555">外牆／管道井 ‧ 不可打通</text>
+<rect x="290.0" y="136.10000000000005" width="5" height="3.4" fill="#999"/>
+<text x="297.0" y="138.70000000000005" font-size="2.05" font-weight="bold">75 mm</text>
+<text x="297.0" y="142.30000000000004" font-size="1.9" fill="#555">室內間牆 ‧ 可拆可改</text>
+<rect x="290.0" y="147.10000000000005" width="5" height="3.4" fill="#DCE9F5" stroke="#2659D9" stroke-width="0.3"/>
+<text x="297.0" y="149.70000000000005" font-size="2.05" font-weight="bold">窗台 B.W. ×3</text>
+<text x="297.0" y="153.30000000000004" font-size="1.9" fill="#555">凸出 500 mm ‧ 底牆 125 mm</text>
+<text x="290.0" y="159.70000000000005" font-size="1.9" fill="#555">客廳 2000–2100／睡房 1750／主人房 1475</text>
+<text x="290.0" y="169.70000000000005" font-size="3.2" font-weight="bold">三個結論</text>
+<text x="290.0" y="175.70000000000005" font-size="2.3" font-weight="bold" fill="#1B5E20">① 大廳 302 呎²</text>
+<text x="290.0" y="179.7" font-size="1.95">客廳＋飯廳連成 L 形。4.25 × 6.6 米，</text>
+<text x="290.0" y="183.7" font-size="1.95">梳化 2400、電視櫃、鋼琴全部放得落有餘。</text>
+<text x="290.0" y="189.70000000000005" font-size="2.3" font-weight="bold" fill="#1B5E20">② 主人房 137 呎²</text>
+<text x="290.0" y="193.7" font-size="1.95">10.46 × 11.56 ＋ 3.28 × 4.76 凹位。</text>
+<text x="290.0" y="197.7" font-size="1.95">凹位正好做通頂衣櫃（4.76 呎深）。</text>
+<text x="290.0" y="203.70000000000005" font-size="2.3" font-weight="bold" fill="#1B5E20">③ 廚房 38 呎²</text>
+<text x="290.0" y="207.7" font-size="1.95">7.38 × 5.09 呎。含晾衣架凹位，</text>
+<text x="290.0" y="211.7" font-size="1.95">可用檯面約 10–11 呎（單行 L）。</text>
+<rect x="300.0" y="253.0" width="98" height="32" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<line x1="300.0" y1="263.0" x2="398.0" y2="263.0" stroke="#000" stroke-width="0.3"/>
+<line x1="300.0" y1="274.0" x2="398.0" y2="274.0" stroke="#000" stroke-width="0.3"/>
+<line x1="340.0" y1="263.0" x2="340.0" y2="285.0" stroke="#000" stroke-width="0.3"/>
+<text x="303.0" y="259.5" font-size="3.4" font-weight="bold">恒順園 9座 9D</text>
+<text x="343.0" y="259.5" font-size="2.4">方案 1.8D</text>
+<text x="303.0" y="270.0" font-size="3.0" font-weight="bold">L-01</text>
+<text x="343.0" y="270.0" font-size="2.4">新布局草圖 v3</text>
+<text x="303.0" y="280.5" font-size="2.2">2026-12-01</text>
+<text x="343.0" y="280.5" font-size="2.2">634 呎²</text>
 </g></svg>
