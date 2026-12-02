@@ -1,329 +1,98 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-Hant-HK">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>恒順園 9 座 9D｜3 房 2 廁 ＋ 工人房｜設計總覽</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>恒順園 9 座 9D｜裝修方案 A（三房兩廁）</title>
 <style>
   :root{
-    --cream:#F6F0E7; --oak:#D8BE9B; --ink:#2B2B2B; --muted:#7A736B;
-    --line:#E4D9C8; --card:#FFFDF9; --accent:#8A6E4B;
+    --bg:#F7F4EF; --card:#fff; --ink:#2B2B2B; --muted:#6B6B6B;
+    --line:#E4DCCF; --accent:#8A6E4B; --dark:#1B5E20;
   }
   *{box-sizing:border-box}
-  body{
-    margin:0; background:var(--cream); color:var(--ink);
-    font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",system-ui,sans-serif;
-    line-height:1.6;
-  }
-  header{padding:44px 24px 20px; max-width:1120px; margin:0 auto}
-  h1{font-size:clamp(24px,4vw,38px); margin:0 0 6px; letter-spacing:.5px}
-  .sub{color:var(--muted); font-size:15px}
-  .badges{margin-top:14px; display:flex; gap:8px; flex-wrap:wrap}
-  .badge{
-    background:#fff; border:1px solid var(--line); border-radius:999px;
-    padding:4px 12px; font-size:13px; color:var(--accent);
-  }
-  main{max-width:1120px; margin:0 auto; padding:0 24px 60px}
-  .cards{display:grid; gap:18px; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); margin:26px 0 40px}
-  .card{
-    background:var(--card); border:1px solid var(--line); border-radius:16px;
-    overflow:hidden; text-decoration:none; color:inherit;
-    display:flex; flex-direction:column;
-    transition:transform .18s ease, box-shadow .18s ease;
-  }
-  .card:hover{transform:translateY(-3px); box-shadow:0 10px 26px rgba(120,95,60,.16)}
-  .card img{width:100%; height:190px; object-fit:cover; display:block; background:#EDE6DA}
-  .card .body{padding:16px 18px 18px}
-  .card h2{font-size:17px; margin:0 0 4px}
-  .card p{margin:0; font-size:13.5px; color:var(--muted)}
-  .card .go{margin-top:10px; font-size:13px; color:var(--accent); font-weight:600}
-  .card.primary{border-color:var(--oak); box-shadow:0 6px 18px rgba(190,160,120,.18)}
-  h3{font-size:15px; letter-spacing:.5px; margin:34px 0 10px; color:var(--accent)}
-  table{width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; font-size:14px}
-  th,td{padding:9px 12px; text-align:left; border-bottom:1px solid var(--line)}
-  th{background:#F1E9DC; font-weight:600; font-size:13px; color:var(--accent)}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:"Microsoft JhengHei","PingFang HK",sans-serif;line-height:1.6}
+  header{padding:56px 24px 40px;text-align:center;border-bottom:1px solid var(--line)}
+  h1{margin:0 0 10px;font-size:2.1rem;letter-spacing:.03em}
+  .sub{color:var(--muted);font-size:1rem}
+  .hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+        gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+  .hero div{background:var(--card);padding:22px 16px;text-align:center}
+  .hero b{display:block;font-size:1.5rem;color:var(--dark);margin-bottom:4px}
+  .hero span{font-size:.82rem;color:var(--muted)}
+  main{max-width:1080px;margin:0 auto;padding:40px 24px 70px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin:26px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 22px 20px;
+        text-decoration:none;color:inherit;display:block;transition:box-shadow .18s,transform .18s}
+  .card:hover{box-shadow:0 6px 22px rgba(0,0,0,.09);transform:translateY(-2px)}
+  .card h3{margin:0 0 8px;font-size:1.05rem;color:var(--accent)}
+  .card p{margin:0;font-size:.88rem;color:var(--muted)}
+  .card .big{font-size:1.35rem;color:var(--dark);font-weight:700;margin-bottom:6px}
+  h2{font-size:1.15rem;margin:36px 0 14px;color:var(--accent);
+     border-left:4px solid var(--accent);padding-left:10px}
+  table{width:100%;border-collapse:collapse;background:var(--card);
+        border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  td{padding:11px 15px;border-bottom:1px solid var(--line);font-size:.9rem}
   tr:last-child td{border-bottom:none}
-  td.num{text-align:right; font-variant-numeric:tabular-nums}
-  .note{margin-top:26px; font-size:12.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:16px}
-  footer{max-width:1120px; margin:0 auto; padding:0 24px 50px; font-size:12.5px; color:var(--muted)}
-  .viewer-wrap{margin:26px 0}
+  td:last-child{text-align:right;color:var(--muted);white-space:nowrap}
+  .note{background:#FFFDF7;border:1px solid var(--line);border-left:4px solid var(--accent);
+        border-radius:8px;padding:14px 18px;font-size:.86rem;color:#555;margin:22px 0}
+  footer{border-top:1px solid var(--line);padding:22px;color:var(--muted);font-size:.8rem;text-align:center}
 </style>
 </head>
 <body>
-
 <header>
-  <h1>恒順園 9 座 9D</h1>
-  <div class="sub">屯門青山公路青山灣段 362-388 號｜實用 692 呎（建築 845 呎）｜36 年樓齡</div>
-  <div class="nav" style="margin-top:14px;font-size:14px"><a href="gallery.html" style="color:#8A6E4B;text-decoration:none;font-weight:600">📁 檔案庫（全部圖片／GLB／.blend）</a></div>
-  <div class="badges">
-    <span class="badge">3 房 2 廁</span>
-    <span class="badge">＋ 工人房</span>
-    <span class="badge">奶油原木</span>
-    <span class="badge">成交 $540 萬</span>
-    <span class="badge">2027-02-15 成交</span>
-  </div>
+  <h1>恒順園 9 座 9 樓 D 室</h1>
+  <div class="sub">裝修方案 A｜三房兩廁｜2026-12-02｜版本 v39</div>
 </header>
+
+<div class="hero">
+  <div><b>692</b><span>實用面積（呎²）</span></div>
+  <div><b>5,950 × 10,450</b><span>全屋尺寸（mm）</span></div>
+  <div><b>3 房 2 廁</b><span>間隔</span></div>
+  <div><b>43</b><span>電位</span></div>
+  <div><b>$659k–903k</b><span>裝修預算</span></div>
+</div>
 
 <main>
 
+  <h2>主要入口</h2>
   <div class="cards">
-    <a class="card primary" href="drawings/施工圖全集_19頁.pdf" target="_blank">
-      <div class="thumb" style="background:#F1E9DC;display:flex;align-items:center;justify-content:center;flex-direction:column">
-        <div style="font-size:34px;font-weight:700;color:#8A6E4B">19</div>
-        <div style="font-size:12px;color:#7A736B">頁 A3 施工圖</div>
-      </div>
-      <div class="body">
-        <h2>⑨ 全套施工圖（19 頁）</h2>
-        <p>平面／電位／天花／立面 ×4／門窗／大樣／電路／牆磚／開關／防水／櫃體 ＋ 門扇・窗台石・假天花</p>
-        <div class="go">開啟 PDF →</div>
-      </div>
+    <a class="card" href="3d.html" target="_blank">
+      <div class="big">🏠 互動 3D</div>
+      <h3>瀏覽全屋模型</h3>
+      <p>拖曳旋轉、滾輪縮放、天花開關｜單一 HTML 離線可用</p>
     </a>
-    <a class="card primary" href="corrected/">
-      <h2>★ 校正版 3D（A-01 尺寸）</h2>
-      <p>按 A-01 標尺寸平面圖重建：外圍 7.37×11.37 m、牆身直接由圖則牆塊生成、12 個空間</p>
+    <a class="card" href="drawings/%E5%9C%96%E7%B4%99%E5%85%A8%E9%9B%86_v39_8%E9%A0%81.pdf" target="_blank">
+      <div class="big">📐 圖紙全集</div>
+      <h3>8 頁 A3（A-00～A-07）</h3>
+      <p>封面、原裝圖則、設計圖、傢俬、電位、訂造、招標</p>
     </a>
-
-    <a class="card primary" href="3d-v39.html">
-      <img src="render-axo.png" alt="3D 軸測圖">
-      <div class="body">
-        <h2>① 3D 互動模型</h2>
-        <p>拖曳旋轉、滾輪縮放、可開關天花／線框／格線</p>
-        <div class="go">開啟 3D →</div>
-      </div>
-    </a>
-    <a class="card" href="render-dimensions.png">
-      <img src="render-dimensions.png" alt="尺寸圖">
-      <div class="body">
-        <h2>② 尺寸圖</h2>
-        <p>12 間房逐間標示長闊（呎）及面積（呎²）</p>
-        <div class="go">睇大圖 →</div>
-      </div>
-    </a>
-    <a class="card" href="render-night.png">
-      <img src="render-night.png" alt="夜景燈光">
-      <div class="body">
-        <h2>⑧ 夜景燈光</h2>
-        <p>全屋 3000K 燈槽＋射燈，睇夜間氛圍</p>
-        <div class="go">睇大圖 →</div>
-      </div>
-    </a>
-    <a class="card" href="render-axo.png">
-      <img src="render-axo.png" alt="45 度軸測">
-      <div class="body">
-        <h2>③ 45° 軸測圖</h2>
-        <p>一眼睇清全屋間隔、傢俬分布、窗位</p>
-        <div class="go">睇大圖 →</div>
-      </div>
-    </a>
-    <a class="card" href="render-living.png">
-      <img src="render-living.png" alt="客廳視角">
-      <div class="body">
-        <h2>④ 客廳視角</h2>
-        <p>人眼高度 1.55 米，睇梳化、鋼琴、電視牆</p>
-        <div class="go">睇大圖 →</div>
-      </div>
-    </a>
-    <a class="card" href="3d/">
-      <h2>⑥ 軟裝版 3D（可旋轉）</h2>
-      <p>全屋窗簾、地氈、掛畫、抱枕、床尾巾；剖視／完整外殼切換</p>
-    </a>
-
-    <a class="card" href="report.html">
-      <h2>⑦ 完整報告</h2>
-      <p>面積表、比例推斷、取捨分析、10 張圖　·　<a href="hangsun-9d-3d-v1.pdf">PDF 列印版</a></p>
-    </a>
-
-    <a class="card" href="hangsun-9d-3d-v2-piano.blend">
-      <img src="render-axo.png" alt="Blender 原檔">
-      <div class="body">
-        <h2>⑤ Blender 原檔</h2>
-        <p>308 個物件、24 種材質、8 個相機；可自行改設計</p>
-        <div class="go">下載 .blend →</div>
-      </div>
+    <a class="card" href="gallery.html">
+      <div class="big">🖼️ 圖庫</div>
+      <h3>全部圖紙及渲染</h3>
+      <p>分區瀏覽 3D、圖紙、CAD、系統圖、文件</p>
     </a>
   </div>
 
-  <h3>房間尺寸（呎）</h3>
+  <h2>文件</h2>
   <table>
-    <thead><tr><th>空間</th><th class="num">長 × 闊</th><th class="num">面積</th><th>備註</th></tr></thead>
-    <tbody>
-      <tr><td>主人房</td><td class="num">13.3 × 10.2</td><td class="num">135 呎²</td><td>連套廁 ＋ 4.5 × 7.8 凹位</td></tr>
-      <tr><td>睡房 2（大女房）</td><td class="num">9.3 × 8.6</td><td class="num">80 呎²</td><td>西窗</td></tr>
-      <tr><td>睡房 3（細女房）</td><td class="num">8.1 × 6.6</td><td class="num">53 呎²</td><td>西窗，半開放</td></tr>
-      <tr><td>客廳</td><td class="num">9.0 × 6.9</td><td class="num">62 呎²</td><td>含鋼琴 1050×640mm</td></tr>
-      <tr><td>飯廳</td><td class="num">9.1 × 5.0</td><td class="num">46 呎²</td><td>餐桌 1400×800 + 4 椅</td></tr>
-      <tr><td>廚房</td><td class="num">9.1 × 5.0</td><td class="num">46 呎²</td><td>L 形檯面</td></tr>
-      <tr><td>客廁</td><td class="num">4.5 × 5.8</td><td class="num">26 呎²</td><td>浴缸</td></tr>
-      <tr><td>套廁</td><td class="num">4.5 × 6.9</td><td class="num">31 呎²</td><td>浴缸</td></tr>
-      <tr><td>工人房</td><td class="num">6.4 × 3.6</td><td class="num">23 呎²</td><td>高架床 1900×800</td></tr>
-      <tr><td>走廊</td><td class="num">4.0 × 8.6</td><td class="num">35 呎²</td><td>—</td></tr>
-      <tr><td>玄關</td><td class="num">4.6 × 4.2</td><td class="num">19 呎²</td><td>鞋櫃 600×350</td></tr>
-    </tbody>
-  </table>
-
-  <h3>燈光設計（三場景）</h3>
-  <table>
-    <thead><tr><th>房間</th><th>燈具</th><th class="num">色溫</th><th class="num">功率</th><th class="num">照度</th><th>控制</th></tr></thead>
-    <tbody>
-      <tr><td>客廳</td><td>燈槽 LED 燈帶 8.6 米 ＋ 射燈 ×3</td><td class="num">3000K</td><td class="num">103W ＋ 21W</td><td class="num">150–200 lux</td><td>雙迴路（燈槽／射燈分開）</td></tr>
-      <tr><td>飯廳</td><td>吊燈（離檯面 0.75 米）</td><td class="num">2700K</td><td class="num">12W</td><td class="num">250 lux</td><td>與客廳同迴路</td></tr>
-      <tr><td>廚房</td><td>假天花燈盤 ×2 ＋ 櫃底燈帶</td><td class="num">4000K</td><td class="num">36W ＋ 8W</td><td class="num">300／500 lux</td><td>獨立開關</td></tr>
-      <tr><td>主人房</td><td>燈槽 5.2 米 ＋ 床頭壁燈 ×2</td><td class="num">3000K</td><td class="num">47W ＋ 10W</td><td class="num">150 lux</td><td>主燈 ＋ 床頭獨立</td></tr>
-      <tr><td>睡房 2</td><td>吸頂燈 ＋ 書檯燈</td><td class="num">3000K</td><td class="num">18W ＋ 8W</td><td class="num">200／500 lux</td><td>書檯燈獨立</td></tr>
-      <tr><td>睡房 3</td><td>吸頂燈 ＋ 書檯燈</td><td class="num">3000K</td><td class="num">18W ＋ 8W</td><td class="num">200／500 lux</td><td>書檯燈獨立</td></tr>
-      <tr><td>客廁</td><td>防霧燈 ＋ 鏡前燈</td><td class="num">4000K</td><td class="num">12W ＋ 8W</td><td class="num">200 lux</td><td>獨立</td></tr>
-      <tr><td>套廁</td><td>防霧燈 ＋ 鏡前燈</td><td class="num">4000K</td><td class="num">12W ＋ 8W</td><td class="num">200 lux</td><td>獨立</td></tr>
-      <tr><td>走廊</td><td>感應夜燈 ×2</td><td class="num">3000K</td><td class="num">6W</td><td class="num">100 lux</td><td>人體感應</td></tr>
-      <tr><td>工人房</td><td>吸頂燈</td><td class="num">4000K</td><td class="num">12W</td><td class="num">150 lux</td><td>獨立</td></tr>
-      <tr><td>玄關</td><td>鞋櫃燈帶</td><td class="num">3000K</td><td class="num">6W</td><td class="num">100 lux</td><td>門感應</td></tr>
-    </tbody>
-  </table>
-  <table style="margin-top:14px">
-    <thead><tr><th>場景</th><th>做法</th><th class="num">室內燈</th><th class="num">色溫</th><th>用於</th></tr></thead>
-    <tbody>
-      <tr><td><strong>日景</strong></td><td>窗簾全開，自然光為主</td><td class="num">30%</td><td class="num">3000K</td><td>白天、客人到訪</td></tr>
-      <tr><td><strong>夜景</strong></td><td>窗簾關，燈槽＋射燈＋床頭燈</td><td class="num">100%</td><td class="num">3000K</td><td>晚上、睇電視</td></tr>
-      <tr><td><strong>工作模式</strong></td><td>廚房及書檯全亮</td><td class="num">150%</td><td class="num">4000K</td><td>煮飯、溫習</td></tr>
-    </tbody>
-  </table>
-  <p style="font-size:13px;color:#7A736B;margin:8px 0 0">
-    <strong>為何用 3000K 而唔用 4000K 做主光？</strong>奶油原木風嘅牆身係暖色（#F6F0E7），
-    配 3000K 暖白光會令木色更潤；4000K 冷白光會令米白牆變灰。<br>
-    <strong>為何廚房同書檯用 4000K？</strong>煮飯要分辨食材新鮮度、溫習要集中精神，冷白光（4000K）嘅顯色及警覺性都較好。<br>
-    <strong>總功率約 353W</strong>，但日常唔會全部開，晚間典型用電約 150W（燈槽 60% ＋ 2–3 盞重點燈）。
-  </p>
-
-  
-  <h3>兩間女兒房（成長型設計）</h3>
-  <table>
-    <thead><tr><th>項目</th><th>睡房 2（大女房）80 呎²</th><th>睡房 3（細女房）53 呎²</th></tr></thead>
-    <tbody>
-      <tr><td>地台床</td><td>6.2 × 3.9 呎（1.2 米闊）</td><td>6.2 × 3.0 呎（0.9 米闊）</td></tr>
-      <tr><td>床下抽屜</td><td><strong>3 個</strong>（每個約 1.3 × 2.0 呎）</td><td><strong>2 個</strong></td></tr>
-      <tr><td>書檯</td><td><strong>4.5 呎長</strong>（貼西窗）</td><td>2.7 呎長（貼西窗）</td></tr>
-      <tr><td>書檯層架</td><td>3 層（1.45 / 1.85 / 2.25 米）</td><td>3 層</td></tr>
-      <tr><td>衣櫃</td><td>1.95 × 3.5 呎（通頂 2.4 米）</td><td>3.6 × 1.9 呎（通頂）</td></tr>
-      <tr><td>通道</td><td>床邊 2.2 呎、書檯前 2.0 呎</td><td>床邊 1.8 呎</td></tr>
-    </tbody>
-  </table>
-  <p style="font-size:13px;color:#7A736B;margin:8px 0 0">
-    <strong>為何用地台床而唔用普通床？</strong><br>
-    · 睡房 3 只有 53 呎²，普通床離地 0.4 米，床下空間浪費；地台床整個床底都可以用<br>
-    · 地台床高度 0.45 米，比普通床（0.55 米）矮，視覺上房間更大<br>
-    · 3 個抽屜 ≈ 39 呎³ 儲物，等於一個 2 呎闊衣櫃<br>
-    <strong>為何書檯要貼窗？</strong>兩間房的窗都在西牆（下午光），書檯貼窗可以省一盞檯燈，
-    而且中學生長時間溫習，自然光比燈光護眼。<br>
-    <strong>成長考慮：</strong>書檯 4.5 呎長，由中一用到大學都夠（放得落電腦＋書＋參考書）；
-    層架高到 2.25 米，可以放書同獎盃，唔會頂住。
-  </p>
-
-  <h3>廚房細節（9.1 × 5.0 呎 ＝ 46 呎²）</h3>
-  <table>
-    <thead><tr><th>區域（由西至東）</th><th class="num">長度（呎）</th><th>設備</th></tr></thead>
-    <tbody>
-      <tr><td>洗衣機位</td><td class="num">2.0</td><td>嵌入式，下櫃內，門向前開</td></tr>
-      <tr><td>星盆區</td><td class="num">2.5</td><td>不銹鋼星盆 2.5 呎 ＋ 龍頭</td></tr>
-      <tr><td>備餐區</td><td class="num">0.4</td><td>切菜、臨時放置</td></tr>
-      <tr><td>爐灶區</td><td class="num">2.0</td><td>雙頭爐 ＋ 抽油煙機</td></tr>
-      <tr><td>檯面區</td><td class="num">2.0</td><td>電飯煲、熱水壺</td></tr>
-      <tr><td><strong>工作檯總長</strong></td><td class="num"><strong>8.9</strong></td><td>深 2.0 呎、高 0.86 米</td></tr>
-    </tbody>
-  </table>
-  <table style="margin-top:14px">
-    <thead><tr><th>項目</th><th class="num">尺寸</th><th>備註</th></tr></thead>
-    <tbody>
-      <tr><td>上櫃</td><td class="num">8.9 × 0.6 呎</td><td>檯面至上櫃底 0.65 米</td></tr>
-      <tr><td>抽油煙機</td><td class="num">2.2 × 0.55 呎</td><td>離爐面 0.72 米</td></tr>
-      <tr><td>雪櫃（高身）</td><td class="num">2.3 × 2.3 × 6.4 呎</td><td>東南角，獨立散熱位</td></tr>
-      <tr><td>通道</td><td class="num">3.0 呎</td><td>檯面邊至南牆</td></tr>
-      <tr><td>廚房門</td><td class="num">2.0 呎</td><td>西牆，y 12.2–14.2，撥門</td></tr>
-    </tbody>
-  </table>
-  <p style="font-size:13px;color:#7A736B;margin:8px 0 0">
-    <strong>為何唔做 U 形？</strong>廚房只有 5.0 呎深，U 形要兩邊各 2.0 呎檯面 = 4.0 呎，
-    剩下通道只有 1.0 呎，行唔到人（標準最少 2.5–3.0 呎）。<br>
-    單行 8.9 呎 ＋ 東南角高身雪櫃，通道 3.0 呎，工作三角（雪櫃→星盆→爐灶）各段 2–3 呎，最順手。
-  </p>
-
-  <h3>儲物規劃（11 組櫃體｜約 418 立方呎）</h3>
-  <table>
-    <thead><tr><th>位置</th><th class="num">闊 × 深 × 高（呎）</th><th>類型</th><th class="num">容積</th><th>用途</th></tr></thead>
-    <tbody>
-      <tr><td>主人房衣櫃（主牆）</td><td class="num">7.1 × 2.0 × 7.9</td><td>趟門（雙排吊衣）</td><td class="num">110 呎³</td><td>夫婦四季衣物</td></tr>
-      <tr><td><strong>主人房凹位衣帽間</strong></td><td class="num">7.4 × 1.35 × 7.9</td><td>趟門 ×4</td><td class="num">79 呎³</td><td>換季、行李箱、被鋪</td></tr>
-      <tr><td>餐邊櫃（通頂）</td><td class="num">3.9 × 2.0 × 7.9</td><td>掩門 ×3</td><td class="num">61 呎³</td><td>餐具、小家電、乾貨</td></tr>
-      <tr><td>走廊儲物（通頂）</td><td class="num">3.8 × 1.3 × 7.9</td><td>掩門 ×3</td><td class="num">39 呎³</td><td>行李、吸塵機、換季</td></tr>
-      <tr><td>睡房 2 衣櫃</td><td class="num">2.0 × 2.3 × 7.9</td><td>趟門</td><td class="num">36 呎³</td><td>大女房衣物</td></tr>
-      <tr><td>廚房上下櫃</td><td class="num">8.4 × 1.9 × 2.0</td><td>掩門 ＋ 拉籃</td><td class="num">32 呎³</td><td>鍋具、食材</td></tr>
-      <tr><td>玄關鞋櫃（通頂）</td><td class="num">3.5 × 1.15 × 7.9</td><td>掩門 ×3</td><td class="num">32 呎³</td><td>約 36 對鞋 ＋ 上層</td></tr>
-      <tr><td>睡房 3 衣櫃</td><td class="num">2.0 × 1.9 × 7.9</td><td>趟門</td><td class="num">30 呎³</td><td>細女房衣物</td></tr>
-      <tr><td>工人房（高架床下）</td><td class="num">5.5 × 2.6 × 2.6</td><td>床下儲物</td><td class="num">37 呎³</td><td>工人私人物品</td></tr>
-      <tr><td>客廳懸空層板</td><td class="num">6.6 × 0.35 × 0.6</td><td>層板 ×2</td><td class="num">3 呎³</td><td>機頂盒、裝飾</td></tr>
-      <tr><td>主人房床下（油壓床）</td><td class="num">6.2 × 4.9 × 0.8</td><td>油壓上揭</td><td class="num">24 呎³</td><td>被鋪、換季衣物</td></tr>
-    </tbody>
-  </table>
-  <p style="font-size:13px;color:#7A736B;margin:8px 0 0">
-    吊衣通總長約 <strong>25.7 呎</strong>（主人房雙排 14.1 ＋ 衣帽間 7.4 ＋ 兩間女兒房 4.2）。<br>
-    全部櫃體到頂（2.4 米），頂部不放雜物，減少積塵；深櫃（2.0 呎）用趟門，淺櫃（1.15–1.35 呎）用掩門。
-  </p>
-
-  <h3>電位及燈位（68 個）</h3>
-  <table>
-    <thead><tr><th>房間</th><th class="num">插座</th><th class="num">開關</th><th class="num">燈</th><th class="num">冷氣</th><th class="num">小計</th></tr></thead>
-    <tbody>
-      <tr><td>客廳</td><td class="num">6</td><td class="num">2</td><td class="num">2</td><td class="num">1</td><td class="num">11</td></tr>
-      <tr><td>飯廳</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">0</td><td class="num">4</td></tr>
-      <tr><td>廚房</td><td class="num">6</td><td class="num">1</td><td class="num">2</td><td class="num">0</td><td class="num">9</td></tr>
-      <tr><td>主人房</td><td class="num">4</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">8</td></tr>
-      <tr><td>睡房 2</td><td class="num">4</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num">7</td></tr>
-      <tr><td>睡房 3</td><td class="num">4</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num">7</td></tr>
-      <tr><td>客廁</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">0</td><td class="num">4</td></tr>
-      <tr><td>套廁</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">0</td><td class="num">4</td></tr>
-      <tr><td>走廊</td><td class="num">2</td><td class="num">2</td><td class="num">2</td><td class="num">0</td><td class="num">6</td></tr>
-      <tr><td>工人房</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num">5</td></tr>
-      <tr><td>玄關</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num">0</td><td class="num">3</td></tr>
-      <tr><td><strong>合計</strong></td><td class="num"><strong>35</strong></td><td class="num"><strong>14</strong></td><td class="num"><strong>14</strong></td><td class="num"><strong>5</strong></td><td class="num"><strong>68</strong></td></tr>
-    </tbody>
-  </table>
-  <p style="font-size:13px;color:#7A736B;margin:8px 0 0">
-    3D 模型內的顏色標記：<span style="color:#2659D9">藍＝插座（離地 300mm）</span>、
-    <span style="color:#26B359">綠＝開關（1100mm）</span>、
-    <span style="color:#F2CC33">黃＝燈（天花）</span>、
-    <span style="color:#E53333">紅＝冷氣（2100mm）</span>。
-  </p>
-
-  <h3>窗位（9 個，按原裝圖則）</h3>
-  <table>
-    <thead><tr><th>方位</th><th class="num">數量</th><th>房間</th></tr></thead>
-    <tbody>
-      <tr><td>西（左）</td><td class="num">6</td><td>睡房 3 ×2、飯廳、睡房 2、主人房 ×2</td></tr>
-      <tr><td>東（右）</td><td class="num">3</td><td>客廁、套廁 ×2</td></tr>
-      <tr><td>北（上）</td><td class="num">0</td><td>實心牆（原圖無窗）</td></tr>
-      <tr><td>南（下）</td><td class="num">0</td><td>實心牆（原圖無窗）</td></tr>
-    </tbody>
+    <tr><td><a href="docs/%E5%A0%B1%E5%83%B9%E5%96%AE_v13.xlsx">裝修報價單 v13</a></td><td>HK$659,060 – 902,605</td></tr>
+    <tr><td><a href="docs/%E5%A0%B1%E5%83%B9%E9%82%80%E8%AB%8B%E4%BF%A1_v11.pdf">報價邀請信</a></td><td>2 頁 A4</td></tr>
+    <tr><td><a href="docs/%E8%A3%9D%E4%BF%AE%E5%B7%A5%E7%A8%8B%E5%90%88%E7%B4%84.pdf">裝修工程合約</a></td><td>3 頁｜HK$740,000</td></tr>
+    <tr><td><a href="docs/%E7%8F%BE%E5%A0%B4%E5%BA%A6%E5%B0%BA%E8%A1%A8.pdf">現場度尺表</a></td><td>4 頁 A4</td></tr>
   </table>
 
   <div class="note">
-    牆位按中原原裝圖則換算（1 呎 = 0.3048 米）；窗位按業主於原圖標示的紅線重建。<br>
-    所有尺寸為設計用途，實際施工須現場度尺。3D 模型為量體示意，傢俬為尺寸方塊，非實際款式。
+    <strong>尺寸基準</strong>　屋宇署批准圖則 U.F.S. 58.9141 m²（634 呎²）＋ 牆身 ＝ 實用 692 呎²。
+    全屋 5,950 × 10,450 mm（19'-6" × 34'-3"）。<br>
+    所有圖則誤差約 ±2%，<strong>施工前必須現場覆尺</strong>。
   </div>
 
 </main>
 
 <footer>
-  模型：Blender 4.5.9 LTS + Cycles GPU｜網頁：three.js（完全離線，無 CDN）<br>
-  更新日期：2026-11-28
+  恒順園 9 座 9D｜方案 A（三房兩廁）｜v39｜2026-12-02
 </footer>
-
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
