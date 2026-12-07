@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<title>恒順園 9D — 裝修專案關係圖</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#020617; --panel:#0b1220; --line:#1e293b; --ink:#e2e8f0; --dim:#94a3b8; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family:"JetBrains Mono",ui-monospace,Consolas,"Microsoft JhengHei",monospace; padding:32px; }
+  .container { max-width:1180px; margin:0 auto; }
+  .header { display:flex; align-items:center; gap:12px; margin-bottom:18px; }
+  .dot { width:9px; height:9px; border-radius:50%; background:#34d399; box-shadow:0 0 0 0 #34d399;
+          animation:pulse 2s infinite; }
+  @keyframes pulse { 0%{box-shadow:0 0 0 0 rgba(52,211,153,.5)} 70%{box-shadow:0 0 0 10px rgba(52,211,153,0)}
+                     100%{box-shadow:0 0 0 0 rgba(52,211,153,0)} }
+  h1 { font-size:17px; margin:0; letter-spacing:.02em; }
+  .subtitle { color:var(--dim); font-size:11px; margin:4px 0 0; }
+  .diagram { border:1px solid var(--line); border-radius:14px; overflow:hidden;
+              background:radial-gradient(120% 120% at 20% 0%, #0b1526 0%, #020617 60%); }
+  svg { display:block; width:100%; height:auto; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-top:18px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .card-header { display:flex; align-items:center; gap:8px; margin-bottom:8px; }
+  .card-dot { width:8px; height:8px; border-radius:50%; }
+  .card h3 { font-size:12px; margin:0; }
+  .card ul { margin:0; padding-left:14px; color:var(--dim); font-size:11px; line-height:1.8; }
+  footer { color:#475569; font-size:10px; margin-top:18px; border-top:1px solid var(--line); padding-top:10px; }
+</style></head>
+<body><div class="container" id="report-container">
+  <div class="header"><div class="dot"></div>
+    <div><h1>恒順園 9D — 裝修專案關係圖</h1>
+    <p class="subtitle">給家人與師傅：誰負責什麼 · 錢怎樣流 · 時間怎樣走　·　一頁講清楚，減少爭議</p></div></div>
+  <div class="diagram"><svg viewBox="0 0 1510 1082" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="恒順園 9D — 裝修專案關係圖">
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.5"/></pattern><marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#64748b"/></marker><marker id="arrowhead-ro" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#fb7185"/></marker></defs>
+<rect width="100%" height="100%" fill="#020617"/>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<rect x="40" y="78" width="1420" height="128" rx="12" fill="none" stroke="#22d3ee" stroke-width="1.2" stroke-dasharray="8,4" opacity="0.75"/>
+<text x="54" y="98" fill="#22d3ee" font-size="10" font-weight="600">① 時間怎樣走（由收樓到保養期滿）</text>
+<rect x="40" y="222" width="1420" height="300" rx="12" fill="none" stroke="#34d399" stroke-width="1.2" stroke-dasharray="8,4" opacity="0.75"/>
+<text x="54" y="242" fill="#34d399" font-size="10" font-weight="600">② 誰負責什麼（四個角色，各自要交什麼）</text>
+<rect x="40" y="538" width="1420" height="190" rx="12" fill="none" stroke="#a78bfa" stroke-width="1.2" stroke-dasharray="8,4" opacity="0.75"/>
+<text x="54" y="558" fill="#a78bfa" font-size="10" font-weight="600">③ 錢怎樣流（按金 → 訂金 → 分期 → 尾期）</text>
+<rect x="40" y="744" width="1420" height="130" rx="12" fill="none" stroke="#fb7185" stroke-width="1.2" stroke-dasharray="8,4" opacity="0.75"/>
+<text x="54" y="764" fill="#fb7185" font-size="10" font-weight="600">④ 爭議防線（出事時靠這三樣）</text>
+<path d="M185.0,188 L455.0,110" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="none" marker-end="url(#arrowhead)"/>
+<path d="M455.0,188 L725.0,110" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="none" marker-end="url(#arrowhead)"/>
+<path d="M725.0,188 L995.0,110" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="none" marker-end="url(#arrowhead)"/>
+<path d="M995.0,188 L1290.0,110" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="none" marker-end="url(#arrowhead)"/>
+<path d="M230.0,310 L580.0,246" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="none" marker-end="url(#arrowhead)"/>
+<rect x="398.6" y="264.0" width="12.8" height="14" rx="3" fill="#020617" opacity="0.9"/>
+<text x="405.0" y="274.0" fill="#94a3b8" font-size="9" text-anchor="middle">付錢</text>
+<path d="M390,279.0 L580.0,279.0 L580.0,279.0 L770,279.0" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="none" marker-end="url(#arrowhead)"/>
+<rect x="570.4" y="264.0" width="19.2" height="14" rx="3" fill="#020617" opacity="0.9"/>
+<text x="580.0" y="274.0" fill="#94a3b8" font-size="9" text-anchor="middle">交按金</text>
+<path d="M390,279.0 L755.0,279.0 L755.0,279.0 L1120,279.0" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="none" marker-end="url(#arrowhead)"/>
+<rect x="748.6" y="264.0" width="12.8" height="14" rx="3" fill="#020617" opacity="0.9"/>
+<text x="755.0" y="274.0" fill="#94a3b8" font-size="9" text-anchor="middle">自購</text>
+<path d="M930.0,310 L580.0,246" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="none" marker-end="url(#arrowhead)"/>
+<rect x="739.0" y="264.0" width="32.0" height="14" rx="3" fill="#020617" opacity="0.9"/>
+<text x="755.0" y="274.0" fill="#94a3b8" font-size="9" text-anchor="middle">批准＋時段</text>
+<path d="M1430,279.0 L925.0,279.0 L925.0,279.0 L420,279.0" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="none" marker-end="url(#arrowhead)"/>
+<rect x="912.2" y="264.0" width="25.6" height="14" rx="3" fill="#020617" opacity="0.9"/>
+<text x="925.0" y="274.0" fill="#94a3b8" font-size="9" text-anchor="middle">送貨安裝</text>
+<path d="M580.0,310 L230.0,246" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="none" marker-end="url(#arrowhead)"/>
+<rect x="389.0" y="264.0" width="32.0" height="14" rx="3" fill="#020617" opacity="0.9"/>
+<text x="405.0" y="274.0" fill="#94a3b8" font-size="9" text-anchor="middle">交貨＋保養</text>
+<path d="M195.0,658 L485.0,576" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="none" marker-end="url(#arrowhead)"/>
+<path d="M485.0,658 L775.0,576" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="none" marker-end="url(#arrowhead)"/>
+<rect x="607.6" y="603.0" width="44.8" height="14" rx="3" fill="#020617" opacity="0.9"/>
+<text x="630.0" y="613.0" fill="#94a3b8" font-size="9" text-anchor="middle">H6 鋪磚完成</text>
+<path d="M775.0,658 L1065.0,576" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="none" marker-end="url(#arrowhead)"/>
+<rect x="894.4" y="603.0" width="51.2" height="14" rx="3" fill="#020617" opacity="0.9"/>
+<text x="920.0" y="613.0" fill="#94a3b8" font-size="9" text-anchor="middle">H10 油漆完成</text>
+<path d="M1065.0,658 L1330.0,576" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="none" marker-end="url(#arrowhead)"/>
+<path d="M195.0,658 L195.0,680" fill="none" stroke="#fb7185" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arrowhead-ro)"/>
+<rect x="182.2" y="655.0" width="25.6" height="14" rx="3" fill="#020617" opacity="0.9"/>
+<text x="195.0" y="665.0" fill="#94a3b8" font-size="9" text-anchor="middle">驗收後退</text>
+<rect x="70" y="112" width="230" height="76" rx="6" fill="#0f172a"/>
+<rect x="70" y="112" width="230" height="76" rx="6" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="185.0" y="136" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">T1 交樓</text>
+<text x="185.0" y="154" fill="#94a3b8" font-size="9" text-anchor="middle">2027-02-15</text>
+<rect x="340" y="112" width="230" height="76" rx="6" fill="#0f172a"/>
+<rect x="340" y="112" width="230" height="76" rx="6" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="455.0" y="136" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">T2 開工</text>
+<text x="455.0" y="154" fill="#94a3b8" font-size="9" text-anchor="middle">2027-02-22</text>
+<rect x="610" y="112" width="230" height="76" rx="6" fill="#0f172a"/>
+<rect x="610" y="112" width="230" height="76" rx="6" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="725.0" y="136" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">T3 施工</text>
+<text x="725.0" y="154" fill="#94a3b8" font-size="9" text-anchor="middle">61 個日曆日</text>
+<rect x="880" y="112" width="230" height="76" rx="6" fill="#0f172a"/>
+<rect x="880" y="112" width="230" height="76" rx="6" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="995.0" y="136" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">T4 完工驗收</text>
+<text x="995.0" y="154" fill="#94a3b8" font-size="9" text-anchor="middle">2027-04-23</text>
+<rect x="1150" y="112" width="280" height="76" rx="6" fill="#0f172a"/>
+<rect x="1150" y="112" width="280" height="76" rx="6" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="1290.0" y="136" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">T5 保養期</text>
+<text x="1290.0" y="154" fill="#94a3b8" font-size="9" text-anchor="middle">M1 / M6 / M12 / M24</text>
+<rect x="70" y="248" width="320" height="62" rx="6" fill="#0f172a"/>
+<rect x="70" y="248" width="320" height="62" rx="6" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="230.0" y="272" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">你（業主）</text>
+<text x="230.0" y="290" fill="#94a3b8" font-size="9" text-anchor="middle">簽約、付款、驗收、決定</text>
+<rect x="70" y="322" width="320" height="108" rx="6" fill="#0f172a"/>
+<rect x="70" y="322" width="320" height="108" rx="6" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="230.0" y="346" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">要做</text>
+<text x="230.0" y="364" fill="#94a3b8" font-size="9" text-anchor="middle">選料簽約 · hold point 到場 · 驗 57 項</text>
+<rect x="70" y="442" width="320" height="62" rx="6" fill="#0f172a"/>
+<rect x="70" y="442" width="320" height="62" rx="6" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="230.0" y="466" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">要收</text>
+<text x="230.0" y="484" fill="#94a3b8" font-size="9" text-anchor="middle">樓 + 保養承諾 + 收據</text>
+<rect x="420" y="248" width="320" height="62" rx="6" fill="#0f172a"/>
+<rect x="420" y="248" width="320" height="62" rx="6" fill="rgba(6, 78, 59, 0.4)" stroke="#34d399" stroke-width="1.5"/>
+<text x="580.0" y="272" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">師傅（承建商）</text>
+<text x="580.0" y="290" fill="#94a3b8" font-size="9" text-anchor="middle">施工、材料、保養</text>
+<rect x="420" y="322" width="320" height="108" rx="6" fill="#0f172a"/>
+<rect x="420" y="322" width="320" height="108" rx="6" fill="rgba(6, 78, 59, 0.4)" stroke="#34d399" stroke-width="1.5"/>
+<text x="580.0" y="346" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">要做</text>
+<text x="580.0" y="364" fill="#94a3b8" font-size="9" text-anchor="middle">按圖施工 · 準時通知驗收 · 清泥頭</text>
+<rect x="420" y="442" width="320" height="62" rx="6" fill="#0f172a"/>
+<rect x="420" y="442" width="320" height="62" rx="6" fill="rgba(6, 78, 59, 0.4)" stroke="#34d399" stroke-width="1.5"/>
+<text x="580.0" y="466" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">要收</text>
+<text x="580.0" y="484" fill="#94a3b8" font-size="9" text-anchor="middle">30% → 60% → 10%（按進度）</text>
+<rect x="770" y="248" width="320" height="62" rx="6" fill="#0f172a"/>
+<rect x="770" y="248" width="320" height="62" rx="6" fill="rgba(120, 53, 15, 0.3)" stroke="#fbbf24" stroke-width="1.5"/>
+<text x="930.0" y="272" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">管理處</text>
+<text x="930.0" y="290" fill="#94a3b8" font-size="9" text-anchor="middle">批准、按金、時段</text>
+<rect x="770" y="322" width="320" height="108" rx="6" fill="#0f172a"/>
+<rect x="770" y="322" width="320" height="108" rx="6" fill="rgba(120, 53, 15, 0.3)" stroke="#fbbf24" stroke-width="1.5"/>
+<text x="930.0" y="346" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">要做</text>
+<text x="930.0" y="364" fill="#94a3b8" font-size="9" text-anchor="middle">審 11 份文件 · 收按金 · 定時段</text>
+<rect x="770" y="442" width="320" height="62" rx="6" fill="#0f172a"/>
+<rect x="770" y="442" width="320" height="62" rx="6" fill="rgba(120, 53, 15, 0.3)" stroke="#fbbf24" stroke-width="1.5"/>
+<text x="930.0" y="466" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">要收</text>
+<text x="930.0" y="484" fill="#94a3b8" font-size="9" text-anchor="middle">按金 \,000–20,000（可退）</text>
+<rect x="1120" y="248" width="310" height="62" rx="6" fill="#0f172a"/>
+<rect x="1120" y="248" width="310" height="62" rx="6" fill="rgba(30, 41, 59, 0.5)" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="1275.0" y="272" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">供應商</text>
+<text x="1275.0" y="290" fill="#94a3b8" font-size="9" text-anchor="middle">送貨、安裝、保養</text>
+<rect x="1120" y="322" width="310" height="108" rx="6" fill="#0f172a"/>
+<rect x="1120" y="322" width="310" height="108" rx="6" fill="rgba(30, 41, 59, 0.5)" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="1275.0" y="346" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">要做</text>
+<text x="1275.0" y="364" fill="#94a3b8" font-size="9" text-anchor="middle">準時送貨 · 到場安裝 · 原廠保養</text>
+<rect x="1120" y="442" width="310" height="62" rx="6" fill="#0f172a"/>
+<rect x="1120" y="442" width="310" height="62" rx="6" fill="rgba(30, 41, 59, 0.5)" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="1275.0" y="466" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">要收</text>
+<text x="1275.0" y="484" fill="#94a3b8" font-size="9" text-anchor="middle">貨款（自購部分）</text>
+<rect x="70" y="578" width="250" height="80" rx="6" fill="#0f172a"/>
+<rect x="70" y="578" width="250" height="80" rx="6" fill="rgba(120, 53, 15, 0.3)" stroke="#fbbf24" stroke-width="1.5"/>
+<text x="195.0" y="602" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">按金</text>
+<text x="195.0" y="620" fill="#94a3b8" font-size="9" text-anchor="middle">$5,000–20,000 → 管理處</text>
+<rect x="360" y="578" width="250" height="80" rx="6" fill="#0f172a"/>
+<rect x="360" y="578" width="250" height="80" rx="6" fill="rgba(76, 29, 149, 0.4)" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="485.0" y="602" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">訂金 30%</text>
+<text x="485.0" y="620" fill="#94a3b8" font-size="9" text-anchor="middle">$222,000 → 師傅</text>
+<rect x="650" y="578" width="250" height="80" rx="6" fill="#0f172a"/>
+<rect x="650" y="578" width="250" height="80" rx="6" fill="rgba(76, 29, 149, 0.4)" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="775.0" y="602" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">中期 30% ×2</text>
+<text x="775.0" y="620" fill="#94a3b8" font-size="9" text-anchor="middle">$222,000 各 → 師傅</text>
+<rect x="940" y="578" width="250" height="80" rx="6" fill="#0f172a"/>
+<rect x="940" y="578" width="250" height="80" rx="6" fill="rgba(76, 29, 149, 0.4)" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="1065.0" y="602" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">尾期 10%</text>
+<text x="1065.0" y="620" fill="#94a3b8" font-size="9" text-anchor="middle">$74,000 → 師傅</text>
+<rect x="1230" y="578" width="200" height="80" rx="6" fill="#0f172a"/>
+<rect x="1230" y="578" width="200" height="80" rx="6" fill="rgba(30, 41, 59, 0.5)" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="1330.0" y="602" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">自購材料</text>
+<text x="1330.0" y="620" fill="#94a3b8" font-size="9" text-anchor="middle">→ 供應商</text>
+<rect x="70" y="682" width="250" height="56" rx="6" fill="#0f172a"/>
+<rect x="70" y="682" width="250" height="56" rx="6" fill="rgba(120, 53, 15, 0.3)" stroke="#fbbf24" stroke-width="1.5"/>
+<text x="195.0" y="706" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">退按金</text>
+<text x="195.0" y="724" fill="#94a3b8" font-size="9" text-anchor="middle">← 管理處（驗收後）</text>
+<rect x="70" y="782" width="430" height="74" rx="6" fill="#0f172a"/>
+<rect x="70" y="782" width="430" height="74" rx="6" fill="rgba(136, 19, 55, 0.4)" stroke="#fb7185" stroke-width="1.5"/>
+<text x="285.0" y="806" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">書面紀錄</text>
+<text x="285.0" y="824" fill="#94a3b8" font-size="9" text-anchor="middle">所有改動走 VO 單；口頭同意不算</text>
+<rect x="520" y="782" width="430" height="74" rx="6" fill="#0f172a"/>
+<rect x="520" y="782" width="430" height="74" rx="6" fill="rgba(136, 19, 55, 0.4)" stroke="#fb7185" stroke-width="1.5"/>
+<text x="735.0" y="806" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">付款對進度</text>
+<text x="735.0" y="824" fill="#94a3b8" font-size="9" text-anchor="middle">完成度 &lt; 付款% 就不付；10% 尾期是最後槓桿</text>
+<rect x="970" y="782" width="460" height="74" rx="6" fill="#0f172a"/>
+<rect x="970" y="782" width="460" height="74" rx="6" fill="rgba(136, 19, 55, 0.4)" stroke="#fb7185" stroke-width="1.5"/>
+<text x="1200.0" y="806" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle">Hold point 到場</text>
+<text x="1200.0" y="824" fill="#94a3b8" font-size="9" text-anchor="middle">9 個關鍵點：封牆前、浸水測試、空鼓、驗收</text>
+<text x="90" y="924" fill="#e2e8f0" font-size="10" font-weight="600">圖例</text>
+<rect x="90" y="930" width="16" height="10" rx="3" fill="#0f172a"/>
+<rect x="90" y="930" width="16" height="10" rx="3" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1"/>
+<text x="112" y="938" fill="#94a3b8" font-size="9">前端</text>
+<rect x="90" y="946" width="16" height="10" rx="3" fill="#0f172a"/>
+<rect x="90" y="946" width="16" height="10" rx="3" fill="rgba(6, 78, 59, 0.4)" stroke="#34d399" stroke-width="1"/>
+<text x="112" y="954" fill="#94a3b8" font-size="9">後端服務</text>
+<rect x="90" y="962" width="16" height="10" rx="3" fill="#0f172a"/>
+<rect x="90" y="962" width="16" height="10" rx="3" fill="rgba(120, 53, 15, 0.3)" stroke="#fbbf24" stroke-width="1"/>
+<text x="112" y="970" fill="#94a3b8" font-size="9">雲端</text>
+<rect x="90" y="978" width="16" height="10" rx="3" fill="#0f172a"/>
+<rect x="90" y="978" width="16" height="10" rx="3" fill="rgba(30, 41, 59, 0.5)" stroke="#94a3b8" stroke-width="1"/>
+<text x="112" y="986" fill="#94a3b8" font-size="9">外部</text>
+<rect x="90" y="994" width="16" height="10" rx="3" fill="#0f172a"/>
+<rect x="90" y="994" width="16" height="10" rx="3" fill="rgba(76, 29, 149, 0.4)" stroke="#a78bfa" stroke-width="1"/>
+<text x="112" y="1002" fill="#94a3b8" font-size="9">資料庫</text>
+<rect x="90" y="1010" width="16" height="10" rx="3" fill="#0f172a"/>
+<rect x="90" y="1010" width="16" height="10" rx="3" fill="rgba(136, 19, 55, 0.4)" stroke="#fb7185" stroke-width="1"/>
+<text x="112" y="1018" fill="#94a3b8" font-size="9">安全</text>
+</svg></div>
+  <div class="cards"><div class="card"><div class="card-header"><div class="card-dot" style="background:#34d399"></div><h3>三個角色，三種權力</h3></div><ul><li>你：決定權 ＋ 付款權（最後 10% 是槓桿）</li><li>師傅：施工權（但改動要你書面同意）</li><li>管理處：批准權（可以叫你停工）</li></ul></div>
+<div class="card"><div class="card-header"><div class="card-dot" style="background:#a78bfa"></div><h3>錢的順序不能亂</h3></div><ul><li>按金先交管理處，才准開工</li><li>訂金 30% 簽約時給，不超過 40%</li><li>中期兩筆綁 hold point，尾期留 3 個月</li></ul></div>
+<div class="card"><div class="card-header"><div class="card-dot" style="background:#22d3ee"></div><h3>時間四個關卡</h3></div><ul><li>2027-02-15 交樓：驗樓 80 項寫書面</li><li>2027-02-22 開工：管理處批准已到手</li><li>2027-04-23 完工：57 項驗收 ＋ snag list</li><li>之後 12／24 個月：兩次保養期滿檢查</li></ul></div>
+</div>
+  <footer>任何改動都要書面（WhatsApp 也算），口頭同意不算數　·　付款永遠落後於進度　·　管理處批准 ≠ 屋宇署批准</footer>
+</div></body></html>
