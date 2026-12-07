@@ -31,22 +31,20 @@ blockquote{margin:10px 0;padding:10px 16px;background:#FFFDF7;border-left:4px so
            color:#555;font-size:.9rem}
 strong{color:#111}
 hr{border:none;border-top:1px solid var(--line);margin:24px 0}
-.badge{display:inline-block;padding:2px 9px;border-radius:20px;font-size:.72rem;
-       background:var(--accent);color:#fff;margin-left:8px;vertical-align:middle}
-.warn{background:#FDECEA;border-left:4px solid #C62828}
+figure.arch{margin:0 0 28px}
+figure.arch img{width:100%;display:block;border:1px solid #1e293b;border-radius:10px}
+figure.arch figcaption{font-size:12px;color:var(--muted);margin-top:9px;line-height:1.7}
+figure.arch figcaption b{color:var(--ink)}
+figure.arch a{color:var(--accent);text-decoration:none}
+figure.arch a:hover{text-decoration:underline}
 </style></head>
 <body>
 <header>
   <h1>恒順園 9 座 9D｜專案狀態（audit）</h1>
-  <div class="sub">裝修專案管理　·　
-    <a href="../gallery.html">← 回圖庫</a>　·　
-    <a href="專案主檔.html">專案主檔</a>　·　
-    <a href="專案狀態.html">專案狀態</a>　·　
-    <a href="裝修記帳_20261207.xlsx">記帳表</a>　·　
-    <a href="裝修申請_20261207.pdf">管理處申請</a>
-  </div>
+  <div class="sub">裝修專案管理　·　<a href="../gallery.html">← 回圖庫</a>　·　<a href="專案主檔.html">專案主檔</a>　·　<a href="專案狀態.html">專案狀態</a>　·　<a href="裝修記帳_20261207.xlsx">記帳表</a>　·　<a href="裝修申請_20261207.pdf">管理處申請</a></div>
 </header>
-<main><h1>專案狀態 — 屯門置業</h1>
+<main>
+<h1>專案狀態 — 屯門置業</h1>
 <p>稽核時間：2026-12-07 21:38</p>
 <h2>快照</h2>
 <table><thead><tr>
@@ -946,5 +944,6 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <li>清理 <code>_</code> 前綴暫存檔（那些是中間產物，不是交付物）。</li>
 <li>交付時只發 CURRENT 版本，並在檔名加日期（<code>_YYYYMMDD</code>）。</li>
 </ol>
-<blockquote>本檔由 <code>audit.py</code> 產生；下一步是把 CURRENT 清單貼進 <code>專案主檔.md</code> 的「現行版本」欄。</blockquote></main>
+<blockquote>本檔由 <code>audit.py</code> 產生；下一步是把 CURRENT 清單貼進 <code>專案主檔.md</code> 的「現行版本」欄。</blockquote>
+</main>
 </body></html>

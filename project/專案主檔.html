@@ -31,22 +31,28 @@ blockquote{margin:10px 0;padding:10px 16px;background:#FFFDF7;border-left:4px so
            color:#555;font-size:.9rem}
 strong{color:#111}
 hr{border:none;border-top:1px solid var(--line);margin:24px 0}
-.badge{display:inline-block;padding:2px 9px;border-radius:20px;font-size:.72rem;
-       background:var(--accent);color:#fff;margin-left:8px;vertical-align:middle}
-.warn{background:#FDECEA;border-left:4px solid #C62828}
+figure.arch{margin:0 0 28px}
+figure.arch img{width:100%;display:block;border:1px solid #1e293b;border-radius:10px}
+figure.arch figcaption{font-size:12px;color:var(--muted);margin-top:9px;line-height:1.7}
+figure.arch figcaption b{color:var(--ink)}
+figure.arch a{color:var(--accent);text-decoration:none}
+figure.arch a:hover{text-decoration:underline}
 </style></head>
 <body>
 <header>
   <h1>恒順園 9 座 9D｜專案主檔</h1>
-  <div class="sub">裝修專案管理　·　
-    <a href="../gallery.html">← 回圖庫</a>　·　
-    <a href="專案主檔.html">專案主檔</a>　·　
-    <a href="專案狀態.html">專案狀態</a>　·　
-    <a href="裝修記帳_20261207.xlsx">記帳表</a>　·　
-    <a href="裝修申請_20261207.pdf">管理處申請</a>
-  </div>
+  <div class="sub">裝修專案管理　·　<a href="../gallery.html">← 回圖庫</a>　·　<a href="專案主檔.html">專案主檔</a>　·　<a href="專案狀態.html">專案狀態</a>　·　<a href="裝修記帳_20261207.xlsx">記帳表</a>　·　<a href="裝修申請_20261207.pdf">管理處申請</a></div>
 </header>
-<main><h1>恒順園 9 座 9D — 專案主檔</h1>
+<main>
+<figure class="arch">
+  <a href="專案架構圖_互動.html" target="_blank"><img src="專案架構圖.png" alt="專案主檔六段架構圖"></a>
+  <figcaption>
+    <b>六段架構圖</b>：① 已定案　② 未決定　③ 現行版本　④ 執行＋變更單 VO　⑤ 付款　⑥ 風險（橫貫全部）
+    · <a href="專案架構圖_互動.html" target="_blank">互動版 HTML</a>
+    · <a href="專案架構圖.pdf" target="_blank">A3 PDF</a>
+  </figcaption>
+</figure>
+<h1>恒順園 9 座 9D — 專案主檔</h1>
 <blockquote>每次覆核只改這一份。交付只發「現行版本」那幾個檔；其餘在 <code>_archive/</code>。 最後更新：2026-12-07（audit.py 掃 520 檔／376 組／104 組多版本／35 條警告）</blockquote>
 <h2>一、現行版本</h2>
 <table><thead><tr>
@@ -147,5 +153,6 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <tr><td>週五</td><td>更新記帳（VO ＋ 實際支出），對付款與進度</td></tr>
 </tbody></table>
 <hr>
-<p><em>本檔由 <code>renovation-project-os</code> 的 audit 流程產生，資料來自 2026-12-07 稽核。</em></p></main>
+<p><em>本檔由 <code>renovation-project-os</code> 的 audit 流程產生，資料來自 2026-12-07 稽核。</em></p>
+</main>
 </body></html>
