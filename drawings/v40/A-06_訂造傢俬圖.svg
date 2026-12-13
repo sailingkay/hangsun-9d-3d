@@ -4,7 +4,7 @@
 <rect x="8" y="8" width="404" height="281" fill="none" stroke="#000" stroke-width="0.5"/>
 <rect x="11" y="11" width="398" height="275" fill="none" stroke="#000" stroke-width="0.25"/>
 <text x="24" y="27" font-size="4.4" font-weight="bold">訂造傢俬圖</text>
-<text x="24" y="33" font-size="2.3" fill="#666">按 v39 三房版｜7 項訂造傢俬｜1:50 @ A3</text>
+<text x="24" y="33" font-size="2.3" fill="#666">按 v40 三房版（樓底 2500）｜7 項訂造傢俬｜1:50 @ A3</text>
 <rect x="82.95" y="62.00" width="74.10" height="80.75" fill="#FAF7F1"/>
 <rect x="44.00" y="62.00" width="38.95" height="34.20" fill="#F7F0E4"/>
 <rect x="44.00" y="96.20" width="38.95" height="46.55" fill="#FAF7F1"/>
@@ -75,15 +75,15 @@
 <text x="262" y="50" font-size="2.6" font-weight="bold">訂造傢俬表</text>
 <text x="262" y="58" font-size="1.9" font-weight="bold">1</text>
 <text x="270" y="58" font-size="1.9">主人房大衣櫃</text>
-<text x="316" y="58" font-size="1.85">2000 × 600 × 2340</text>
+<text x="316" y="58" font-size="1.85">2000 × 600 × 2280</text>
 <text x="352" y="58" font-size="1.8" fill="#666">3 門，吊衣通＋層板</text>
 <text x="262" y="64.4" font-size="1.9" font-weight="bold">2</text>
 <text x="270" y="64.4" font-size="1.9">睡房 2 衣櫃</text>
-<text x="316" y="64.4" font-size="1.85">1800 × 580 × 2340</text>
+<text x="316" y="64.4" font-size="1.85">1800 × 580 × 2280</text>
 <text x="352" y="64.4" font-size="1.8" fill="#666">3 門，吊衣通＋抽屜</text>
 <text x="262" y="70.80000000000001" font-size="1.9" font-weight="bold">3</text>
 <text x="270" y="70.80000000000001" font-size="1.9">睡房 3 衣櫃</text>
-<text x="316" y="70.80000000000001" font-size="1.85">600 × 500 × 2340</text>
+<text x="316" y="70.80000000000001" font-size="1.85">600 × 500 × 2280</text>
 <text x="352" y="70.80000000000001" font-size="1.8" fill="#666">單門，層板</text>
 <text x="262" y="77.20000000000002" font-size="1.9" font-weight="bold">4</text>
 <text x="270" y="77.20000000000002" font-size="1.9">客廳電視櫃</text>
@@ -99,7 +99,7 @@
 <text x="352" y="90.00000000000003" font-size="1.8" fill="#666">地櫃＋吊櫃 700</text>
 <text x="262" y="96.40000000000003" font-size="1.9" font-weight="bold">7</text>
 <text x="270" y="96.40000000000003" font-size="1.9">玄關鞋櫃</text>
-<text x="316" y="96.40000000000003" font-size="1.85">600 × 350 × 2340</text>
+<text x="316" y="96.40000000000003" font-size="1.85">600 × 350 × 2280</text>
 <text x="352" y="96.40000000000003" font-size="1.8" fill="#666">通頂，活動層板</text>
 <text x="262" y="106.80000000000004" font-size="2.4" font-weight="bold">材料及五金</text>
 <text x="262" y="112.80000000000004" font-size="1.85">• 櫃身：E0 級多層夾板 18mm</text>
@@ -110,7 +110,7 @@
 <text x="262" y="134.80000000000007" font-size="1.85">• 封邊：ABS 2mm 同色</text>
 <text x="24" y="259.0" font-size="2.1" font-weight="bold">備註</text>
 <text x="24" y="264.0" font-size="1.85">1. 所有櫃體須現場覆尺後落單。</text>
-<text x="24" y="267.9" font-size="1.85">2. 櫃身高 2340 通頂，封板 60、踢腳 60。</text>
+<text x="24" y="267.9" font-size="1.85">2. 櫃身高 2280，封板 60、踢腳 60（樓底 2500）。</text>
 <text x="24" y="271.8" font-size="1.85">3. 廚櫃地櫃 850 高、吊櫃 700 高、檯面石英石 20mm。</text>
 <text x="24" y="275.7" font-size="1.85">4. 五金用阻尼鉸及緩衝路軌。</text>
 <rect x="294.0" y="255.0" width="114" height="30" fill="#fff" stroke="#333" stroke-width="0.4"/>
@@ -119,8 +119,8 @@
 <line x1="358.0" y1="265.0" x2="358.0" y2="285.0" stroke="#333" stroke-width="0.25"/>
 <text x="297.0" y="261.5" font-size="2.6" font-weight="bold">恒順園 9 座 9D</text>
 <text x="361.0" y="261.5" font-size="2.2" font-weight="bold">A-06</text>
-<text x="297.0" y="271.0" font-size="2.2">方案 A（v39）</text>
+<text x="297.0" y="271.0" font-size="2.2">方案 A（v40）</text>
 <text x="361.0" y="271.0" font-size="2.2">1:50 @ A3</text>
-<text x="297.0" y="281.0" font-size="2.2">2026-12-02</text>
+<text x="297.0" y="281.0" font-size="2.2">2026-12-13</text>
 <text x="361.0" y="281.0" font-size="2.2">實用 692 呎²</text>
 </g></svg>
