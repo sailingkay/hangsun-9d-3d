@@ -8,26 +8,26 @@
 <rect x="82.95" y="62.00" width="74.10" height="80.75" fill="#FAF7F1"/>
 <rect x="44.00" y="62.00" width="38.95" height="34.20" fill="#F7F0E4"/>
 <rect x="44.00" y="96.20" width="38.95" height="46.55" fill="#FAF7F1"/>
-<rect x="44.00" y="142.75" width="55.10" height="47.50" fill="#F7F0E4"/>
+<rect x="44.00" y="142.75" width="53.20" height="47.50" fill="#F7F0E4"/>
 <rect x="44.00" y="190.25" width="66.97" height="56.52" fill="#F7F0E4"/>
 <rect x="44.00" y="246.78" width="66.97" height="13.78" fill="#E8F1FA"/>
 <rect x="114.30" y="127.55" width="42.75" height="47.50" fill="#F2F5EC"/>
 <rect x="133.30" y="175.05" width="23.75" height="39.90" fill="#EAF2FA"/>
 <rect x="133.30" y="214.95" width="23.75" height="45.60" fill="#EAF2FA"/>
-<rect x="99.10" y="142.75" width="15.20" height="32.30" fill="#F5F5F5"/>
-<rect x="99.10" y="175.05" width="34.20" height="15.20" fill="#F5F5F5"/>
+<rect x="97.20" y="142.75" width="17.10" height="32.30" fill="#F5F5F5"/>
+<rect x="97.20" y="175.05" width="36.10" height="15.20" fill="#F5F5F5"/>
 <rect x="110.97" y="190.25" width="22.32" height="24.70" fill="#F5F5F5"/>
 <rect x="82.95" y="62.00" width="74.10" height="80.75" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
 <rect x="44.00" y="62.00" width="38.95" height="34.20" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
 <rect x="44.00" y="96.20" width="38.95" height="46.55" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
-<rect x="44.00" y="142.75" width="55.10" height="47.50" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
+<rect x="44.00" y="142.75" width="53.20" height="47.50" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
 <rect x="44.00" y="190.25" width="66.97" height="56.52" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
 <rect x="44.00" y="246.78" width="66.97" height="13.78" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
 <rect x="114.30" y="127.55" width="42.75" height="47.50" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
 <rect x="133.30" y="175.05" width="23.75" height="39.90" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
 <rect x="133.30" y="214.95" width="23.75" height="45.60" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
-<rect x="99.10" y="142.75" width="15.20" height="32.30" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
-<rect x="99.10" y="175.05" width="34.20" height="15.20" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
+<rect x="97.20" y="142.75" width="17.10" height="32.30" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
+<rect x="97.20" y="175.05" width="36.10" height="15.20" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
 <rect x="110.97" y="190.25" width="22.32" height="24.70" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
 <rect x="44.00" y="62.00" width="113.05" height="198.55" fill="none" stroke="#1A1A1A" stroke-width="2.3"/>
 <rect x="43.30" y="74.35" width="1.5" height="20.90" fill="#9CC3E8" stroke="#2F6FA8" stroke-width="0.22"/>
@@ -151,8 +151,8 @@
 <line x1="358.0" y1="265.0" x2="358.0" y2="285.0" stroke="#333" stroke-width="0.25"/>
 <text x="297.0" y="261.5" font-size="2.6" font-weight="bold">恒順園 9 座 9D</text>
 <text x="361.0" y="261.5" font-size="2.2" font-weight="bold">A-05</text>
-<text x="297.0" y="271.0" font-size="2.2">方案 A（v39）</text>
+<text x="297.0" y="271.0" font-size="2.2">方案 A（v41）</text>
 <text x="361.0" y="271.0" font-size="2.2">1:50 @ A3</text>
-<text x="297.0" y="281.0" font-size="2.2">2026-12-02</text>
+<text x="297.0" y="281.0" font-size="2.2">2026-12-13</text>
 <text x="361.0" y="281.0" font-size="2.2">實用 692 呎²</text>
 </g></svg>
