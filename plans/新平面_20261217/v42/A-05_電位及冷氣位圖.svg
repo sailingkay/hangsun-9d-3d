@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Microsoft JhengHei, sans-serif">
+<rect x="8" y="8" width="404" height="281" fill="none" stroke="#000" stroke-width="0.6"/>
+<rect x="11" y="11" width="398" height="275" fill="none" stroke="#000" stroke-width="0.25"/>
+<text x="22" y="24" font-size="5.2" font-weight="bold">A-05 電位及冷氣位圖（概念）</text>
+<text x="22" y="30" font-size="2.5" fill="#666">電位只是按房間邊界示意的佈點，不可用作施工</text>
+<line x1="22" y1="34" x2="398" y2="34" stroke="#C62828" stroke-width="0.45"/>
+<rect x="250" y="14" width="148" height="14" fill="#FDECEA" stroke="#C62828" stroke-width="0.3"/>
+<text x="324" y="21.5" font-size="3.2" font-weight="bold" fill="#C62828" text-anchor="middle">⚠ 概念圖 D2 — 未經牆線核實</text>
+<text x="324" y="26" font-size="2.3" fill="#C62828" text-anchor="middle">不可用於落單、訂造、施工或付款依據</text>
+<rect x="300" y="250" width="104" height="33" fill="none" stroke="#333" stroke-width="0.4"/>
+<line x1="300" y1="261" x2="404" y2="261" stroke="#333" stroke-width="0.25"/>
+<line x1="300" y1="272" x2="404" y2="272" stroke="#333" stroke-width="0.25"/>
+<line x1="356" y1="250" x2="356" y2="283" stroke="#333" stroke-width="0.25"/>
+<text x="303" y="257" font-size="2.8" font-weight="bold">恒順園 9 座 9D</text>
+<text x="359" y="257" font-size="2.8" font-weight="bold">A-05</text>
+<text x="303" y="268" font-size="2.2">A-05 電位及冷氣位圖（概念）</text>
+<text x="359" y="268" font-size="2.2">2026-12-17</text>
+<text x="303" y="279" font-size="2.2">新平面 v42｜概念</text>
+<text x="359" y="279" font-size="2.2">未經核實</text>
+<rect x="32.47" y="68.43" width="136.23" height="42.37" fill="#F3EDE3" stroke="#333" stroke-width="0.25"/>
+<rect x="96.12" y="110.80" width="20.52" height="87.40" fill="#F3EDE3" stroke="#333" stroke-width="0.25"/>
+<rect x="44.25" y="110.80" width="51.87" height="39.90" fill="#E8F0E8" stroke="#333" stroke-width="0.25"/>
+<rect x="44.25" y="150.70" width="51.87" height="47.12" fill="#E8F0E8" stroke="#333" stroke-width="0.25"/>
+<rect x="53.94" y="199.53" width="60.99" height="60.99" fill="#EDE8F3" stroke="#333" stroke-width="0.25"/>
+<rect x="116.64" y="125.43" width="50.92" height="42.56" fill="#FBF3D9" stroke="#333" stroke-width="0.25"/>
+<rect x="116.64" y="159.25" width="29.07" height="38.66" fill="#DDEEF3" stroke="#333" stroke-width="0.25"/>
+<rect x="148.56" y="170.65" width="20.14" height="27.27" fill="#D3E9F0" stroke="#333" stroke-width="0.25"/>
+<rect x="116.64" y="199.62" width="29.07" height="41.42" fill="#DDEEF3" stroke="#333" stroke-width="0.25"/>
+<rect x="148.56" y="199.62" width="20.14" height="41.42" fill="#D3E9F0" stroke="#333" stroke-width="0.25"/>
+<rect x="30.00" y="50.65" width="139.65" height="227.35" fill="none" stroke="#000" stroke-width="0.6"/>
+<text x="100.58" y="71.63" font-size="2.3" text-anchor="middle" fill="#444" font-weight="bold">客廳</text>
+<text x="106.38" y="114.00" font-size="2.3" text-anchor="middle" fill="#444" font-weight="bold">中央通道</text>
+<text x="70.19" y="114.00" font-size="2.3" text-anchor="middle" fill="#444" font-weight="bold">次臥二</text>
+<text x="70.19" y="153.90" font-size="2.3" text-anchor="middle" fill="#444" font-weight="bold">次臥一</text>
+<text x="84.44" y="202.73" font-size="2.3" text-anchor="middle" fill="#444" font-weight="bold">主臥</text>
+<text x="142.10" y="128.63" font-size="2.3" text-anchor="middle" fill="#444" font-weight="bold">廚房</text>
+<text x="131.18" y="162.45" font-size="2.3" text-anchor="middle" fill="#444" font-weight="bold">公衛</text>
+<text x="158.63" y="173.85" font-size="2.3" text-anchor="middle" fill="#444" font-weight="bold">公衛淋浴</text>
+<text x="131.18" y="202.82" font-size="2.3" text-anchor="middle" fill="#444" font-weight="bold">主衛</text>
+<text x="158.63" y="202.82" font-size="2.3" text-anchor="middle" fill="#444" font-weight="bold">主衛淋浴</text>
+<circle cx="56.99" cy="110.80" r="0.9" fill="#C62828"/>
+<text x="58.09" y="111.60" font-size="1.9" fill="#C62828">L</text>
+<circle cx="100.58" cy="110.80" r="0.9" fill="#2E7D32"/>
+<text x="101.68" y="111.60" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="144.18" cy="110.80" r="0.9" fill="#2E7D32"/>
+<text x="145.28" y="111.60" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="56.99" cy="68.43" r="0.9" fill="#C62828"/>
+<text x="58.09" y="69.23" font-size="1.9" fill="#C62828">L</text>
+<circle cx="144.18" cy="68.43" r="0.9" fill="#2E7D32"/>
+<text x="145.28" y="69.23" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="32.47" cy="89.62" r="0.9" fill="#2E7D32"/>
+<text x="33.57" y="90.42" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="168.70" cy="89.62" r="0.9" fill="#C62828"/>
+<text x="169.80" y="90.42" font-size="1.9" fill="#C62828">L</text>
+<circle cx="99.81" cy="198.20" r="0.9" fill="#C62828"/>
+<text x="100.91" y="199.00" font-size="1.9" fill="#C62828">L</text>
+<circle cx="106.38" cy="198.20" r="0.9" fill="#2E7D32"/>
+<text x="107.48" y="199.00" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="112.95" cy="198.20" r="0.9" fill="#2E7D32"/>
+<text x="114.05" y="199.00" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="99.81" cy="110.80" r="0.9" fill="#C62828"/>
+<text x="100.91" y="111.60" font-size="1.9" fill="#C62828">L</text>
+<circle cx="112.95" cy="110.80" r="0.9" fill="#2E7D32"/>
+<text x="114.05" y="111.60" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="96.12" cy="154.50" r="0.9" fill="#2E7D32"/>
+<text x="97.22" y="155.30" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="116.64" cy="154.50" r="0.9" fill="#C62828"/>
+<text x="117.74" y="155.30" font-size="1.9" fill="#C62828">L</text>
+<circle cx="53.59" cy="150.70" r="0.9" fill="#C62828"/>
+<text x="54.69" y="151.50" font-size="1.9" fill="#C62828">L</text>
+<circle cx="70.19" cy="150.70" r="0.9" fill="#2E7D32"/>
+<text x="71.28" y="151.50" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="86.78" cy="150.70" r="0.9" fill="#2E7D32"/>
+<text x="87.88" y="151.50" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="53.59" cy="110.80" r="0.9" fill="#C62828"/>
+<text x="54.69" y="111.60" font-size="1.9" fill="#C62828">L</text>
+<circle cx="86.78" cy="110.80" r="0.9" fill="#2E7D32"/>
+<text x="87.88" y="111.60" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="44.25" cy="130.75" r="0.9" fill="#2E7D32"/>
+<text x="45.35" y="131.55" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="96.12" cy="130.75" r="0.9" fill="#C62828"/>
+<text x="97.22" y="131.55" font-size="1.9" fill="#C62828">L</text>
+<circle cx="53.59" cy="197.82" r="0.9" fill="#C62828"/>
+<text x="54.69" y="198.62" font-size="1.9" fill="#C62828">L</text>
+<circle cx="70.19" cy="197.82" r="0.9" fill="#2E7D32"/>
+<text x="71.28" y="198.62" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="86.78" cy="197.82" r="0.9" fill="#2E7D32"/>
+<text x="87.88" y="198.62" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="53.59" cy="150.70" r="0.9" fill="#C62828"/>
+<text x="54.69" y="151.50" font-size="1.9" fill="#C62828">L</text>
+<circle cx="86.78" cy="150.70" r="0.9" fill="#2E7D32"/>
+<text x="87.88" y="151.50" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="44.25" cy="174.26" r="0.9" fill="#2E7D32"/>
+<text x="45.35" y="175.06" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="96.12" cy="174.26" r="0.9" fill="#C62828"/>
+<text x="97.22" y="175.06" font-size="1.9" fill="#C62828">L</text>
+<circle cx="64.92" cy="260.52" r="0.9" fill="#C62828"/>
+<text x="66.02" y="261.32" font-size="1.9" fill="#C62828">L</text>
+<circle cx="84.44" cy="260.52" r="0.9" fill="#2E7D32"/>
+<text x="85.53" y="261.32" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="103.95" cy="260.52" r="0.9" fill="#2E7D32"/>
+<text x="105.05" y="261.32" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="64.92" cy="199.53" r="0.9" fill="#C62828"/>
+<text x="66.02" y="200.33" font-size="1.9" fill="#C62828">L</text>
+<circle cx="103.95" cy="199.53" r="0.9" fill="#2E7D32"/>
+<text x="105.05" y="200.33" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="53.94" cy="230.03" r="0.9" fill="#2E7D32"/>
+<text x="55.04" y="230.83" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="114.93" cy="230.03" r="0.9" fill="#C62828"/>
+<text x="116.03" y="230.83" font-size="1.9" fill="#C62828">L</text>
+<circle cx="125.81" cy="167.99" r="0.9" fill="#C62828"/>
+<text x="126.91" y="168.79" font-size="1.9" fill="#C62828">L</text>
+<circle cx="142.10" cy="167.99" r="0.9" fill="#2E7D32"/>
+<text x="143.20" y="168.79" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="158.39" cy="167.99" r="0.9" fill="#2E7D32"/>
+<text x="159.49" y="168.79" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="125.81" cy="125.43" r="0.9" fill="#C62828"/>
+<text x="126.91" y="126.23" font-size="1.9" fill="#C62828">L</text>
+<circle cx="158.39" cy="125.43" r="0.9" fill="#2E7D32"/>
+<text x="159.49" y="126.23" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="116.64" cy="146.71" r="0.9" fill="#2E7D32"/>
+<text x="117.74" y="147.51" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="167.56" cy="146.71" r="0.9" fill="#C62828"/>
+<text x="168.66" y="147.51" font-size="1.9" fill="#C62828">L</text>
+<circle cx="121.87" cy="197.92" r="0.9" fill="#C62828"/>
+<text x="122.97" y="198.72" font-size="1.9" fill="#C62828">L</text>
+<circle cx="131.18" cy="197.92" r="0.9" fill="#2E7D32"/>
+<text x="132.28" y="198.72" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="140.48" cy="197.92" r="0.9" fill="#2E7D32"/>
+<text x="141.58" y="198.72" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="121.87" cy="159.25" r="0.9" fill="#C62828"/>
+<text x="122.97" y="160.05" font-size="1.9" fill="#C62828">L</text>
+<circle cx="140.48" cy="159.25" r="0.9" fill="#2E7D32"/>
+<text x="141.58" y="160.05" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="116.64" cy="178.58" r="0.9" fill="#2E7D32"/>
+<text x="117.74" y="179.38" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="145.71" cy="178.58" r="0.9" fill="#C62828"/>
+<text x="146.81" y="179.38" font-size="1.9" fill="#C62828">L</text>
+<circle cx="152.19" cy="197.92" r="0.9" fill="#C62828"/>
+<text x="153.29" y="198.72" font-size="1.9" fill="#C62828">L</text>
+<circle cx="158.63" cy="197.92" r="0.9" fill="#2E7D32"/>
+<text x="159.73" y="198.72" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="165.07" cy="197.92" r="0.9" fill="#2E7D32"/>
+<text x="166.17" y="198.72" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="152.19" cy="170.65" r="0.9" fill="#C62828"/>
+<text x="153.29" y="171.45" font-size="1.9" fill="#C62828">L</text>
+<circle cx="165.07" cy="170.65" r="0.9" fill="#2E7D32"/>
+<text x="166.17" y="171.45" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="148.56" cy="184.28" r="0.9" fill="#2E7D32"/>
+<text x="149.66" y="185.08" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="168.70" cy="184.28" r="0.9" fill="#C62828"/>
+<text x="169.80" y="185.08" font-size="1.9" fill="#C62828">L</text>
+<circle cx="121.87" cy="241.05" r="0.9" fill="#C62828"/>
+<text x="122.97" y="241.85" font-size="1.9" fill="#C62828">L</text>
+<circle cx="131.18" cy="241.05" r="0.9" fill="#2E7D32"/>
+<text x="132.28" y="241.85" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="140.48" cy="241.05" r="0.9" fill="#2E7D32"/>
+<text x="141.58" y="241.85" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="121.87" cy="199.62" r="0.9" fill="#C62828"/>
+<text x="122.97" y="200.43" font-size="1.9" fill="#C62828">L</text>
+<circle cx="140.48" cy="199.62" r="0.9" fill="#2E7D32"/>
+<text x="141.58" y="200.43" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="116.64" cy="220.34" r="0.9" fill="#2E7D32"/>
+<text x="117.74" y="221.14" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="145.71" cy="220.34" r="0.9" fill="#C62828"/>
+<text x="146.81" y="221.14" font-size="1.9" fill="#C62828">L</text>
+<circle cx="152.19" cy="241.05" r="0.9" fill="#C62828"/>
+<text x="153.29" y="241.85" font-size="1.9" fill="#C62828">L</text>
+<circle cx="158.63" cy="241.05" r="0.9" fill="#2E7D32"/>
+<text x="159.73" y="241.85" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="165.07" cy="241.05" r="0.9" fill="#2E7D32"/>
+<text x="166.17" y="241.85" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="152.19" cy="199.62" r="0.9" fill="#C62828"/>
+<text x="153.29" y="200.43" font-size="1.9" fill="#C62828">L</text>
+<circle cx="165.07" cy="199.62" r="0.9" fill="#2E7D32"/>
+<text x="166.17" y="200.43" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="148.56" cy="220.34" r="0.9" fill="#2E7D32"/>
+<text x="149.66" y="221.14" font-size="1.9" fill="#2E7D32">S</text>
+<circle cx="168.70" cy="220.34" r="0.9" fill="#C62828"/>
+<text x="169.80" y="221.14" font-size="1.9" fill="#C62828">L</text>
+<g transform="translate(22,268)"><circle cx="0" cy="0" r="1.1" fill="#C62828"/><text x="2" y="0.8" font-size="2.4">L 燈位／開關</text><circle cx="28" cy="0" r="1.1" fill="#2E7D32"/><text x="30" y="0.8" font-size="2.4">S 插座（概念佈點，非實際電位）</text><text x="110" y="0.8" font-size="2.4" fill="#C62828">冷氣位 4 個：待設計師確認</text></g>
+</g></svg>
